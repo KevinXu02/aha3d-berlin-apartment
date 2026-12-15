@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Berlin Apartment · AHA-3D</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+<canvas id="room" tabindex="0" aria-label="Berlin Apartment"></canvas>
+<div id="hint" hidden>Click to walk · WASD move · ESC menu</div>
+<div id="reticle" hidden></div>
+<div id="action" hidden></div>
+<div id="stream" role="status" hidden></div>
+<button id="menu" hidden>Menu (ESC)</button>
+<dialog id="settings" aria-labelledby="title">
+ <header><h1 id="title">Room settings</h1><button id="resume" autofocus>Resume Walk</button></header>
+ <div class="columns">
+  <section>
+   <h2>Camera Mode</h2>
+   <div id="modes">
+    <button id="walk">First-Person Walk (WASD)</button>
+    <button id="free">Free Look (Orbit/Drag)</button>
+    <button id="tour">Auto Tour</button>
+   </div>
+   <h2>Viewpoints</h2>
+   <div id="views"></div>
+   <h2>Lighting Mood</h2>
+   <div id="moods"></div>
+   <button id="flash">Flashlight (F)</button>
+  </section>
+  <section>
+   <h2>Atmosphere &amp; Controls</h2>
+   <div id="adjust"></div>
+   <label class="row">Shadow Quality<select id="quality"><option>Eco</option><option selected>High</option><option>Ultra</option></select></label>
+   <div id="input"></div>
+  </section>
+ </div>
+ <footer>Click or E to interact <span>ESC to close</span></footer>
+</dialog>
+<div id="loader"><div><div id="progress" role="status">Loading Berlin Apartment... 0%</div><div class="track"><div id="bar"></div></div></div></div>
+<script type="module" src="./assets/app.js"></script>
+</body>
+</html>
