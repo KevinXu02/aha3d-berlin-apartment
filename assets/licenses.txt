@@ -45,14 +45,25 @@ Berlin Apartment reconstructed by AHA-3D. Web adaptation with baked lighting and
 Source photographs by the Zip-NeRF and SMERF authors, https://smerf-3d.github.io/#data
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
-Recorded audio — edits, mono mixes, EQ, fades and MP3 encoding for Berlin Apartment.
-All recordings are CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
+Recorded audio
 
-assets/audio/chopin.mp3 — Chopin — Nocturne in E-flat major, Op. 9 No. 2, grand piano — Membeth — CC0 1.0
-https://commons.wikimedia.org/wiki/File:Chopin.Nocturne.Es-Dur.opus.9.2.ogg
-https://upload.wikimedia.org/wikipedia/commons/c/ca/Chopin.Nocturne.Es-Dur.opus.9.2.ogg
+assets/audio/chopin.mp3 — Frank Levy — Chopin, Nocturne in E-flat major, Op. 9 No. 2 (Musopen "Set Chopin Free", 96kHz/24-bit FLAC master) — Public Domain — https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_(Frank_Levy).flac
 
-assets/audio/acoustic1–4.mp3 — Acoustic Guitar Chords — eqavox — CC0 1.0
+Guitar recordings — CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
+
+assets/audio/acoustic1.mp3 — Acoustic Guitar Chords — eqavox — CC0 1.0
+https://freesound.org/people/eqavox/sounds/683953/
+https://cdn.freesound.org/previews/683/683953_6217756-hq.mp3
+
+assets/audio/acoustic2.mp3 — Acoustic Guitar Chords — eqavox — CC0 1.0
+https://freesound.org/people/eqavox/sounds/683953/
+https://cdn.freesound.org/previews/683/683953_6217756-hq.mp3
+
+assets/audio/acoustic3.mp3 — Acoustic Guitar Chords — eqavox — CC0 1.0
+https://freesound.org/people/eqavox/sounds/683953/
+https://cdn.freesound.org/previews/683/683953_6217756-hq.mp3
+
+assets/audio/acoustic4.mp3 — Acoustic Guitar Chords — eqavox — CC0 1.0
 https://freesound.org/people/eqavox/sounds/683953/
 https://cdn.freesound.org/previews/683/683953_6217756-hq.mp3
 
@@ -68,10 +79,220 @@ assets/audio/electric3.mp3 — Clean A Chord — loudernoises — CC0 1.0
 https://freesound.org/people/loudernoises/sounds/452847/
 https://cdn.freesound.org/previews/452/452847_5859881-hq.mp3
 
-assets/audio/wood1–5.mp3 — male footsteps on wooden floor 1 — FOSSarts — CC0 1.0
-https://freesound.org/people/FOSSarts/sounds/740292/
-https://cdn.freesound.org/previews/740/740292_14631530-hq.mp3
+Footsteps, room impulse response and interactive sounds
 
-assets/audio/rug1–5.mp3 — carpet_footsteps.wav (socks on carpet) — jskrundz — CC0 1.0
-https://freesound.org/people/jskrundz/sounds/435691/
-https://cdn.freesound.org/previews/435/435691_3922633-hq.mp3
+All 21 outputs use real recordings released under CC0 1.0 Universal.
+Each direct URL points to the Freesound HQ MP3 preview used as the audio input.
+Original upload links are included for reference and may require a Freesound login.
+Offsets refer to the decoded preview. The fan uses a crossfaded and rotated segment.
+No generated sound, added noise, synthetic reverberation or layered effects.
+
+assets/audio/wood1.mp3
+Source | Walking Footsteps on Wood
+Author | sillygrizzlies
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/sillygrizzlies/sounds/635058/
+Direct download used | https://cdn.freesound.org/previews/635/635058_5756735-hq.mp3
+Original upload | https://freesound.org/people/sillygrizzlies/sounds/635058/download/635058__sillygrizzlies__walking-footsteps-on-wood.wav
+Source start | 4.183300 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/wood2.mp3
+Source | Walking Footsteps on Wood
+Author | sillygrizzlies
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/sillygrizzlies/sounds/635058/
+Direct download used | https://cdn.freesound.org/previews/635/635058_5756735-hq.mp3
+Original upload | https://freesound.org/people/sillygrizzlies/sounds/635058/download/635058__sillygrizzlies__walking-footsteps-on-wood.wav
+Source start | 7.881900 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/wood3.mp3
+Source | Walking Footsteps on Wood
+Author | sillygrizzlies
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/sillygrizzlies/sounds/635058/
+Direct download used | https://cdn.freesound.org/previews/635/635058_5756735-hq.mp3
+Original upload | https://freesound.org/people/sillygrizzlies/sounds/635058/download/635058__sillygrizzlies__walking-footsteps-on-wood.wav
+Source start | 9.688600 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/wood4.mp3
+Source | Walking Footsteps on Wood
+Author | sillygrizzlies
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/sillygrizzlies/sounds/635058/
+Direct download used | https://cdn.freesound.org/previews/635/635058_5756735-hq.mp3
+Original upload | https://freesound.org/people/sillygrizzlies/sounds/635058/download/635058__sillygrizzlies__walking-footsteps-on-wood.wav
+Source start | 18.474400 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/wood5.mp3
+Source | Walking Footsteps on Wood
+Author | sillygrizzlies
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/sillygrizzlies/sounds/635058/
+Direct download used | https://cdn.freesound.org/previews/635/635058_5756735-hq.mp3
+Original upload | https://freesound.org/people/sillygrizzlies/sounds/635058/download/635058__sillygrizzlies__walking-footsteps-on-wood.wav
+Source start | 23.999800 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/rug1.mp3
+Source | Footsteps Carpet
+Author | LewisEmmott5
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/LewisEmmott5/sounds/732573/
+Direct download used | https://cdn.freesound.org/previews/732/732573_15889796-hq.mp3
+Original upload | https://freesound.org/people/LewisEmmott5/sounds/732573/download/732573__lewisemmott5__footsteps-carpet.wav
+Source start | 14.902900 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/rug2.mp3
+Source | Footsteps Carpet
+Author | LewisEmmott5
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/LewisEmmott5/sounds/732573/
+Direct download used | https://cdn.freesound.org/previews/732/732573_15889796-hq.mp3
+Original upload | https://freesound.org/people/LewisEmmott5/sounds/732573/download/732573__lewisemmott5__footsteps-carpet.wav
+Source start | 15.940700 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/rug3.mp3
+Source | Footsteps Carpet
+Author | LewisEmmott5
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/LewisEmmott5/sounds/732573/
+Direct download used | https://cdn.freesound.org/previews/732/732573_15889796-hq.mp3
+Original upload | https://freesound.org/people/LewisEmmott5/sounds/732573/download/732573__lewisemmott5__footsteps-carpet.wav
+Source start | 23.333200 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/rug4.mp3
+Source | Footsteps Carpet
+Author | LewisEmmott5
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/LewisEmmott5/sounds/732573/
+Direct download used | https://cdn.freesound.org/previews/732/732573_15889796-hq.mp3
+Original upload | https://freesound.org/people/LewisEmmott5/sounds/732573/download/732573__lewisemmott5__footsteps-carpet.wav
+Source start | 27.107500 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/rug5.mp3
+Source | Footsteps Carpet
+Author | LewisEmmott5
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/LewisEmmott5/sounds/732573/
+Direct download used | https://cdn.freesound.org/previews/732/732573_15889796-hq.mp3
+Original upload | https://freesound.org/people/LewisEmmott5/sounds/732573/download/732573__lewisemmott5__footsteps-carpet.wav
+Source start | 30.739400 s
+Edits | One impact, rumble and hiss cleanup (33 Hz high-pass, 1800 Hz low-pass, 12 dB/octave), smooth gain compression, raised-cosine fades.
+
+assets/audio/door_open.mp3
+Source | Wooden door 1, opening and closing with different speeds and articulations
+Author | Pfannkuchn
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/Pfannkuchn/sounds/342873/
+Direct download used | https://cdn.freesound.org/previews/342/342873_627541-hq.mp3
+Original upload | https://freesound.org/people/Pfannkuchn/sounds/342873/download/342873__pfannkuchn__wooden-door-1-opening-and-closing-with-different-speeds-and-articulations.wav
+Source start | 1.226000 s
+Edits | Kitchen door handle and release. Trim, 55 Hz high-pass and 6800 Hz low-pass, level, raised-cosine fades.
+
+assets/audio/door_close.mp3
+Source | Wooden door 1, opening and closing with different speeds and articulations
+Author | Pfannkuchn
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/Pfannkuchn/sounds/342873/
+Direct download used | https://cdn.freesound.org/previews/342/342873_627541-hq.mp3
+Original upload | https://freesound.org/people/Pfannkuchn/sounds/342873/download/342873__pfannkuchn__wooden-door-1-opening-and-closing-with-different-speeds-and-articulations.wav
+Source start | 3.172000 s
+Edits | Solid wooden kitchen door closure. Trim, 45 Hz high-pass and 4000 Hz low-pass, level, raised-cosine fades.
+
+assets/audio/cabinet_open.mp3
+Source | Open/Close Cabinet Door with Soft Close
+Author | Erbsland-Music
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/Erbsland-Music/sounds/634138/
+Direct download used | https://cdn.freesound.org/previews/634/634138_522747-hq.mp3
+Original upload | https://freesound.org/people/Erbsland-Music/sounds/634138/download/634138__erbsland-music__openclose-cabinet-door-with-soft-close.wav
+Source start | 0.036000 s
+Edits | Wooden soft-close cabinet, opening. Trim, 75 Hz high-pass and 6300 Hz low-pass, level, raised-cosine fades.
+
+assets/audio/cabinet_close.mp3
+Source | Open/Close Cabinet Door with Soft Close
+Author | Erbsland-Music
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/Erbsland-Music/sounds/634138/
+Direct download used | https://cdn.freesound.org/previews/634/634138_522747-hq.mp3
+Original upload | https://freesound.org/people/Erbsland-Music/sounds/634138/download/634138__erbsland-music__openclose-cabinet-door-with-soft-close.wav
+Source start | 2.999500 s
+Edits | Wooden soft-close cabinet, closing. Trim, 55 Hz high-pass and 4600 Hz low-pass, level, raised-cosine fades.
+
+assets/audio/drawer_open.mp3
+Source | Furniture - Drawers open & close
+Author | Vrymaa
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/Vrymaa/sounds/802695/
+Direct download used | https://cdn.freesound.org/previews/802/802695_13973196-hq.mp3
+Original upload | https://freesound.org/people/Vrymaa/sounds/802695/download/802695__vrymaa__furniture-drawers-open-close.wav
+Source start | 0.704000 s
+Edits | Wooden drawer, first slide. Trim, 70 Hz high-pass and 5300 Hz low-pass, level, raised-cosine fades.
+
+assets/audio/drawer_close.mp3
+Source | Furniture - Drawers open & close
+Author | Vrymaa
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/Vrymaa/sounds/802695/
+Direct download used | https://cdn.freesound.org/previews/802/802695_13973196-hq.mp3
+Original upload | https://freesound.org/people/Vrymaa/sounds/802695/download/802695__vrymaa__furniture-drawers-open-close.wav
+Source start | 2.447000 s
+Edits | Wooden drawer, return slide. Trim, 65 Hz high-pass and 4700 Hz low-pass, level, raised-cosine fades.
+
+assets/audio/chair_swivel.mp3
+Source | Spinning - Short 3
+Author | NearTheAtmoshphere
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/NearTheAtmoshphere/sounds/676985/
+Direct download used | https://cdn.freesound.org/previews/676/676985_2578040-hq.mp3
+Original upload | https://freesound.org/people/NearTheAtmoshphere/sounds/676985/download/676985__neartheatmoshphere__spinning-short-3.wav
+Source start | 0.182000 s
+Edits | Swivel chair rotation. Trim, 60 Hz high-pass and 4900 Hz low-pass, level, raised-cosine fades.
+
+assets/audio/switch_click.mp3
+Source | Light Switch on
+Author | Philip_Berger
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/Philip_Berger/sounds/788643/
+Direct download used | https://cdn.freesound.org/previews/788/788643_11135759-hq.mp3
+Original upload | https://freesound.org/people/Philip_Berger/sounds/788643/download/788643__philip_berger__light-switch-on.wav
+Source start | 0.101000 s
+Edits | Single light switch on. Trim, 100 Hz high-pass and 11500 Hz low-pass, level, raised-cosine fades.
+
+assets/audio/sofa_sit.mp3
+Source | couch quick rise up 3_bip.wav
+Author | iggy1345
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/iggy1345/sounds/77254/
+Direct download used | https://cdn.freesound.org/previews/77/77254_1045209-hq.mp3
+Original upload | https://freesound.org/people/iggy1345/sounds/77254/download/77254__iggy1345__couch-quick-rise-up-3_bip.wav
+Source start | 8.856000 s
+Edits | Fabric couch, drop back onto cushions after sitting up. Trim, 62 Hz high-pass and 5100 Hz low-pass, level, raised-cosine fades.
+
+assets/audio/room_ir.wav
+Source | Bedroom Impulse Response
+Author | Fission9
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/Fission9/sounds/465296/
+Direct download used | https://cdn.freesound.org/previews/465/465296_9395330-hq.mp3
+Original upload | https://freesound.org/people/Fission9/sounds/465296/download/465296__fission9__bedroom-impulse-response.wav
+Source start | 0.000000 s
+Edits | Original stereo, 65 Hz high-pass, 1.9 kHz low-pass to tame bright excitation, 0.6 ms attack and 56 ms tail fade. No time scaling or added reflections.
+
+assets/audio/fan_loop.mp3
+Source | Desk Fan
+Author | RealSquink
+License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/RealSquink/sounds/787708/
+Direct download used | https://cdn.freesound.org/previews/787/787708_12262933-hq.mp3
+Original upload | https://freesound.org/people/RealSquink/sounds/787708/download/787708__realsquink__desk-fan.wav
+Source start | 5.700000 s
+Edits | Low setting, 40 Hz high-pass, 5600 Hz low-pass. Correlation-aligned 160 ms crossfade, rotated by 90504 samples to a quiet crossing. Gapless MP3 metadata.
