@@ -9,7 +9,9 @@
 </head>
 <body>
 <canvas id="room" tabindex="0" aria-label="Berlin Apartment"></canvas>
-<div id="hint" hidden>Click to walk · WASD move · ESC menu</div>
+<div id="hint" hidden>Click to walk</div>
+<div id="keys">WASD Move  ·  Q / E Time  ·  F Interact  ·  R Flashlight  ·  ESC Menu</div>
+<div id="toast" role="status" hidden></div>
 <div id="reticle" hidden></div>
 <div id="action" hidden></div>
 <div id="stream" role="status" hidden></div>
@@ -26,9 +28,9 @@
    </div>
    <h2>Viewpoints</h2>
    <div id="views"></div>
-   <h2>Lighting Mood</h2>
+   <h2>Lighting Mood · Q / E</h2>
    <div id="moods"></div>
-   <button id="flash">Flashlight (F)</button>
+   <button id="flash">Flashlight (R)</button>
   </section>
   <section>
    <h2>Atmosphere &amp; Controls</h2>
@@ -37,7 +39,7 @@
    <div id="input"></div>
   </section>
  </div>
- <footer>Click or E to interact <span>ESC to close</span></footer>
+ <footer>Click / F · Interact <span>ESC to close</span></footer>
 </dialog>
 <div id="loader"><div><div id="progress" role="status">Loading Berlin Apartment... 0%</div><div class="track"><div id="bar"></div></div></div></div>
 <script type="module" src="./assets/app.js"></script>
