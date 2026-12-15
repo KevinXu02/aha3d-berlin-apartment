@@ -2,35 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Berlin Apartment · AHA-3D</title>
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="./assets/style.css">
 </head>
 <body>
 <canvas id="room" tabindex="0" aria-label="Berlin Apartment"></canvas>
-<div id="hint" hidden>Click to walk</div>
-<div id="keys">WASD Move  ·  Q / E Time  ·  F Interact  ·  R Flashlight  ·  ESC Menu</div>
+<div id="keys"></div>
 <div id="toast" role="status" hidden></div>
 <div id="reticle" hidden></div>
 <div id="action" hidden></div>
 <div id="stream" role="status" hidden></div>
-<button id="menu" hidden>Menu (ESC)</button>
+<div id="quick" role="group" aria-label="Room controls">
+ <div id="time">
+  <button aria-label="Afternoon" title="Afternoon"><kbd>Q</kbd><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg></button>
+  <button aria-label="Golden Hour" title="Golden Hour"><svg viewBox="0 0 24 24"><path d="M2 16h20M6 20h12M6 16a6 6 0 0 1 12 0M12 3v3M3.5 7.5l2 2m13 0 2-2"/></svg></button>
+  <button aria-label="Evening" title="Evening"><svg viewBox="0 0 24 24"><path d="M20.9 14.3A9.3 9.3 0 0 1 9.7 3.1 9.2 9.2 0 1 0 20.9 14.3Z"/></svg><kbd>E</kbd></button>
+  <div id="scrub" role="slider" tabindex="0" aria-label="Time of day" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><div id="rail"><span id="thumb"></span></div></div>
+ </div>
+ <button id="quickMute" aria-label="Mute" title="Mute"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="waves" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="cross" d="m16 9 6 6m0-6-6 6"/></svg></button>
+ <button id="menu" aria-label="Room settings" aria-controls="settings" title="Room settings"><svg viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button>
+</div>
+<div id="touch" hidden>
+ <div id="joystick" aria-label="Move"><div id="nub"></div></div>
+ <button id="interact" hidden></button>
+ <div id="utilities">
+  <button id="light"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v4l-4 5v9H9v-9L5 7zM5 7h14m-7 7v2"/></svg>Light</button>
+ </div>
+</div>
 <dialog id="settings" aria-labelledby="title">
+ <div id="sheet">
  <header><h1 id="title">Room settings</h1><button id="resume" autofocus>Resume Walk</button></header>
  <div class="columns">
   <section>
    <h2>Camera Mode</h2>
    <div id="modes">
-    <button id="walk">First-Person Walk (WASD)</button>
+    <button id="walk">First-Person Walk<span class="shortcut"> (WASD)</span></button>
     <button id="free">Free Look (Orbit/Drag)</button>
     <button id="tour">Auto Tour</button>
    </div>
    <h2>Viewpoints</h2>
    <div id="views"></div>
-   <h2>Lighting Mood · Q / E</h2>
+   <h2>Lighting Mood<span class="shortcut"> · Q / E</span></h2>
    <div id="moods"></div>
-   <button id="flash">Flashlight (R)</button>
+   <button id="flash">Flashlight<span class="shortcut"> (R)</span></button>
   </section>
   <section>
    <h2>Atmosphere &amp; Controls</h2>
@@ -40,6 +56,7 @@
   </section>
  </div>
  <footer>Click / F · Interact <span>ESC to close</span></footer>
+ </div>
 </dialog>
 <div id="loader"><div><div id="progress" role="status">Loading Berlin Apartment... 0%</div><div class="track"><div id="bar"></div></div></div></div>
 <script type="module" src="./assets/app.js"></script>
