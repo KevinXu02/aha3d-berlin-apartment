@@ -45,10 +45,33 @@ Berlin Apartment reconstructed by AHA-3D. Web adaptation with baked lighting and
 Source photographs by the Zip-NeRF and SMERF authors, https://smerf-3d.github.io/#data
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
-Frédéric Chopin, Nocturne in E-flat major, Op. 9 No. 2 (public domain).
-Opening 16 bars arranged for synthesized playback with simplified voicings,
-ornaments, timing and loop cadence. Score reference: Renato Biolcati Rinaldi,
-Mutopia Project, Mutopia-2014/12/18-1590, G. Schirmer 1881 edition.
-https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1590
-Edition credit and license https://creativecommons.org/licenses/by-sa/3.0/
-The adapted score is shared under CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Recorded audio — edits, mono mixes, EQ, fades and MP3 encoding for Berlin Apartment.
+All recordings are CC0 1.0 Universal https://creativecommons.org/publicdomain/zero/1.0/
+
+assets/audio/chopin.mp3 — Chopin — Nocturne in E-flat major, Op. 9 No. 2, grand piano — Membeth — CC0 1.0
+https://commons.wikimedia.org/wiki/File:Chopin.Nocturne.Es-Dur.opus.9.2.ogg
+https://upload.wikimedia.org/wikipedia/commons/c/ca/Chopin.Nocturne.Es-Dur.opus.9.2.ogg
+
+assets/audio/acoustic1–4.mp3 — Acoustic Guitar Chords — eqavox — CC0 1.0
+https://freesound.org/people/eqavox/sounds/683953/
+https://cdn.freesound.org/previews/683/683953_6217756-hq.mp3
+
+assets/audio/electric1.mp3 — Clean G Chord — loudernoises — CC0 1.0
+https://freesound.org/people/loudernoises/sounds/452845/
+https://cdn.freesound.org/previews/452/452845_5859881-hq.mp3
+
+assets/audio/electric2.mp3 — Clean D Chord — loudernoises — CC0 1.0
+https://freesound.org/people/loudernoises/sounds/452846/
+https://cdn.freesound.org/previews/452/452846_5859881-hq.mp3
+
+assets/audio/electric3.mp3 — Clean A Chord — loudernoises — CC0 1.0
+https://freesound.org/people/loudernoises/sounds/452847/
+https://cdn.freesound.org/previews/452/452847_5859881-hq.mp3
+
+assets/audio/wood1–5.mp3 — male footsteps on wooden floor 1 — FOSSarts — CC0 1.0
+https://freesound.org/people/FOSSarts/sounds/740292/
+https://cdn.freesound.org/previews/740/740292_14631530-hq.mp3
+
+assets/audio/rug1–5.mp3 — carpet_footsteps.wav (socks on carpet) — jskrundz — CC0 1.0
+https://freesound.org/people/jskrundz/sounds/435691/
+https://cdn.freesound.org/previews/435/435691_3922633-hq.mp3
