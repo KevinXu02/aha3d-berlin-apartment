@@ -55,19 +55,23 @@ html,body,canvas,#touch,#touch *{touch-action:none;overscroll-behavior:none;user
 .touch{--bottom:max(22px,env(safe-area-inset-bottom));--right:max(20px,env(safe-area-inset-right))}
 .touch :is(.shortcut,footer),.nohud #touch{display:none}
 .touch #stream{bottom:calc(var(--bottom) + 130px);pointer-events:none;white-space:nowrap}
-#joystick,#touch #interact{
+#touch #interact{
  border:1px solid #ffffff57;background:rgba(24,27,27,.6);box-shadow:0 2px 9px #0002,inset 0 1px #ffffff0d;
  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-tap-highlight-color:transparent
 }
 #joystick{
  position:fixed;left:max(20px,env(safe-area-inset-left));bottom:var(--bottom);
- width:116px;height:116px;border-radius:50%;background:rgba(29,33,33,.28);display:grid;place-items:center
+ width:100px;height:100px;border-radius:50%;background:rgba(29,33,33,.28);display:grid;place-items:center;
+ border:2px solid #ffffff85;opacity:.42;pointer-events:none
+}
+#joystick.active{
+ left:0;top:0;bottom:auto;width:var(--diameter);height:var(--diameter);opacity:1;will-change:transform
 }
 #nub{
  width:44px;height:44px;border-radius:50%;background:linear-gradient(#ffffffdb,#ffffff91);
- border:1px solid #ffffffa6;box-shadow:0 3px 9px #0003;transition:transform .16s ease-out;pointer-events:none
+ border:1px solid #ffffffa6;box-shadow:0 3px 9px #0003;pointer-events:none
 }
-#joystick.active #nub{transition:none}
+#joystick.active #nub{will-change:transform}
 #utilities{position:fixed;right:var(--right);bottom:var(--bottom);display:flex;gap:9px;pointer-events:none}
 #utilities button{
  display:grid;justify-items:center;align-content:center;gap:3px;width:clamp(46px,14vw,56px);height:56px;
