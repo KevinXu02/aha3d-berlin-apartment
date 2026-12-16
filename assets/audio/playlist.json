@@ -1,0 +1,91 @@
+[
+  {
+    "filename": "chopin.mp3",
+    "composer": "Frédéric Chopin",
+    "title": "Nocturne in E-flat major, Op. 9 No. 2",
+    "label": "Chopin · Nocturne Op. 9 No. 2",
+    "performer": "Frank Levy (piano), Musopen — Set Chopin Free",
+    "license": "Public Domain (Musopen dedication)",
+    "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_%28Frank_Levy%29.flac",
+    "duration": 268.53
+  },
+  {
+    "filename": "nocturne27.mp3",
+    "composer": "Frédéric Chopin",
+    "title": "Nocturne in D-flat major, Op. 27 No. 2",
+    "label": "Chopin · Nocturne Op. 27 No. 2",
+    "performer": "Frank Levy (piano), Musopen — Set Chopin Free",
+    "license": "Public Domain (Musopen dedication)",
+    "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._8_in_D-flat_major,_Op._27_No._2_%28Frank_Levy%29.flac",
+    "duration": 374.59
+  },
+  {
+    "filename": "paganini18.mp3",
+    "composer": "Sergei Rachmaninoff",
+    "title": "Rhapsody on a Theme of Paganini, Op. 43, Variation 18 (Andante cantabile)",
+    "label": "Rachmaninoff · Paganini Var. 18",
+    "performer": "Constantin Stephan (piano, 2025), transcription by Laurent Le Coustumer",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://imslp.org/wiki/Rhapsody_on_a_Theme_of_Paganini,_Op.43_%28Rachmaninoff,_Sergei%29#IMSLP955058",
+    "duration": 168.6,
+    "territoryNote": "IMSLP marks the underlying Rhapsody non-PD in the US until 1 January 2030. Recording license alone does not clear US distribution."
+  },
+  {
+    "filename": "pavane.mp3",
+    "composer": "Maurice Ravel",
+    "title": "Pavane pour une infante défunte",
+    "label": "Ravel · Pavane pour une infante défunte",
+    "performer": "Thérèse Dussaut (piano), recorded by Glenn White, Seattle 1976, Pandora Music",
+    "license": "CC BY-SA 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Th%C3%A9r%C3%A8se_Dussaut_-_Pavane_pour_une_infante_d%C3%A9funte.ogg",
+    "duration": 306.6002
+  },
+  {
+    "filename": "jeux.mp3",
+    "composer": "Maurice Ravel",
+    "title": "Jeux d’eau, M. 30",
+    "label": "Ravel · Jeux d’eau",
+    "performer": "Anna Sutyagina (piano, 2016)",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Ravel%27s_Jeux_d%27eau,_M._30_-_Anna_Sutyagina.ogg",
+    "duration": 361.14
+  },
+  {
+    "filename": "clair.mp3",
+    "composer": "Claude Debussy",
+    "title": "Clair de lune, Suite bergamasque",
+    "label": "Debussy · Clair de lune",
+    "performer": "Laurens Goedhart (piano, 2011)",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg",
+    "duration": 302.4207
+  },
+  {
+    "filename": "arabesque.mp3",
+    "composer": "Claude Debussy",
+    "title": "Première Arabesque",
+    "label": "Debussy · Arabesque No. 1",
+    "performer": "Patrizia Prati (piano), Museo del Romanticismo, Madrid, Wikimedia España / Rodelar",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Premi%C3%A8re_Arabesque_-_Patrizia_Prati.ogg",
+    "duration": 288.31
+  },
+  {
+    "filename": "fille.mp3",
+    "composer": "Claude Debussy",
+    "title": "La fille aux cheveux de lin, Préludes I, VIII",
+    "label": "Debussy · La fille aux cheveux de lin",
+    "performer": "Patrizia Prati (piano), Museo del Romanticismo, Madrid, Wikimedia España / Rodelar",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_I_Livre_Prelude_VIII..._%28...La_fille_aux_cheveux_de_lin%29_-_Patrizia_Prati.ogg",
+    "duration": 162.49
+  }
+]
