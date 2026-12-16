@@ -194,8 +194,8 @@ License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons
 Page | https://freesound.org/people/Pfannkuchn/sounds/342873/
 Direct download used | https://cdn.freesound.org/previews/342/342873_627541-hq.mp3
 Original upload | https://freesound.org/people/Pfannkuchn/sounds/342873/download/342873__pfannkuchn__wooden-door-1-opening-and-closing-with-different-speeds-and-articulations.wav
-Source start | 1.226000 s
-Edits | Kitchen door handle and release. Trim, 55 Hz high-pass and 6800 Hz low-pass, level, raised-cosine fades.
+Source start | 9.006000 s
+Edits | 0.910 s, HPF 130 Hz, LPF 3200 Hz, 0.070/0.140 s cosine fades. Separate 110 ms latch at source 5.39 s, 270–3900 Hz. Mono, level and transient mastering, 48 kHz MP3.
 
 assets/audio/door_close.mp3
 Source | Wooden door 1, opening and closing with different speeds and articulations
@@ -204,8 +204,8 @@ License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons
 Page | https://freesound.org/people/Pfannkuchn/sounds/342873/
 Direct download used | https://cdn.freesound.org/previews/342/342873_627541-hq.mp3
 Original upload | https://freesound.org/people/Pfannkuchn/sounds/342873/download/342873__pfannkuchn__wooden-door-1-opening-and-closing-with-different-speeds-and-articulations.wav
-Source start | 3.172000 s
-Edits | Solid wooden kitchen door closure. Trim, 45 Hz high-pass and 4000 Hz low-pass, level, raised-cosine fades.
+Source start | 13.725000 s
+Edits | 1.040 s, HPF 125 Hz, LPF 2850 Hz, 0.090/0.190 s cosine fades. Separate 110 ms latch at source 6.85 s, 270–3900 Hz. Mono, level and transient mastering, 48 kHz MP3.
 
 assets/audio/cabinet_open.mp3
 Source | Open/Close Cabinet Door with Soft Close
@@ -214,8 +214,8 @@ License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons
 Page | https://freesound.org/people/Erbsland-Music/sounds/634138/
 Direct download used | https://cdn.freesound.org/previews/634/634138_522747-hq.mp3
 Original upload | https://freesound.org/people/Erbsland-Music/sounds/634138/download/634138__erbsland-music__openclose-cabinet-door-with-soft-close.wav
-Source start | 0.036000 s
-Edits | Wooden soft-close cabinet, opening. Trim, 75 Hz high-pass and 6300 Hz low-pass, level, raised-cosine fades.
+Source start | 1.953000 s
+Edits | 0.470 s, HPF 135 Hz, LPF 3400 Hz, 0.034/0.160 s cosine fades. Mono, level and transient mastering, 48 kHz MP3.
 
 assets/audio/cabinet_close.mp3
 Source | Open/Close Cabinet Door with Soft Close
@@ -224,8 +224,8 @@ License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons
 Page | https://freesound.org/people/Erbsland-Music/sounds/634138/
 Direct download used | https://cdn.freesound.org/previews/634/634138_522747-hq.mp3
 Original upload | https://freesound.org/people/Erbsland-Music/sounds/634138/download/634138__erbsland-music__openclose-cabinet-door-with-soft-close.wav
-Source start | 2.999500 s
-Edits | Wooden soft-close cabinet, closing. Trim, 55 Hz high-pass and 4600 Hz low-pass, level, raised-cosine fades.
+Source start | 3.938000 s
+Edits | 0.490 s, HPF 145 Hz, LPF 3100 Hz, 0.042/0.180 s cosine fades. Mono, level and transient mastering, 48 kHz MP3.
 
 assets/audio/drawer_open.mp3
 Source | Furniture - Drawers open & close
@@ -234,8 +234,8 @@ License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons
 Page | https://freesound.org/people/Vrymaa/sounds/802695/
 Direct download used | https://cdn.freesound.org/previews/802/802695_13973196-hq.mp3
 Original upload | https://freesound.org/people/Vrymaa/sounds/802695/download/802695__vrymaa__furniture-drawers-open-close.wav
-Source start | 0.704000 s
-Edits | Wooden drawer, first slide. Trim, 70 Hz high-pass and 5300 Hz low-pass, level, raised-cosine fades.
+Source start | 6.210000 s
+Edits | 0.630 s, HPF 105 Hz, LPF 3500 Hz, 0.060/0.140 s cosine fades. Mono, level and transient mastering, 48 kHz MP3.
 
 assets/audio/drawer_close.mp3
 Source | Furniture - Drawers open & close
@@ -244,8 +244,8 @@ License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons
 Page | https://freesound.org/people/Vrymaa/sounds/802695/
 Direct download used | https://cdn.freesound.org/previews/802/802695_13973196-hq.mp3
 Original upload | https://freesound.org/people/Vrymaa/sounds/802695/download/802695__vrymaa__furniture-drawers-open-close.wav
-Source start | 2.447000 s
-Edits | Wooden drawer, return slide. Trim, 65 Hz high-pass and 4700 Hz low-pass, level, raised-cosine fades.
+Source start | 7.995000 s
+Edits | 0.660 s, HPF 115 Hz, LPF 3100 Hz, 0.062/0.180 s cosine fades. Mono, level and transient mastering, 48 kHz MP3.
 
 assets/audio/chair_swivel.mp3
 Source | Spinning - Short 3
@@ -264,8 +264,8 @@ License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons
 Page | https://freesound.org/people/Philip_Berger/sounds/788643/
 Direct download used | https://cdn.freesound.org/previews/788/788643_11135759-hq.mp3
 Original upload | https://freesound.org/people/Philip_Berger/sounds/788643/download/788643__philip_berger__light-switch-on.wav
-Source start | 0.101000 s
-Edits | Single light switch on. Trim, 100 Hz high-pass and 11500 Hz low-pass, level, raised-cosine fades.
+Source start | 0.108000 s
+Edits | 0.052 s, HPF 1500 Hz, LPF 5000 Hz, 0.002/0.016 s cosine fades. Mono, level and transient mastering, 48 kHz MP3.
 
 assets/audio/sofa_sit.mp3
 Source | couch quick rise up 3_bip.wav
@@ -274,8 +274,8 @@ License | CC0 1.0 Universal (Public Domain Dedication) | https://creativecommons
 Page | https://freesound.org/people/iggy1345/sounds/77254/
 Direct download used | https://cdn.freesound.org/previews/77/77254_1045209-hq.mp3
 Original upload | https://freesound.org/people/iggy1345/sounds/77254/download/77254__iggy1345__couch-quick-rise-up-3_bip.wav
-Source start | 8.856000 s
-Edits | Fabric couch, drop back onto cushions after sitting up. Trim, 62 Hz high-pass and 5100 Hz low-pass, level, raised-cosine fades.
+Source start | 5.210000 s
+Edits | 0.840 s, HPF 70 Hz, LPF 4500 Hz, 0.075/0.180 s cosine fades. Mono, level and transient mastering, 48 kHz MP3.
 
 assets/audio/room_ir.wav
 Source | Bedroom Impulse Response
