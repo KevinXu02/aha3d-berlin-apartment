@@ -169,3 +169,12 @@ body{--edge:16px;--top:calc(var(--edge) + env(safe-area-inset-top));--right-edge
 @media(max-height:400px) and (orientation:landscape){
  #nowPlaying{max-width:calc(100vw - 210px - env(safe-area-inset-left) - env(safe-area-inset-right))}
 }
+#nowPlaying .speaker{flex:none;opacity:.9;margin:0 6px 0 3px}
+#nowPlaying #pillVolume{flex:none;width:clamp(58px,8vw,104px);height:42px;margin:0 12px 0 0;cursor:pointer;touch-action:none;accent-color:#e1f6ef}
+@media(max-width:480px){
+ #nowPlaying{padding-left:12px}
+ #nowPlaying button{width:36px}
+ #piece{padding-right:5px}
+ #nowPlaying .speaker{margin:0 3px}
+ #nowPlaying #pillVolume{margin-right:4px}
+}

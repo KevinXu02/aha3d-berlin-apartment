@@ -309,3 +309,25 @@ assets/audio/clair.mp3 — Claude Debussy Clair de lune, Suite bergamasque — L
 assets/audio/arabesque.mp3 — Claude Debussy Première Arabesque — Patrizia Prati (piano), Museo del Romanticismo, Madrid, Wikimedia España / Rodelar — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ — https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Premi%C3%A8re_Arabesque_-_Patrizia_Prati.ogg
 assets/audio/fille.mp3 — Claude Debussy La fille aux cheveux de lin, Préludes I, VIII — Patrizia Prati (piano), Museo del Romanticismo, Madrid, Wikimedia España / Rodelar — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ — https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_I_Livre_Prelude_VIII..._%28...La_fille_aux_cheveux_de_lin%29_-_Patrizia_Prati.ogg
 assets/audio/tape_motor.mp3 —  Cassette Tape Motor — albertomarun (Caracas, 2018) — CC0 1.0 — https://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/albertomarun/sounds/423876/
+
+Apartment room tone and courtyard ambience
+Freesound | CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+Mono excerpts from the high-quality previews, filtered, level matched and looped with a two-second equal-power crossfade.
+
+site/assets/audio/room_tone.mp3
+Soft Room Tone | callmethefoo
+https://freesound.org/people/callmethefoo/sounds/744447/
+https://cdn.freesound.org/previews/744/744447_14793871-hq.mp3
+Excerpt | 25–47 s
+
+site/assets/audio/courtyard_day.mp3
+City_Park_Ambiance_Birds_Trees_Wind_Morning_Breeze_(Stereo).flac | Sahand.Zangeneh
+https://freesound.org/people/Sahand.Zangeneh/sounds/704206/
+https://cdn.freesound.org/previews/704/704206_10954437-hq.mp3
+Excerpt | 24–46 s
+
+site/assets/audio/courtyard_night.mp3
+Evening park quiet ambiance | Federico_Casazza
+https://freesound.org/people/Federico_Casazza/sounds/539824/
+https://cdn.freesound.org/previews/539/539824_2549389-hq.mp3
+Excerpt | 141–163 s
