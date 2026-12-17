@@ -331,3 +331,13 @@ Evening park quiet ambiance | Federico_Casazza
 https://freesound.org/people/Federico_Casazza/sounds/539824/
 https://cdn.freesound.org/previews/539/539824_2549389-hq.mp3
 Excerpt | 141–163 s
+
+Morning bird calls | CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+City_Park_Ambiance_Birds_Trees_Wind_Morning_Breeze_(Stereo).flac by Sahand.Zangeneh
+https://freesound.org/people/Sahand.Zangeneh/sounds/704206/
+https://cdn.freesound.org/previews/704/704206_10954437-hq.mp3
+Mono excerpts from the preview, filtered at 400 Hz and 4500 Hz, faded and level matched.
+audio/bird1.mp3 | 45.45–46.69 s
+audio/bird2.mp3 | 62.65–63.81 s
+audio/bird3.mp3 | 67.95–69.31 s
