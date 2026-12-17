@@ -277,6 +277,14 @@ Original upload | https://freesound.org/people/iggy1345/sounds/77254/download/77
 Source start | 5.210000 s
 Edits | 0.840 s, HPF 70 Hz, LPF 4500 Hz, 0.075/0.180 s cosine fades. Mono, level and transient mastering, 48 kHz MP3.
 
+assets/audio/music_ir.wav
+Source | IR OrchestraRoom, ESMUC orchestra room, Barcelona. Balloon pop recorded with Zoom H5, 2026-05-06.
+Author | ana.conser
+License | CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/ana.conser/sounds/853196/
+Direct download used | https://cdn.freesound.org/previews/853/853196_17886086-hq.ogg
+Edits | Stereo 44.1 kHz PCM16. Butterworth 65 Hz high-pass and 4200 Hz low-pass. Removed first 12 ms of direct excitation, 1 ms fade-in and 60 ms fade-out, linked peak scaling. No added reflections or time stretching.
+
 assets/audio/room_ir.wav
 Source | Bedroom Impulse Response
 Author | Fission9
@@ -299,10 +307,9 @@ Edits | Low setting, 40 Hz high-pass, 5600 Hz low-pass. Correlation-aligned 160 
 
 Berlin v12 • Audio credits
 Mono MP3 adaptations with silence trimming, level matching and peak control. Cassette motor excerpt filtered and crossfaded. Each adaptation distributed under the corresponding terms below.
-IMSLP marks the underlying Rhapsody non-PD in the US until 1 January 2030. Recording license alone does not clear US distribution.
 assets/audio/chopin.mp3 — Frédéric Chopin Nocturne in E-flat major, Op. 9 No. 2 — Frank Levy (piano), Musopen — Set Chopin Free — Public Domain (Musopen dedication) — https://creativecommons.org/publicdomain/mark/1.0/ — https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_%28Frank_Levy%29.flac
 assets/audio/nocturne27.mp3 — Frédéric Chopin Nocturne in D-flat major, Op. 27 No. 2 — Frank Levy (piano), Musopen — Set Chopin Free — Public Domain (Musopen dedication) — https://creativecommons.org/publicdomain/mark/1.0/ — https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._8_in_D-flat_major,_Op._27_No._2_%28Frank_Levy%29.flac
-assets/audio/paganini18.mp3 — Sergei Rachmaninoff Rhapsody on a Theme of Paganini, Op. 43, Variation 18 (Andante cantabile) — Constantin Stephan (piano, 2025), transcription by Laurent Le Coustumer — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ — https://imslp.org/wiki/Rhapsody_on_a_Theme_of_Paganini,_Op.43_%28Rachmaninoff,_Sergei%29#IMSLP955058
+assets/audio/rach23no4.mp3 — Sergei Rachmaninoff Prelude in D major, Op. 23 No. 4 (Andante cantabile) — Luis Kolodin (piano, 2020) — CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/ — https://imslp.org/wiki/10_Preludes,_Op.23_(Rachmaninoff,_Sergei)#IMSLP848152
 assets/audio/pavane.mp3 — Maurice Ravel Pavane pour une infante défunte — Thérèse Dussaut (piano), recorded by Glenn White, Seattle 1976, Pandora Music — CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/ — https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Th%C3%A9r%C3%A8se_Dussaut_-_Pavane_pour_une_infante_d%C3%A9funte.ogg
 assets/audio/jeux.mp3 — Maurice Ravel Jeux d’eau, M. 30 — Anna Sutyagina (piano, 2016) — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/ — https://commons.wikimedia.org/wiki/File:Ravel%27s_Jeux_d%27eau,_M._30_-_Anna_Sutyagina.ogg
 assets/audio/clair.mp3 — Claude Debussy Clair de lune, Suite bergamasque — Laurens Goedhart (piano, 2011) — CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/ — https://commons.wikimedia.org/wiki/File:Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg
