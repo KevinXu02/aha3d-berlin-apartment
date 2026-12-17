@@ -321,10 +321,10 @@ https://cdn.freesound.org/previews/744/744447_14793871-hq.mp3
 Excerpt | 25–47 s
 
 site/assets/audio/courtyard_day.mp3
-City_Park_Ambiance_Birds_Trees_Wind_Morning_Breeze_(Stereo).flac | Sahand.Zangeneh
-https://freesound.org/people/Sahand.Zangeneh/sounds/704206/
-https://cdn.freesound.org/previews/704/704206_10954437-hq.mp3
-Excerpt | 24–46 s
+Wind in Trees | bone666138
+https://freesound.org/people/bone666138/sounds/520183/
+https://cdn.freesound.org/previews/520/520183_285997-hq.mp3
+Excerpt | 72–94 s
 
 site/assets/audio/courtyard_night.mp3
 Evening park quiet ambiance | Federico_Casazza
