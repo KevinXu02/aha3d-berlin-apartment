@@ -108,7 +108,7 @@ body{--edge:16px;--top:calc(var(--edge) + env(safe-area-inset-top));--right-edge
 }
 #settings[open]{display:grid;place-items:center;grid-template-rows:minmax(0,1fr)}
 #sheet,.touch #sheet{max-height:100%;overflow-y:auto}
-#nowPlaying,#quick,#touch #light,#touch #stand{
+#nowPlaying::before,#playlist,#quick,#touch #light,#touch #stand{
  background:rgba(24,28,34,.28);border:1px solid rgba(255,255,255,.24);
  -webkit-backdrop-filter:blur(18px) saturate(165%);backdrop-filter:blur(18px) saturate(165%);
  box-shadow:inset 0 1px 0 #ffffff47,0 5px 20px #0a101923,0 1px 4px #0002;
@@ -153,13 +153,16 @@ body{--edge:16px;--top:calc(var(--edge) + env(safe-area-inset-top));--right-edge
  position:fixed;left:calc(var(--edge) + env(safe-area-inset-left));top:var(--top);
  display:flex;align-items:center;border-radius:28px;padding:4px 6px 4px 18px;height:54px;
  max-width:calc(100vw - 2 * var(--edge) - env(safe-area-inset-left) - env(safe-area-inset-right));
- background:rgba(24,28,34,.43);touch-action:none
+ width:470px;isolation:isolate;z-index:2
 }
-#piece{font-size:13px;line-height:1.25;font-weight:500;padding-right:12px;border-right:1px solid #fff4;overflow:hidden;max-height:2.5em}
+#nowPlaying::before{
+ content:"";position:absolute;inset:0;border-radius:inherit;z-index:-1;background:rgba(24,28,34,.43)
+}
+#piece{font-size:13px;line-height:1.25;font-weight:500;overflow:hidden;max-height:2.5em}
 [data-music]{font:24px/1 system-ui;padding:0;touch-action:manipulation}
-#nowPlaying button{width:44px;height:44px;flex:none;border:none;border-radius:50%;background:none}
+#nowPlaying [data-music]{width:44px;height:44px;flex:none;border:none;border-radius:50%;background:none}
 #nowPlaying #playMusic{font-size:13px;background:#ffffff19;letter-spacing:1px}
-#nowPlaying button:hover,#nowPlaying #playMusic:hover{background:#ffffff30}
+#nowPlaying [data-music]:hover,#nowPlaying #playMusic:hover{background:#ffffff30}
 .nohud #nowPlaying,body:has(#settings[open]) #nowPlaying{display:none}
 @media(max-width:850px){
  #nowPlaying{top:calc(var(--top) + 62px)}
@@ -173,8 +176,40 @@ body{--edge:16px;--top:calc(var(--edge) + env(safe-area-inset-top));--right-edge
 #nowPlaying #pillVolume{flex:none;width:clamp(58px,8vw,104px);height:42px;margin:0 12px 0 0;cursor:pointer;touch-action:none;accent-color:#e1f6ef}
 @media(max-width:480px){
  #nowPlaying{padding-left:12px}
- #nowPlaying button{width:36px}
+ #nowPlaying [data-music]{width:36px}
  #piece{padding-right:5px}
  #nowPlaying .speaker{margin:0 3px}
  #nowPlaying #pillVolume{margin-right:4px}
+}
+
+#playlistToggle{
+ display:flex;align-items:center;justify-content:space-between;text-align:left;gap:6px;
+ flex:1;min-width:0;height:44px;border:0;background:none;padding:0 10px 0 0;
+ color:white;text-shadow:0 1px 3px #0006
+}
+#playlistToggle span:last-child{color:#ffe1b0;transition:transform .2s;font-size:16px}
+#playlistToggle[aria-expanded=true] span:last-child{transform:rotate(180deg)}
+#playlistToggle:hover{color:#ffe3b8}
+#playlist{
+ position:absolute;top:calc(100% + 9px);left:0;width:100%;padding:7px;
+ max-height:min(52vh,380px);overflow-y:auto;overscroll-behavior:contain;
+ touch-action:pan-y;-webkit-overflow-scrolling:touch;scrollbar-width:thin;
+ scrollbar-color:#ffe4bf59 transparent;border-radius:21px;border-color:#ffe2bf50;
+ background:rgba(28,26,25,.63);counter-reset:track;
+ transition:opacity .17s,transform .17s,visibility .17s
+}
+#playlist[inert]{visibility:hidden;opacity:0;transform:translateY(-6px);pointer-events:none}
+#playlist button{
+ display:flex;align-items:center;width:100%;min-height:44px;text-align:left;gap:13px;
+ border:0;border-radius:14px;background:none;color:#fffcf6;font-size:14px;
+ padding:8px 13px;font-weight:500;counter-increment:track
+}
+#playlist button::before{
+ content:counter(track,decimal-leading-zero);font-size:12px;font-variant-numeric:tabular-nums;color:#ffffffa8
+}
+@media(hover:hover){#playlist button:hover{background:#ffffff13}}
+#playlist button[aria-current]{background:#ffce881f;color:#ffdfae;box-shadow:inset 0 0 0 1px #ffdda329}
+#playlist button[aria-current]::before{color:inherit}
+#playlist button[aria-current]::after{
+ content:"";margin-left:auto;flex:none;width:6px;height:6px;border-radius:50%;background:#ffdda3;box-shadow:0 0 9px #ffbd6a
 }

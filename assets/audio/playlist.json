@@ -87,5 +87,137 @@
     "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
     "source": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_I_Livre_Prelude_VIII..._%28...La_fille_aux_cheveux_de_lin%29_-_Patrizia_Prati.ogg",
     "duration": 162.49
+  },
+  {
+    "filename": "nocturne20.mp3",
+    "composer": "Frédéric Chopin",
+    "title": "Nocturne in C-sharp minor, Op. posth., B. 49",
+    "label": "Chopin · Nocturne in C♯ minor",
+    "performer": "Frank Levy (piano), Musopen — Set Chopin Free",
+    "license": "Public Domain (Musopen dedication)",
+    "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._20_in_C-sharp_minor%2C_B._49_%28Frank_Levy%29.flac",
+    "duration": 221.71
+  },
+  {
+    "filename": "raindrop.mp3",
+    "composer": "Frédéric Chopin",
+    "title": "Prelude in D-flat major, Op. 28 No. 15, “Raindrop”",
+    "label": "Chopin · Raindrop Prelude",
+    "performer": "Ivan Ilić (piano), recorded by Judith Carpentier-Dupont, Paris 2005",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://imslp.org/wiki/Preludes%2C_Op.28_%28Chopin%2C_Fr%C3%A9d%C3%A9ric%29#IMSLP110301",
+    "duration": 263.57
+  },
+  {
+    "filename": "waltz64.mp3",
+    "composer": "Frédéric Chopin",
+    "title": "Waltz in C-sharp minor, Op. 64 No. 2",
+    "label": "Chopin · Waltz Op. 64 No. 2",
+    "performer": "Olga Gurevich (piano), Musopen — Set Chopin Free",
+    "license": "Public Domain (Musopen dedication)",
+    "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._7_in_C-sharp_minor%2C_Op._64_No._2_%28Olga_Gurevich%29.flac",
+    "duration": 227.95
+  },
+  {
+    "filename": "reverie.mp3",
+    "composer": "Claude Debussy",
+    "title": "Rêverie, L. 68",
+    "label": "Debussy · Rêverie",
+    "performer": "Luis Kolodin (piano), 2020",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://imslp.org/wiki/R%C3%AAverie_%28Debussy%2C_Claude%29#IMSLP805131",
+    "duration": 255.17
+  },
+  {
+    "filename": "arabesque2.mp3",
+    "composer": "Claude Debussy",
+    "title": "Deuxième Arabesque",
+    "label": "Debussy · Arabesque No. 2",
+    "performer": "Patrizia Prati (piano), Museo del Romanticismo, Madrid 2016, Wikimedia España / Rodelar",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Deuxi%C3%A8me_Arabesque_-_Patrizia_Prati.ogg",
+    "duration": 234.44
+  },
+  {
+    "filename": "menuet.mp3",
+    "composer": "Maurice Ravel",
+    "title": "Sonatine, M. 40, II. Mouvement de menuet",
+    "label": "Ravel · Sonatine · Menuet",
+    "performer": "Irene Posviatovska (piano), Lviv Conservatory / Wikimedia Ukraine, 2014",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Sonatine_-_2._Mouvement_de_menuet.flac",
+    "duration": 194.48
+  },
+  {
+    "filename": "gymnopedie.mp3",
+    "composer": "Erik Satie",
+    "title": "Gymnopédie No. 1, Lent et douloureux",
+    "label": "Satie · Gymnopédie No. 1",
+    "performer": "Robin Alciatore (piano), Musopen",
+    "license": "Public Domain (Robin Alciatore dedication)",
+    "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg",
+    "duration": 179.58
+  },
+  {
+    "filename": "gnossienne.mp3",
+    "composer": "Erik Satie",
+    "title": "Gnossienne No. 1",
+    "label": "Satie · Gnossienne No. 1",
+    "performer": "Luis Kolodin (piano), 2020",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://imslp.org/wiki/Gnossiennes_%28Satie%2C_Erik%29#IMSLP849067",
+    "duration": 199.02
+  },
+  {
+    "filename": "consolation.mp3",
+    "composer": "Franz Liszt",
+    "title": "Consolation No. 3 in D-flat major, S. 172",
+    "label": "Liszt · Consolation No. 3",
+    "performer": "Benedict Kramer (piano), recorded by Tobias Lohner, 2005",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Franz_Liszt_-_Consolation_No._3%2C_Lento_placido.ogg",
+    "duration": 219.19
+  },
+  {
+    "filename": "liebestraum.mp3",
+    "composer": "Franz Liszt",
+    "title": "Liebestraum No. 3 in A-flat major, S. 541",
+    "label": "Liszt · Liebestraum No. 3",
+    "performer": "Martha Goldstein (piano), Al Goldstein collection, Pandora Music, Pan 109",
+    "license": "CC BY-SA 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Franz_Liszt_-_Liebestraum%2C_Ab_Major.ogg",
+    "duration": 264.2
+  },
+  {
+    "filename": "traumerei.mp3",
+    "composer": "Robert Schumann",
+    "title": "Träumerei, Kinderszenen, Op. 15 No. 7",
+    "label": "Schumann · Träumerei",
+    "performer": "Chiara Bertoglio (piano)",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+    "source": "https://imslp.org/wiki/Kinderszenen%2C_Op.15_%28Schumann%2C_Robert%29#IMSLP297330",
+    "duration": 158.47
+  },
+  {
+    "filename": "intermezzo.mp3",
+    "composer": "Johannes Brahms",
+    "title": "Intermezzo in A major, Op. 118 No. 2",
+    "label": "Brahms · Intermezzo Op. 118 No. 2",
+    "performer": "Carlos Gardels (piano), Piano Society / Musopen",
+    "license": "Public Domain (Musopen dedication)",
+    "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_klavierstucke%2C_op._118_-_ii._intermezzo.ogg",
+    "duration": 325.66
   }
 ]

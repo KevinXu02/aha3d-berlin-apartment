@@ -341,3 +341,66 @@ Mono excerpts from the preview, filtered at 400 Hz and 4500 Hz, faded and level 
 audio/bird1.mp3 | 45.45–46.69 s
 audio/bird2.mp3 | 62.65–63.81 s
 audio/bird3.mp3 | 67.95–69.31 s
+
+Berlin v18 • Piano recordings
+Each recording below was downmixed to mono, trimmed for silence where present, faded at the edges, loudness matched, peak limited and encoded as 44.1 kHz 128 kbps MP3. Each adaptation retains the listed terms. No additional territory notices were identified on these source pages.
+
+assets/audio/nocturne20.mp3 — Frédéric Chopin, Nocturne in C-sharp minor, Op. posth., B. 49
+Piano credit | Frank Levy (piano), Musopen — Set Chopin Free
+Terms | Public Domain (Musopen dedication) — https://creativecommons.org/publicdomain/mark/1.0/
+Source | https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._20_in_C-sharp_minor%2C_B._49_%28Frank_Levy%29.flac
+
+assets/audio/raindrop.mp3 — Frédéric Chopin, Prelude in D-flat major, Op. 28 No. 15, “Raindrop”
+Piano credit | Ivan Ilić (piano), recorded by Judith Carpentier-Dupont, Paris 2005
+Terms | CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+Source | https://imslp.org/wiki/Preludes%2C_Op.28_%28Chopin%2C_Fr%C3%A9d%C3%A9ric%29#IMSLP110301
+
+assets/audio/waltz64.mp3 — Frédéric Chopin, Waltz in C-sharp minor, Op. 64 No. 2
+Piano credit | Olga Gurevich (piano), Musopen — Set Chopin Free
+Terms | Public Domain (Musopen dedication) — https://creativecommons.org/publicdomain/mark/1.0/
+Source | https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._7_in_C-sharp_minor%2C_Op._64_No._2_%28Olga_Gurevich%29.flac
+
+assets/audio/reverie.mp3 — Claude Debussy, Rêverie, L. 68
+Piano credit | Luis Kolodin (piano), 2020
+Terms | CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Source | https://imslp.org/wiki/R%C3%AAverie_%28Debussy%2C_Claude%29#IMSLP805131
+
+assets/audio/arabesque2.mp3 — Claude Debussy, Deuxième Arabesque
+Piano credit | Patrizia Prati (piano), Museo del Romanticismo, Madrid 2016, Wikimedia España / Rodelar
+Terms | CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Source | https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Deuxi%C3%A8me_Arabesque_-_Patrizia_Prati.ogg
+
+assets/audio/menuet.mp3 — Maurice Ravel, Sonatine, M. 40, II. Mouvement de menuet
+Piano credit | Irene Posviatovska (piano), Lviv Conservatory / Wikimedia Ukraine, 2014
+Terms | CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/
+Source | https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Sonatine_-_2._Mouvement_de_menuet.flac
+
+assets/audio/gymnopedie.mp3 — Erik Satie, Gymnopédie No. 1, Lent et douloureux
+Piano credit | Robin Alciatore (piano), Musopen
+Terms | Public Domain (Robin Alciatore dedication) — https://creativecommons.org/publicdomain/mark/1.0/
+Source | https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg
+
+assets/audio/gnossienne.mp3 — Erik Satie, Gnossienne No. 1
+Piano credit | Luis Kolodin (piano), 2020
+Terms | CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Source | https://imslp.org/wiki/Gnossiennes_%28Satie%2C_Erik%29#IMSLP849067
+
+assets/audio/consolation.mp3 — Franz Liszt, Consolation No. 3 in D-flat major, S. 172
+Piano credit | Benedict Kramer (piano), recorded by Tobias Lohner, 2005
+Terms | CC BY-SA 4.0 — https://creativecommons.org/licenses/by-sa/4.0/
+Source | https://commons.wikimedia.org/wiki/File:Franz_Liszt_-_Consolation_No._3%2C_Lento_placido.ogg
+
+assets/audio/liebestraum.mp3 — Franz Liszt, Liebestraum No. 3 in A-flat major, S. 541
+Piano credit | Martha Goldstein (piano), Al Goldstein collection, Pandora Music, Pan 109
+Terms | CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/
+Source | https://commons.wikimedia.org/wiki/File:Franz_Liszt_-_Liebestraum%2C_Ab_Major.ogg
+
+assets/audio/traumerei.mp3 — Robert Schumann, Träumerei, Kinderszenen, Op. 15 No. 7
+Piano credit | Chiara Bertoglio (piano)
+Terms | CC BY 3.0 — https://creativecommons.org/licenses/by/3.0/
+Source | https://imslp.org/wiki/Kinderszenen%2C_Op.15_%28Schumann%2C_Robert%29#IMSLP297330
+
+assets/audio/intermezzo.mp3 — Johannes Brahms, Intermezzo in A major, Op. 118 No. 2
+Piano credit | Carlos Gardels (piano), Piano Society / Musopen
+Terms | Public Domain (Musopen dedication) — https://creativecommons.org/publicdomain/mark/1.0/
+Source | https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_klavierstucke%2C_op._118_-_ii._intermezzo.ogg

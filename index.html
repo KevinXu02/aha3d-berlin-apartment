@@ -25,7 +25,10 @@
  <button id="menu" aria-label="Room settings" aria-controls="settings" title="Room settings"><svg viewBox="0 0 24 24"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button>
 </div>
 <div id="nowPlaying" role="group" aria-label="Now playing" hidden>
- <span id="piece" aria-live="polite"></span>
+ <button id="playlistToggle" aria-expanded="false" aria-controls="playlist">
+  <span id="piece" aria-live="polite"></span><span aria-hidden="true">▾</span>
+ </button>
+ <div id="playlist" role="group" aria-label="Playlist" inert></div>
  <button data-music="-1" aria-label="Previous track">‹</button>
  <button data-music="0" id="playMusic" aria-label="Pause music">❚❚</button>
  <button data-music="1" aria-label="Next track">›</button>
