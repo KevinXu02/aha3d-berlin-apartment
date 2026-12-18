@@ -513,3 +513,73 @@ The Stanford 3D Scanning Repository, bun_zipper.ply
 https://graphics.stanford.edu/data/3Dscanrep/
 https://graphics.stanford.edu/pub/3Dscanrep/bunny.tar.gz
 Decimated, smooth shaded, UV mapped and relit in a miniature Cornell box.
+
+
+Berlin Apartment v25
+Living Room models, decimated and relit. Poly Haven CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+potted_plant_01 — https://polyhaven.com/a/potted_plant_01
+potted_plant_02 — https://polyhaven.com/a/potted_plant_02
+potted_plant_04 — https://polyhaven.com/a/potted_plant_04
+ceramic_vase_02 — https://polyhaven.com/a/ceramic_vase_02
+
+Lunar globe and lunar exterior
+NASA / GSFC / Arizona State University, LRO / LROC WAC color map.
+https://svs.gsfc.nasa.gov/4720/
+https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/lroc_color_poles_2k.tif
+Resampled with warm grayscale grading. Relief normals estimated from brightness, not elevation measurements. Illustrative terrain and Earth size.
+Earth maps from the Three.js planet examples, Blue Marble imagery. Converted to WebP, with cloud opacity extracted.
+https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_atmos_2048.jpg
+https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_clouds_1024.png
+https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_lights_2048.png
+https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_normal_2048.jpg
+https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/textures/planets/earth_specular_2048.jpg
+
+Cassette recordings
+Kevin MacLeod (incompetech.com) — Licensed under Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+NASA Apollo 11 historical mission audio — public domain US federal government recordings
+https://www.nasa.gov/historical-sounds/
+Tracks level matched and transcoded to stereo or mono MP3. No endorsement implied.
+tape2_1.mp3 | Funkorama | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3
+tape2_2.mp3 | Cold Funk | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cold%20Funk.mp3
+tape2_3.mp3 | Funky Chunk | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funky%20Chunk.mp3
+tape2_4.mp3 | Funk Game Loop | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funk%20Game%20Loop.mp3
+tape3_1.mp3 | Slow Burn | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Slow%20Burn.mp3
+tape3_2.mp3 | Dark Walk | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Walk.mp3
+tape3_3.mp3 | Immersed | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Immersed.mp3
+tape3_4.mp3 | On the Shore | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20the%20Shore.mp3
+tape4_1.mp3 | Floating Cities | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating%20Cities.mp3
+tape4_2.mp3 | Mesmerize | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mesmerize.mp3
+tape4_3.mp3 | Dream Culture | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dream%20Culture.mp3
+tape4_4.mp3 | Tranquility Base · Mission Control | NASA / Apollo 11 | Public Domain | https://www.nasa.gov/wp-content/uploads/2015/01/590333main_ringtone_eagleHasLanded_extended.mp3
+tape4_5.mp3 | The Eagle Has Landed | NASA / Apollo 11 | Public Domain | https://www.nasa.gov/wp-content/uploads/2015/01/569462main_eagle_has_landed.mp3
+
+apollo_beep.mp3 — excerpt of the original radio tone in NASA Apollo 11 Eagle Has Landed, 0.23–0.72 s, public domain
+https://www.nasa.gov/wp-content/uploads/2015/01/569462main_eagle_has_landed.mp3
+tape_insert.mp3 — edited, layered and pitched real mechanical samples, CC0 1.0
+Cassette Tape Motor — albertomarun — https://freesound.org/people/albertomarun/sounds/423876/
+Light Switch on — Philip_Berger — https://freesound.org/people/Philip_Berger/sounds/788643/
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Additional source recordings downloaded for selection only, excluded from the site audio.
+Airport Lounge | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Airport%20Lounge.mp3
+Almost in F | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Almost%20in%20F.mp3
+Atlantean Twilight | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Atlantean%20Twilight.mp3
+Deep Relaxation | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deep%20Relaxation.mp3
+Despair and Triumph | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Despair%20and%20Triumph.mp3
+Dispersion Relation | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dispersion%20Relation.mp3
+Ether Disco | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ether%20Disco.mp3
+Getting it Done | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Getting%20it%20Done.mp3
+Impact Prelude | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3
+Leaving Home | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Leaving%20Home.mp3
+Lightless Dawn | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3
+Local Forecast | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast.mp3
+Midnight Tale | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Midnight%20Tale.mp3
+Perspectives | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Perspectives.mp3
+Reaching Out | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Reaching%20Out.mp3
+Rock on Chicago | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Rock%20on%20Chicago.mp3
+Sovereign | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sovereign.mp3
+The Complex | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Complex.mp3
+The Descent | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Descent.mp3
+The Snow Queen | Kevin MacLeod (incompetech.com) | CC BY 4.0 | https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Snow%20Queen.mp3

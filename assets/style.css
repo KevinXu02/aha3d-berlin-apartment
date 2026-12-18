@@ -213,3 +213,22 @@ body{--edge:16px;--top:calc(var(--edge) + env(safe-area-inset-top));--right-edge
 #playlist button[aria-current]::after{
  content:"";margin-left:auto;flex:none;width:6px;height:6px;border-radius:50%;background:#ffdda3;box-shadow:0 0 9px #ffbd6a
 }
+#playlist .tapeTabs{position:sticky;top:-7px;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);background:#211e1cfa;border-radius:14px;padding:3px;margin-bottom:5px}
+#playlist .tapeTabs button{font-size:11px;line-height:1.18;counter-increment:none;padding:4px;justify-content:center;text-align:center;color:#e8e2d9}
+#playlist .tapeTabs button::before{content:none}
+#playlist .tapeTabs button[aria-pressed=true]{background:#f6dfb7;color:#302419}
+#inspect,#aperture{position:fixed;inset:0;z-index:100}
+#inspect{touch-action:none;background:radial-gradient(ellipse at 50% 44%,transparent 28%,#0c0c1099 80%,#09090bda);animation:appear .35s ease-out;cursor:grab}
+#inspect:active{cursor:grabbing}
+#inspect section,#orbit{position:fixed;left:50%;transform:translateX(-50%);text-align:center;color:#fff9f0;background:#211f1dda;border:1px solid #fff3;box-shadow:0 12px 50px #0004;border-radius:25px;backdrop-filter:blur(17px);-webkit-backdrop-filter:blur(17px)}
+#inspect section{bottom:max(env(safe-area-inset-bottom),4vh);width:min(94vw,480px);padding:16px;cursor:auto}
+#inspect strong{font:550 24px/1.12 system-ui,sans-serif}
+#inspect p{margin:6px 0 13px;color:#e4ddd4;font-size:13px}
+#inspect button,#orbit button{border:none;border-radius:22px;background:#ffffff15;color:inherit;min-height:40px;padding:8px 14px;font:inherit;cursor:pointer;margin:2px}
+#inspect button:first-of-type{background:#f3d7a8;color:#33251c}
+#orbit{z-index:6;bottom:max(12px,env(safe-area-inset-bottom));padding:2px;white-space:nowrap;font-size:12px}
+.examining :is(#touch,#nowPlaying,#quick,#keys,#action,#orbit,#reticle,#utilities),.nohud #orbit{display:none}
+#aperture{pointer-events:none;background:radial-gradient(ellipse,#1c2026,#010205);opacity:0;transition:opacity 1.2s ease-in-out}
+#aperture.closed{opacity:1}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@media(max-height:530px){#inspect section{padding:6px;bottom:5px}#inspect strong{font-size:20px}#inspect p{margin:2px}}
