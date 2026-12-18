@@ -597,3 +597,25 @@ Texture (1k, diffuse / roughness / OpenGL normal) white_oak_veneer https://polyh
 Model (glTF 1k) wooden_bowl_01 https://polyhaven.com/a/wooden_bowl_01
 Model (glTF 1k) wooden_cutting_board https://polyhaven.com/a/wooden_cutting_board
 Model (glTF 1k) wooden_spoon https://polyhaven.com/a/wooden_spoon
+
+Study v26 — Poly Haven, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+Texture (1k, diffuse / roughness / OpenGL normal) brown_leather https://polyhaven.com/a/brown_leather
+Texture (1k, diffuse / roughness / OpenGL normal) long_white_tiles https://polyhaven.com/a/long_white_tiles
+Texture (1k, diffuse / roughness / OpenGL normal) metal_plate https://polyhaven.com/a/metal_plate
+Texture (1k, diffuse / roughness / OpenGL normal) oak_wood_planks https://polyhaven.com/a/oak_wood_planks
+Model (glTF 1k) pot_enamel_01 https://polyhaven.com/a/pot_enamel_01
+Texture (1k, diffuse / roughness / OpenGL normal) rubber_tiles https://polyhaven.com/a/rubber_tiles
+Model (glTF 1k) vintage_electric_kettle https://polyhaven.com/a/vintage_electric_kettle
+Model (glTF 1k) vintage_microwave https://polyhaven.com/a/vintage_microwave
+Texture (1k, diffuse / roughness / OpenGL normal) white_oak_veneer https://polyhaven.com/a/white_oak_veneer
+Model (glTF 1k) wooden_bowl_01 https://polyhaven.com/a/wooden_bowl_01
+Model (glTF 1k) wooden_cutting_board https://polyhaven.com/a/wooden_cutting_board
+Model (glTF 1k) wooden_spoon https://polyhaven.com/a/wooden_spoon
+
+Study v27 additions — Poly Haven CC0 1.0, glTF with 1k PBR maps from v25
+https://polyhaven.com/a/potted_plant_01
+https://polyhaven.com/a/potted_plant_02
+https://polyhaven.com/a/potted_plant_04
+https://polyhaven.com/a/ceramic_vase_02
+https://polyhaven.com/a/painted_plaster_wall (roughness and normal via v26_living)
+Headphones and writing pen modeled for this scene.
