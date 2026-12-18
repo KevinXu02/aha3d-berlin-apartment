@@ -507,3 +507,9 @@ Brown Leather by Rob Tuytel
 https://polyhaven.com/a/brown_leather
 Diffuse, OpenGL normal and roughness maps from the 1K sets, resized to 512 px.
 The textiles use neutralized albedo with individual garment dyes.
+
+Stanford Bunny — Stanford Computer Graphics Laboratory
+The Stanford 3D Scanning Repository, bun_zipper.ply
+https://graphics.stanford.edu/data/3Dscanrep/
+https://graphics.stanford.edu/pub/3Dscanrep/bunny.tar.gz
+Decimated, smooth shaded, UV mapped and relit in a miniature Cornell box.
