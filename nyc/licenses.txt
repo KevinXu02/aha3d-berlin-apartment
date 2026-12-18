@@ -1,0 +1,105 @@
+NYC Apartment • Audio
+
+Three original instrumental miniatures for this apartment
+track0.mp3  Stoop in Spring • piano, guitar and brushes
+track1.mp3  Late Local • piano and found percussion
+track2.mp3  East River • piano and guitar
+
+Original arrangements, recorded one-shot instruments, processed domestic
+percussion and room convolution. Mono MP3, matched to approximately −18 LUFS.
+The playlist uses repitched extracts as instruments. The piano adds velocity-sensitive
+string synthesis to the recorded attack through Web Audio.
+
+Piano source for hammer0.wav and all three tracks
+Frédéric Chopin, Nocturne in E-flat major Op. 9 No. 2 • Frank Levy, piano
+Musopen, Set Chopin Free • public domain score and public domain performance
+https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_%28Frank_Levy%29.flac
+https://creativecommons.org/publicdomain/mark/1.0/
+The isolated opening B-flat was trimmed to 554 ms, high-pass filtered and faded.
+
+CC0 1.0 Universal recordings from Freesound
+https://creativecommons.org/publicdomain/zero/1.0/
+The recordings below were edited from the high-quality preview files.
+Point sounds were mixed to mono, level matched and resampled at 24 kHz.
+The room impulse retains its original stereo width. Loop edits use a
+rotated 250 ms equal-power crossfade.
+
+track0.mp3 and track2.mp3 • Clean G Chord • loudernoises
+https://freesound.org/people/loudernoises/sounds/452845/
+Electric guitar, repitched and shaped with a soft envelope.
+
+wood0.wav to wood3.wav and tile0.wav to tile3.wav • Walking Footsteps on Wood • sillygrizzlies
+https://freesound.org/people/sillygrizzlies/sounds/635058/
+Four isolated contacts, rumble and hiss cleanup, transient mastering.
+The tile variations use a pitch lift, brighter impact and a short reflected tap.
+One wood impact also supplies the low drum in tracks 0 and 1.
+
+rug0.wav to rug3.wav • Footsteps Carpet • LewisEmmott5
+https://freesound.org/people/LewisEmmott5/sounds/732573/
+Four trimmed impacts with short fades and reduced treble.
+
+door0.wav and close0.wav • Wooden door 1 • Pfannkuchn
+https://freesound.org/people/Pfannkuchn/sounds/342873/
+Trimmed opening and closing movements with separate latches, shortened to match the swing.
+
+cabinet0.wav and cabinet_close0.wav • Open/Close Cabinet Door with Soft Close • Erbsland-Music
+https://freesound.org/people/Erbsland-Music/sounds/634138/
+Separate opening and closing takes with rumble cleanup.
+
+drawer0.wav and drawer_close0.wav • Furniture - Drawers open & close • Vrymaa
+https://freesound.org/people/Vrymaa/sounds/802695/
+Isolated and filtered wood slides.
+
+click0.wav • Light Switch on • Philip_Berger
+https://freesound.org/people/Philip_Berger/sounds/788643/
+52 ms contact with a narrow passband. Also used in track 1 as percussion.
+
+sit0.wav and stand0.wav • couch quick rise up 3_bip.wav • iggy1345
+https://freesound.org/people/iggy1345/sounds/77254/
+Upholstery movement with a reversed, pitched edit for standing.
+Filtered transients also provide brushed percussion in tracks 0 and 1.
+
+ir.wav • Bedroom Impulse Response • Fission9
+https://freesound.org/people/Fission9/sounds/465296/
+Stereo bedroom response, filtered with a short tail fade. Used in the
+interactive mix and as a recording space on all three tracks.
+
+detail0.wav • Cassette Tape Motor • albertomarun
+https://freesound.org/people/albertomarun/sounds/423876/
+A loop slowed and filtered in the viewer for the turntable drive.
+
+room_tone0.wav • Soft Room Tone • callmethefoo
+https://freesound.org/people/callmethefoo/sounds/744447/
+Filtered indoor air loop.
+
+exterior_day0.wav • Wind in Trees • bone666138
+https://freesound.org/people/bone666138/sounds/520183/
+exterior_night0.wav • Evening park quiet ambiance • Federico_Casazza
+https://freesound.org/people/Federico_Casazza/sounds/539824/
+Atmospheric loops offset at each window, with closed-glass filtering.
+
+Room assets derive from the five supplied AHA-3D v1.1 Blender reconstructions. The connecting geometry and fixtures were authored for this walkthrough. The window exterior is procedural. No third-party reference photography is distributed separately.
+Geometry compression and decoding use meshoptimizer with the license below.
+MIT License
+
+Copyright (c) 2016-2025 Arseny Kapoulkine
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Interface artwork, icons and floor plan created for this AHA-3D apartment showcase. Typography uses local system fonts.

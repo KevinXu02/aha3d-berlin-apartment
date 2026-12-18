@@ -1,0 +1,34 @@
+#loader {z-index:5}
+/* The white NYC walls need a little more tint behind the quick controls. */
+#quick {background-color:rgba(24,28,34,.42)}
+#keys {background-color:rgba(20,19,17,.52)}
+#views button:disabled,#destinations button:disabled {opacity:.55;cursor:progress}
+#action {margin-top:16px}
+#auto {width:100%;margin:5px 0 7px}
+#qualityStatus {display:block;margin-top:3px}
+#input {border:0;padding:0;margin:0}
+#floorplan {margin-top:14px}
+#floorplan summary {cursor:pointer;color:#b6dccf}
+#floorplan .map {width:100%;max-height:25vh;stroke:#b6dccf}
+#floorplan path[aria-current] {fill:#b6dccf55}
+#destinations {display:grid;gap:5px;grid-template-columns:1fr 1fr}
+#destinations button {font-size:12px;padding-inline:2px}
+#destinations button:last-child {grid-column:span 2}
+body:has(dialog[open]) :is(#touch,#action,#keys,#reticle,#keysPad),
+.piano :is(#keys,#interact,#action,#reticle),.touch #octave button span {display:none}
+#keysPad {
+ position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--bottom,18px) + 12px);
+ width:min(485px,94vw);padding:14px;z-index:2;
+ background:rgba(23,26,28,.92);backdrop-filter:blur(18px);border:1px solid #ffffff24;border-radius:12px
+}
+.touch #keysPad {bottom:calc(var(--bottom) + 112px)}
+#keysPad header {position:static;margin:0;padding:0 0 10px;border:0;background:none}
+#keysPad strong {margin-right:auto;font-weight:550}
+#note {color:#b6dccf;min-width:30px;text-align:center}
+#octave {position:relative;display:flex;gap:2px;height:clamp(74px,13vh,115px)}
+#octave button {display:flex;flex:1;align-items:flex-end;justify-content:center;background:#fffaef;color:#554d46;padding:0 0 8px;font-size:11px}
+#octave .sharp {position:absolute;top:0;width:7.5%;height:62%;background:#262524;color:#fff;transform:translateX(-50%);border-radius:0 0 5px 5px;box-shadow:0 3px 6px #1113}
+#octave button.pressed {background:#b6dccf;color:#132522}
+@media(orientation:landscape) and (max-height:480px) {
+ .touch #keysPad {width:52vw;bottom:8px}
+}

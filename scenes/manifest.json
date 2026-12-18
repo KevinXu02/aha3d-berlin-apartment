@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Berlin Apartment",
+    "rooms": 3,
+    "path": "../",
+    "preview": "previews/berlin.jpg",
+    "highlights": "Sunlit courtyard, interactive turntable & upright piano"
+  },
+  {
+    "title": "NYC Apartment",
+    "rooms": 5,
+    "path": "../nyc/",
+    "preview": "previews/nyc.jpg",
+    "highlights": "Hallway doors, playable upright piano & record deck"
+  }
+]

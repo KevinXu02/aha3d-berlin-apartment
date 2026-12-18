@@ -1,0 +1,2654 @@
+{
+  "size": 3072,
+  "gutter": 3,
+  "range": 6,
+  "aoDistance": 0.26,
+  "probeWidth": 768,
+  "samples": {
+    "base": 1,
+    "day": 192,
+    "ao": 48,
+    "fixtures": 192,
+    "spill": 144,
+    "probe": 48
+  },
+  "day": {
+    "lights": [
+      "0_South daylight",
+      "0_East daylight",
+      "0_Reflected light",
+      "0_East sun • centre sash",
+      "0_East sun • near sash",
+      "0_East sun • fan gap",
+      "0_Bounce • plaster pier",
+      "0_Bounce • cove",
+      "0_Bounce • east reveal",
+      "0_East sill • scatter",
+      "0_Entry • reflected daylight",
+      "Hall daylight",
+      "1_window_soft",
+      "1_window_fill",
+      "1_kitchen_soft",
+      "2_Window daylight",
+      "2_Ceiling bounce",
+      "2_Sky • upper reveal",
+      "2_Bounce • linen",
+      "2_Sky • low sash",
+      "2_Sky • reflected daylight",
+      "2_Sky • side reveal",
+      "3_Double window daylight",
+      "3_Corner daylight",
+      "3_Ceiling bounce",
+      "3_Bathroom spill",
+      "3_Low sash • sun on oak",
+      "3_Upper sash • raking fill",
+      "3_Shower skylight",
+      "3_Daylight • bathroom threshold",
+      "3_Diffuse daylight • bedding",
+      "3_Side light • upper sash",
+      "3_Reflected sky • reveal",
+      "3_High light • window seat",
+      "3_Raking daylight • foot of bed",
+      "4_Daylight",
+      "4_Fill",
+      "4_North wall • sky bounce",
+      "4_Alcove • daylight bounce",
+      "4_Stack • reflected skylight"
+    ],
+    "emitters": [
+      "Daylight | left",
+      "Daylight | right",
+      "Daylight • center",
+      "Daylight • left",
+      "Daylight • right",
+      "finish_fffef1.001",
+      "finish_fffef4",
+      "Glazing • window_corner",
+      "Glazing • window_left",
+      "Glazing • window_right",
+      "LR sky.001",
+      "LR sky.002",
+      "South sash • filtered daylight"
+    ],
+    "azimuth": 1.85,
+    "sweep": 1.1,
+    "intensity": 1.45
+  },
+  "start": [
+    0.52,
+    1.54,
+    -0.16
+  ],
+  "yaw": -2.45,
+  "eye": 1.54,
+  "radius": 0.145,
+  "speed": 1.72,
+  "time": 0.13,
+  "pixelBudget": 2600000,
+  "shadowRadius": 16,
+  "rooms": [
+    {
+      "id": "nyc_living_room",
+      "collection": "nyc_living_room",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "sourceFit": {
+        "offset": [
+          0,
+          -0.0028,
+          0
+        ],
+        "yaw": 0
+      },
+      "walk": [
+        [
+          [
+            -0.92,
+            -0.41
+          ],
+          [
+            -0.92,
+            0.29
+          ],
+          [
+            1.1,
+            0.29
+          ],
+          [
+            1.1,
+            -0.41
+          ]
+        ],
+        [
+          [
+            -5.81,
+            0.605
+          ],
+          [
+            -5.81,
+            -0.39
+          ],
+          [
+            -0.63,
+            -0.39
+          ],
+          [
+            -0.63,
+            0.605
+          ]
+        ],
+        [
+          [
+            -5.62,
+            -0.31
+          ],
+          [
+            -5.62,
+            -2.62
+          ],
+          [
+            -4.45,
+            -2.62
+          ],
+          [
+            -4.45,
+            -0.31
+          ]
+        ],
+        [
+          [
+            -3.12,
+            -0.25
+          ],
+          [
+            -3.12,
+            -2.13
+          ],
+          [
+            -0.68,
+            -2.13
+          ],
+          [
+            -0.68,
+            -0.25
+          ]
+        ],
+        [
+          [
+            -2.47,
+            -2.06
+          ],
+          [
+            -2.47,
+            -4.07
+          ],
+          [
+            -1.6,
+            -4.07
+          ],
+          [
+            -1.6,
+            -2.06
+          ]
+        ],
+        [
+          [
+            0.958,
+            0.43
+          ],
+          [
+            0.958,
+            3.53
+          ],
+          [
+            3.29,
+            3.53
+          ],
+          [
+            3.29,
+            0.43
+          ]
+        ],
+        [
+          [
+            0.935,
+            -0.2
+          ],
+          [
+            0.935,
+            1.15
+          ],
+          [
+            1.102,
+            1.15
+          ],
+          [
+            1.102,
+            -0.2
+          ]
+        ],
+        [
+          [
+            2.34,
+            -0.21
+          ],
+          [
+            2.34,
+            1.16
+          ],
+          [
+            2.91,
+            1.16
+          ],
+          [
+            2.91,
+            -0.21
+          ]
+        ],
+        [
+          [
+            -4.49,
+            -2.16
+          ],
+          [
+            -4.49,
+            -1.65
+          ],
+          [
+            -2.85,
+            -1.65
+          ],
+          [
+            -2.85,
+            -2.16
+          ]
+        ],
+        [
+          [
+            -2.47,
+            -2.65
+          ],
+          [
+            -2.47,
+            -1.85
+          ],
+          [
+            -1.64,
+            -1.85
+          ],
+          [
+            -1.64,
+            -2.65
+          ]
+        ],
+        [
+          [
+            1.14,
+            0.35
+          ],
+          [
+            1.14,
+            1.2
+          ],
+          [
+            2.92,
+            1.2
+          ],
+          [
+            2.92,
+            0.35
+          ]
+        ]
+      ],
+      "windows": [
+        {
+          "center": [
+            4.74,
+            1.62,
+            1.33
+          ],
+          "size": [
+            2.53,
+            2.1
+          ],
+          "normal": [
+            1.0,
+            0,
+            -0.0
+          ]
+        },
+        {
+          "center": [
+            2.14,
+            1.62,
+            4.35
+          ],
+          "size": [
+            2.44,
+            2.1
+          ],
+          "normal": [
+            0.0,
+            0,
+            1.0
+          ]
+        }
+      ],
+      "plaster": [
+        "ceiling_base",
+        "wall_sofa_entry_base",
+        "wall_sofa_pier_front_base",
+        "wall_sofa_pier_side_base",
+        "wall_ac_windows_base",
+        "wall_tv_print_base",
+        "wall_tv_print_return_base",
+        "wall_tv_windows_base",
+        "wall_cabinet_return_base",
+        "wall_cabinet_pier_base",
+        "wall_pictures_base",
+        "wall_entry_pier_base",
+        "wall_entry_return_base",
+        "Gallery plaster"
+      ],
+      "irSends": [
+        0.08,
+        0.11
+      ],
+      "surface": "wood",
+      "zones": [
+        {
+          "surface": "rug",
+          "polygon": [
+            [
+              1.71,
+              3.49
+            ],
+            [
+              1.71,
+              0.78
+            ],
+            [
+              3.54,
+              0.78
+            ],
+            [
+              3.54,
+              3.49
+            ]
+          ]
+        },
+        {
+          "surface": "rug",
+          "polygon": [
+            [
+              -3.34,
+              -0.38
+            ],
+            [
+              -3.34,
+              -2.4
+            ],
+            [
+              -1.6,
+              -2.4
+            ],
+            [
+              -1.6,
+              -0.38
+            ]
+          ]
+        }
+      ],
+      "spill": {
+        "kitchen": "kitchenDoor",
+        "music": "musicDoor",
+        "office": "officeDoor",
+        "bedroom": "bedroomDoor"
+      },
+      "probe": [
+        2.14,
+        1.49,
+        1.42
+      ]
+    },
+    {
+      "id": "nyc_kitchen_dining",
+      "collection": "nyc_kitchen_dining",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "sourceFit": {
+        "offset": [
+          -12.15,
+          0.003,
+          0.73
+        ],
+        "yaw": -1.441
+      },
+      "walk": [
+        [
+          [
+            -11.28609,
+            -0.06853
+          ],
+          [
+            -10.25484,
+            -0.20314
+          ],
+          [
+            -9.9209,
+            2.35515
+          ],
+          [
+            -10.95215,
+            2.48976
+          ]
+        ],
+        [
+          [
+            -12.85925,
+            0.31834
+          ],
+          [
+            -10.82649,
+            0.053
+          ],
+          [
+            -10.74754,
+            0.65787
+          ],
+          [
+            -12.78029,
+            0.92321
+          ]
+        ],
+        [
+          [
+            -13.13066,
+            2.41107
+          ],
+          [
+            -10.28481,
+            2.0396
+          ],
+          [
+            -10.23692,
+            2.40649
+          ],
+          [
+            -13.08277,
+            2.77796
+          ]
+        ],
+        [
+          [
+            -10.74653,
+            2.2108
+          ],
+          [
+            -10.19124,
+            2.13832
+          ],
+          [
+            -10.0178,
+            3.46705
+          ],
+          [
+            -10.57309,
+            3.53953
+          ]
+        ],
+        [
+          [
+            -10.51566,
+            -0.038
+          ],
+          [
+            -9.34558,
+            -0.19073
+          ],
+          [
+            -9.25886,
+            0.47364
+          ],
+          [
+            -10.42894,
+            0.62637
+          ]
+        ],
+        [
+          [
+            -9.71,
+            0.29
+          ],
+          [
+            -6.21,
+            0.29
+          ],
+          [
+            -6.21,
+            -0.13
+          ],
+          [
+            -9.71,
+            -0.13
+          ]
+        ],
+        [
+          [
+            -6.86,
+            0.49
+          ],
+          [
+            -6.19,
+            0.49
+          ],
+          [
+            -6.19,
+            -0.39
+          ],
+          [
+            -6.86,
+            -0.39
+          ]
+        ]
+      ],
+      "windows": [
+        {
+          "center": [
+            -12.87952,
+            1.68,
+            4.79865
+          ],
+          "size": [
+            1.62,
+            2.12
+          ],
+          "normal": [
+            0.12943,
+            0,
+            0.99159
+          ]
+        },
+        {
+          "center": [
+            -10.12934,
+            1.68,
+            4.85314
+          ],
+          "size": [
+            1.64,
+            2.12
+          ],
+          "normal": [
+            0.12943,
+            0,
+            0.99159
+          ]
+        }
+      ],
+      "plaster": [
+        "ceiling_main_base",
+        "wall_range_base",
+        "wall_rack_range_return_base",
+        "wall_dining_rack_base",
+        "wall_window_plant_base",
+        "wall_window_pier_plant_return_base",
+        "wall_window_pier_front_base",
+        "wall_window_pier_ac_return_base",
+        "wall_window_ac_base",
+        "wall_dining_books_base",
+        "wall_passage_books_base",
+        "wall_passage_cross_base",
+        "wall_passage_end_return_base",
+        "wall_passage_end_pier_base",
+        "wall_pantry_passage_base",
+        "wall_fridge_box_pantry_return_base",
+        "wall_fridge_box_front_base",
+        "wall_fridge_box_return_base",
+        "wall_refrigerator_base"
+      ],
+      "irSends": [
+        0.11,
+        0.14
+      ],
+      "surface": "wood",
+      "zones": [
+        {
+          "surface": "tile",
+          "polygon": [
+            [
+              -13.50211,
+              -0.20284
+            ],
+            [
+              -11.59826,
+              -0.45135
+            ],
+            [
+              -11.3847,
+              1.18477
+            ],
+            [
+              -13.28855,
+              1.43328
+            ]
+          ]
+        }
+      ],
+      "spill": {
+        "gallery": "kitchenDoor"
+      },
+      "probe": [
+        -11.03582,
+        1.54,
+        2.1578
+      ]
+    },
+    {
+      "id": "nyc_music_bedroom",
+      "collection": "nyc_music_bedroom",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "sourceFit": {
+        "offset": [
+          -5.055,
+          0.008,
+          0.99
+        ],
+        "yaw": 1.5707963267948966
+      },
+      "walk": [
+        [
+          [
+            -5.945,
+            1.314
+          ],
+          [
+            -5.945,
+            1.557
+          ],
+          [
+            -4.98,
+            1.557
+          ],
+          [
+            -4.98,
+            1.314
+          ]
+        ],
+        [
+          [
+            -5.95,
+            1.46
+          ],
+          [
+            -5.95,
+            1.9
+          ],
+          [
+            -5.49,
+            1.9
+          ],
+          [
+            -5.49,
+            1.46
+          ]
+        ],
+        [
+          [
+            -5.936,
+            1.79
+          ],
+          [
+            -5.936,
+            3.43
+          ],
+          [
+            -5.64,
+            3.43
+          ],
+          [
+            -5.64,
+            1.79
+          ]
+        ]
+      ],
+      "windows": [
+        {
+          "center": [
+            -6.105,
+            1.66,
+            4.82
+          ],
+          "size": [
+            1.49,
+            2.25
+          ],
+          "normal": [
+            -0.0,
+            0,
+            1.0
+          ]
+        }
+      ],
+      "plaster": [
+        "ceiling_base",
+        "wall_entry_base",
+        "wall_bed_base",
+        "wall_dresser_base",
+        "wall_dresser_return_base",
+        "wall_window_base",
+        "wall_closet_front_base",
+        "Clear interface | coincident wall ends",
+        "wall_closet_return_base",
+        "wall_piano_base"
+      ],
+      "irSends": [
+        0.07,
+        0.1
+      ],
+      "surface": "wood",
+      "zones": [],
+      "spill": {
+        "gallery": "musicDoor"
+      },
+      "probe": [
+        -5.835,
+        1.54,
+        2.64
+      ]
+    },
+    {
+      "id": "nyc_bedroom",
+      "collection": "nyc_bedroom",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "sourceFit": {
+        "offset": [
+          0,
+          0.004,
+          -4
+        ],
+        "yaw": 0
+      },
+      "walk": [
+        [
+          [
+            -1.01,
+            -3.571
+          ],
+          [
+            -1.01,
+            -4.063
+          ],
+          [
+            0.105,
+            -4.063
+          ],
+          [
+            0.105,
+            -3.571
+          ]
+        ],
+        [
+          [
+            -0.26,
+            -3.966
+          ],
+          [
+            -0.26,
+            -4.23
+          ],
+          [
+            2.39,
+            -4.23
+          ],
+          [
+            2.39,
+            -3.966
+          ]
+        ],
+        [
+          [
+            0.235,
+            -4.89
+          ],
+          [
+            0.235,
+            -4.02
+          ],
+          [
+            2.82,
+            -4.02
+          ],
+          [
+            2.82,
+            -4.89
+          ]
+        ],
+        [
+          [
+            0.24,
+            -6.42
+          ],
+          [
+            0.24,
+            -4.45
+          ],
+          [
+            0.62,
+            -4.45
+          ],
+          [
+            0.62,
+            -6.42
+          ]
+        ]
+      ],
+      "windows": [
+        {
+          "center": [
+            4.29,
+            1.58,
+            -4.03
+          ],
+          "size": [
+            1.6,
+            2.12
+          ],
+          "normal": [
+            1.0,
+            0,
+            -0.0
+          ]
+        },
+        {
+          "center": [
+            4.3,
+            1.58,
+            -6.69
+          ],
+          "size": [
+            1.05,
+            2.12
+          ],
+          "normal": [
+            1.0,
+            0,
+            -0.0
+          ]
+        }
+      ],
+      "plaster": [
+        "ceiling_base",
+        "Limestone • low sheen eggshell",
+        "Limestone • low sheen eggshell",
+        "Limestone • low sheen eggshell",
+        "Pier • clear contact layer",
+        "Limestone • low sheen eggshell",
+        "Pier • clear contact layer",
+        "Limestone • low sheen eggshell",
+        "Pier • clear contact layer",
+        "Limestone • low sheen eggshell",
+        "Limestone • low sheen eggshell",
+        "Limestone • low sheen eggshell",
+        "Limestone • low sheen eggshell",
+        "Pier • clear contact layer",
+        "Limestone • low sheen eggshell",
+        "Pier • clear contact layer",
+        "Limestone • low sheen eggshell",
+        "Pier • clear contact layer",
+        "Limestone • low sheen eggshell",
+        "Limestone • low sheen eggshell",
+        "Pier • clear contact layer",
+        "Limestone • low sheen eggshell"
+      ],
+      "irSends": [
+        0.065,
+        0.09
+      ],
+      "surface": "wood",
+      "zones": [
+        {
+          "surface": "rug",
+          "polygon": [
+            [
+              0.15,
+              -3.75
+            ],
+            [
+              0.15,
+              -5.46
+            ],
+            [
+              2.87,
+              -5.46
+            ],
+            [
+              2.87,
+              -3.75
+            ]
+          ]
+        },
+        {
+          "surface": "rug",
+          "polygon": [
+            [
+              2.46,
+              -4.92
+            ],
+            [
+              2.46,
+              -7.0
+            ],
+            [
+              3.37,
+              -7.0
+            ],
+            [
+              3.37,
+              -4.92
+            ]
+          ]
+        }
+      ],
+      "spill": {
+        "gallery": "bedroomDoor"
+      },
+      "probe": [
+        1.79,
+        1.54,
+        -4.55
+      ]
+    },
+    {
+      "id": "nyc_office",
+      "collection": "nyc_office",
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "sourceFit": {
+        "offset": [
+          -2.37,
+          -0.0015,
+          1.205
+        ],
+        "yaw": -1.5707963267948966
+      },
+      "walk": [
+        [
+          [
+            -2.646,
+            1.278
+          ],
+          [
+            -2.646,
+            2.412
+          ],
+          [
+            -2.084,
+            2.412
+          ],
+          [
+            -2.084,
+            1.278
+          ]
+        ],
+        [
+          [
+            -3.2,
+            2.333
+          ],
+          [
+            -3.2,
+            3.23
+          ],
+          [
+            -2.498,
+            3.23
+          ],
+          [
+            -2.498,
+            2.333
+          ]
+        ],
+        [
+          [
+            -2.71,
+            2.15
+          ],
+          [
+            -2.71,
+            2.98
+          ],
+          [
+            -2.413,
+            2.98
+          ],
+          [
+            -2.413,
+            2.15
+          ]
+        ]
+      ],
+      "windows": [
+        {
+          "center": [
+            -2.295,
+            1.57,
+            4.565
+          ],
+          "size": [
+            2.51,
+            2.05
+          ],
+          "normal": [
+            0.0,
+            0,
+            1.0
+          ]
+        }
+      ],
+      "plaster": [
+        "wall_entry_base",
+        "Red oak • oiled floor",
+        "wall_writing_desk_base",
+        "wall_window_right_pier_base",
+        "Shared plaster junction • interface",
+        "wall_window_right_return_base",
+        "Shared plaster junction • interface",
+        "wall_window_base",
+        "wall_window_left_return_base",
+        "Shared plaster junction • interface",
+        "wall_window_left_pilaster_base",
+        "wall_monitor_base",
+        "wall_desk_return_base",
+        "Shared plaster junction • interface",
+        "wall_entry_side_base",
+        "Shared plaster junction • interface",
+        "ceiling_office_base"
+      ],
+      "irSends": [
+        0.08,
+        0.115
+      ],
+      "surface": "wood",
+      "zones": [
+        {
+          "surface": "rug",
+          "polygon": [
+            [
+              -3.81,
+              2.285
+            ],
+            [
+              -1.2,
+              2.285
+            ],
+            [
+              -1.2,
+              4.145
+            ],
+            [
+              -3.81,
+              4.145
+            ]
+          ]
+        }
+      ],
+      "spill": {
+        "gallery": "officeDoor"
+      },
+      "probe": [
+        -2.59,
+        1.54,
+        2.305
+      ]
+    }
+  ],
+  "props": [
+    {
+      "id": "kitchenDoor",
+      "room": "nyc_living_room",
+      "kind": "door",
+      "objects": [
+        "kitchenDoor",
+        "kitchenDoor.001",
+        "kitchenDoor.002",
+        "kitchenDoor.003",
+        "kitchenDoor.004",
+        "kitchenDoor.005",
+        "kitchenDoor.006",
+        "kitchenDoor.007",
+        "kitchenDoor.008",
+        "kitchenDoor.009",
+        "kitchenDoor.010",
+        "kitchenDoor.011",
+        "kitchenDoor.012",
+        "kitchenDoor.013",
+        "kitchenDoor.014",
+        "kitchenDoor.015",
+        "kitchenDoor.016",
+        "kitchenDoor.017",
+        "kitchenDoor.018",
+        "kitchenDoor.019",
+        "kitchenDoor.020",
+        "kitchenDoor.021",
+        "kitchenDoor.022",
+        "kitchenDoor.023",
+        "kitchenDoor.024",
+        "kitchenDoor.025",
+        "kitchenDoor.026",
+        "kitchenDoor.027",
+        "kitchenDoor.028",
+        "kitchenDoor.029",
+        "kitchenDoor.030",
+        "kitchenDoor.031",
+        "kitchenDoor.032",
+        "kitchenDoor.033",
+        "kitchenDoor.034",
+        "kitchenDoor.035",
+        "kitchenDoor.036"
+      ],
+      "pivot": [
+        -5.82,
+        0,
+        -0.446
+      ],
+      "label": "Kitchen Dining",
+      "angle": 1.5707963267948966,
+      "leaf": [
+        5.455801490201459e-17,
+        0.891
+      ],
+      "rooms": [
+        "nyc_living_room",
+        "nyc_kitchen_dining"
+      ],
+      "corridor": [
+        [
+          -6.55,
+          0.28
+        ],
+        [
+          -5.48,
+          0.28
+        ],
+        [
+          -5.48,
+          -0.28
+        ],
+        [
+          -6.55,
+          -0.28
+        ]
+      ],
+      "clip": "door",
+      "closeClip": "close",
+      "anchor": [
+        4.3646411921611674e-17,
+        0.92,
+        0.7128000000000001
+      ]
+    },
+    {
+      "id": "musicDoor",
+      "room": "nyc_living_room",
+      "kind": "door",
+      "objects": [
+        "musicDoor",
+        "musicDoor.001",
+        "musicDoor.002",
+        "musicDoor.003",
+        "musicDoor.004",
+        "musicDoor.005",
+        "musicDoor.006",
+        "musicDoor.007",
+        "musicDoor.008",
+        "musicDoor.009",
+        "musicDoor.010",
+        "musicDoor.011",
+        "musicDoor.012",
+        "musicDoor.013",
+        "musicDoor.014",
+        "musicDoor.015",
+        "musicDoor.016",
+        "musicDoor.017",
+        "musicDoor.018",
+        "musicDoor.019",
+        "musicDoor.020",
+        "musicDoor.021",
+        "musicDoor.022",
+        "musicDoor.023",
+        "musicDoor.024",
+        "musicDoor.025",
+        "musicDoor.026",
+        "musicDoor.027",
+        "musicDoor.028",
+        "musicDoor.029",
+        "musicDoor.030",
+        "musicDoor.031",
+        "musicDoor.032",
+        "musicDoor.033",
+        "musicDoor.034",
+        "musicDoor.035",
+        "musicDoor.036"
+      ],
+      "pivot": [
+        -4.743,
+        0,
+        0.945
+      ],
+      "label": "Music Bedroom",
+      "angle": 1.5707963267948966,
+      "leaf": [
+        -0.744,
+        -9.111372185656307e-17
+      ],
+      "rooms": [
+        "nyc_living_room",
+        "nyc_music_bedroom"
+      ],
+      "corridor": [
+        [
+          -5.33,
+          1.43
+        ],
+        [
+          -4.9,
+          1.43
+        ],
+        [
+          -4.9,
+          0.45
+        ],
+        [
+          -5.33,
+          0.45
+        ]
+      ],
+      "clip": "door",
+      "closeClip": "close",
+      "anchor": [
+        -0.5952000000000001,
+        0.92,
+        -7.289097748525047e-17
+      ]
+    },
+    {
+      "id": "officeDoor",
+      "room": "nyc_living_room",
+      "kind": "door",
+      "objects": [
+        "officeDoor",
+        "officeDoor.001",
+        "officeDoor.002",
+        "officeDoor.003",
+        "officeDoor.004",
+        "officeDoor.005",
+        "officeDoor.006",
+        "officeDoor.007",
+        "officeDoor.008",
+        "officeDoor.009",
+        "officeDoor.010",
+        "officeDoor.011",
+        "officeDoor.012",
+        "officeDoor.013",
+        "officeDoor.014",
+        "officeDoor.015",
+        "officeDoor.016",
+        "officeDoor.017",
+        "officeDoor.018",
+        "officeDoor.019",
+        "officeDoor.020",
+        "officeDoor.021",
+        "officeDoor.022",
+        "officeDoor.023",
+        "officeDoor.024",
+        "officeDoor.025",
+        "officeDoor.026",
+        "officeDoor.027",
+        "officeDoor.028",
+        "officeDoor.029",
+        "officeDoor.030",
+        "officeDoor.031",
+        "officeDoor.032",
+        "officeDoor.033",
+        "officeDoor.034",
+        "officeDoor.035",
+        "officeDoor.036"
+      ],
+      "pivot": [
+        -1.985,
+        0,
+        1.13
+      ],
+      "label": "Office",
+      "angle": 1.5707963267948966,
+      "leaf": [
+        -0.74,
+        -9.062386313690413e-17
+      ],
+      "rooms": [
+        "nyc_living_room",
+        "nyc_office"
+      ],
+      "corridor": [
+        [
+          -2.56,
+          1.67
+        ],
+        [
+          -2.15,
+          1.67
+        ],
+        [
+          -2.15,
+          0.46
+        ],
+        [
+          -2.56,
+          0.46
+        ]
+      ],
+      "clip": "door",
+      "closeClip": "close",
+      "anchor": [
+        -0.592,
+        0.92,
+        -7.249909050952331e-17
+      ]
+    },
+    {
+      "id": "bedroomDoor",
+      "room": "nyc_living_room",
+      "kind": "door",
+      "objects": [
+        "bedroomDoor",
+        "bedroomDoor.001",
+        "bedroomDoor.002",
+        "bedroomDoor.003",
+        "bedroomDoor.004",
+        "bedroomDoor.005",
+        "bedroomDoor.006",
+        "bedroomDoor.007",
+        "bedroomDoor.008",
+        "bedroomDoor.009",
+        "bedroomDoor.010",
+        "bedroomDoor.011",
+        "bedroomDoor.012",
+        "bedroomDoor.013",
+        "bedroomDoor.014",
+        "bedroomDoor.015",
+        "bedroomDoor.016",
+        "bedroomDoor.017",
+        "bedroomDoor.018",
+        "bedroomDoor.019",
+        "bedroomDoor.020",
+        "bedroomDoor.021",
+        "bedroomDoor.022",
+        "bedroomDoor.023",
+        "bedroomDoor.024",
+        "bedroomDoor.025",
+        "bedroomDoor.026",
+        "bedroomDoor.027",
+        "bedroomDoor.028",
+        "bedroomDoor.029",
+        "bedroomDoor.030",
+        "bedroomDoor.031",
+        "bedroomDoor.032",
+        "bedroomDoor.033",
+        "bedroomDoor.034",
+        "bedroomDoor.035",
+        "bedroomDoor.036"
+      ],
+      "pivot": [
+        -1.15,
+        0,
+        -3.397
+      ],
+      "label": "Bedroom",
+      "angle": -1.5707963267948966,
+      "leaf": [
+        4.157675883105264e-17,
+        -0.679
+      ],
+      "rooms": [
+        "nyc_living_room",
+        "nyc_bedroom"
+      ],
+      "corridor": [
+        [
+          -1.8,
+          -3.55
+        ],
+        [
+          -0.79,
+          -3.55
+        ],
+        [
+          -0.79,
+          -3.92
+        ],
+        [
+          -1.8,
+          -3.92
+        ]
+      ],
+      "clip": "door",
+      "closeClip": "close",
+      "anchor": [
+        3.3261407064842116e-17,
+        0.92,
+        -0.5432
+      ]
+    },
+    {
+      "id": "livingSwitch",
+      "room": "nyc_living_room",
+      "kind": "switch",
+      "objects": [
+        "livingPlate",
+        "livingKey"
+      ],
+      "pivot": [
+        0.91,
+        1.24,
+        -0.931
+      ],
+      "label": "Living lights",
+      "fixture": "living",
+      "displacement": [
+        0,
+        -0.004,
+        0
+      ],
+      "clip": "click",
+      "mountCorrection": [
+        0,
+        0,
+        -0.012
+      ]
+    },
+    {
+      "id": "livingLamp",
+      "room": "nyc_living_room",
+      "kind": "switch",
+      "objects": [
+        "livingRing",
+        "livingOpal"
+      ],
+      "pivot": [
+        2,
+        3.095,
+        1.99
+      ],
+      "label": "Living lights",
+      "fixture": "living",
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "clip": "click"
+    },
+    {
+      "id": "gallerySwitch",
+      "room": "nyc_living_room",
+      "kind": "switch",
+      "objects": [
+        "galleryPlate",
+        "galleryKey"
+      ],
+      "pivot": [
+        -0.461,
+        1.24,
+        -1.11
+      ],
+      "label": "Gallery lights",
+      "fixture": "gallery",
+      "displacement": [
+        0,
+        -0.004,
+        0
+      ],
+      "clip": "click",
+      "mountCorrection": [
+        0.015,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "galleryLamp",
+      "room": "nyc_living_room",
+      "kind": "switch",
+      "objects": [
+        "galleryRing",
+        "galleryOpal",
+        "galleryRing.001",
+        "galleryOpal.001"
+      ],
+      "pivot": [
+        -3.63,
+        2.904,
+        -0.1
+      ],
+      "label": "Gallery lights",
+      "fixture": "gallery",
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "clip": "click"
+    },
+    {
+      "id": "cabinet",
+      "room": "nyc_living_room",
+      "kind": "cabinet",
+      "objects": [
+        "desk · Turned pull.001",
+        "desk · Cupboard"
+      ],
+      "pivot": [
+        2.73,
+        0.22,
+        -0.52
+      ],
+      "label": "Cabinet",
+      "angle": -1.44,
+      "clip": "cabinet",
+      "closeClip": "cabinet_close"
+    },
+    {
+      "id": "deck",
+      "room": "nyc_living_room",
+      "kind": "player",
+      "objects": [
+        "Deck",
+        "Arm",
+        "Stylus",
+        "speaker_l · Panel",
+        "speaker_l · Bar",
+        "speaker_l · Bar.001",
+        "speaker_l · Bar.002",
+        "speaker_l · Panel.001",
+        "speaker_l · Bar.003",
+        "speaker_l · Bar.004",
+        "speaker_l · Bar.005",
+        "speaker_l · Cabinet",
+        "speaker_l · Bar.006",
+        "speaker_l · Bar.007",
+        "speaker_l · Rim",
+        "speaker_l · Soft form",
+        "speaker_l · Bar.008",
+        "speaker_l · Bar.009",
+        "speaker_l · Rim.001",
+        "speaker_l · Soft form.001",
+        "speaker_l · Bar.010",
+        "speaker_l · Bar.011",
+        "speaker_l · Rim.002",
+        "speaker_l · Soft form.002",
+        "speaker_l · Panel.002",
+        "speaker_r · Panel",
+        "speaker_r · Bar",
+        "speaker_r · Bar.001",
+        "speaker_r · Bar.002",
+        "speaker_r · Panel.001",
+        "speaker_r · Bar.003",
+        "speaker_r · Bar.004",
+        "speaker_r · Bar.005",
+        "speaker_r · Cabinet",
+        "speaker_r · Bar.006",
+        "speaker_r · Bar.007",
+        "speaker_r · Rim",
+        "speaker_r · Soft form",
+        "speaker_r · Bar.008",
+        "speaker_r · Bar.009",
+        "speaker_r · Rim.001",
+        "speaker_r · Soft form.001",
+        "speaker_r · Bar.010",
+        "speaker_r · Bar.011",
+        "speaker_r · Rim.002",
+        "speaker_r · Panel.002",
+        "speaker_r · Spine",
+        "speaker_r · Bar.028",
+        "speaker_r · Bar.027",
+        "speaker_r · Bar.026",
+        "speaker_r · Bar.025",
+        "speaker_r · Bar.024",
+        "speaker_r · Bar.023",
+        "speaker_r · Bar.022",
+        "speaker_r · Bar.021",
+        "speaker_r · Bar.020",
+        "speaker_r · Bar.019",
+        "speaker_r · Bar.018",
+        "speaker_r · Bar.017",
+        "speaker_r · Bar.016",
+        "speaker_r · Bar.015",
+        "speaker_r · Bar.014",
+        "speaker_r · Bar.013",
+        "speaker_r · Bar.012"
+      ],
+      "pivot": [
+        2.39,
+        0.857,
+        -0.67
+      ],
+      "label": "Play / pause"
+    },
+    {
+      "id": "vinyl",
+      "room": "nyc_living_room",
+      "kind": "player",
+      "objects": [
+        "Vinyl",
+        "Label",
+        "Mark"
+      ],
+      "pivot": [
+        2.366,
+        0.86,
+        -0.67
+      ],
+      "label": "Play / pause",
+      "speed": -3.49
+    },
+    {
+      "id": "kitchenSwitch",
+      "room": "nyc_kitchen_dining",
+      "kind": "switch",
+      "objects": [
+        "kitchenPlate",
+        "kitchenKey"
+      ],
+      "pivot": [
+        -6.221,
+        1.24,
+        -0.929
+      ],
+      "label": "Kitchen lights",
+      "fixture": "kitchen",
+      "displacement": [
+        0,
+        -0.004,
+        0
+      ],
+      "clip": "click",
+      "mountCorrection": [
+        0.089,
+        0,
+        -0.355
+      ]
+    },
+    {
+      "id": "kitchenLamp",
+      "room": "nyc_kitchen_dining",
+      "kind": "switch",
+      "objects": [
+        "kitchenRing",
+        "kitchenOpal",
+        "kitchenRing.001",
+        "kitchenOpal.001",
+        "kitchenRing.002",
+        "kitchenOpal.002",
+        "light_h1_parts",
+        "light_h2_parts",
+        "light_h3_parts",
+        "light_d1_parts",
+        "light_d2_parts",
+        "light_k1_parts",
+        "light_k2_parts",
+        "light_k3_parts",
+        "light_k4_parts"
+      ],
+      "pivot": [
+        -10.75,
+        2.905,
+        2.45
+      ],
+      "label": "Kitchen lights",
+      "fixture": "kitchen",
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "clip": "click"
+    },
+    {
+      "id": "musicSwitch",
+      "room": "nyc_music_bedroom",
+      "kind": "switch",
+      "objects": [
+        "musicPlate",
+        "musicKey"
+      ],
+      "pivot": [
+        -5.776,
+        1.24,
+        1.093
+      ],
+      "label": "Music lights",
+      "fixture": "music",
+      "displacement": [
+        0,
+        -0.004,
+        0
+      ],
+      "clip": "click",
+      "mountCorrection": [
+        0,
+        0,
+        -0.004
+      ]
+    },
+    {
+      "id": "musicLamp",
+      "room": "nyc_music_bedroom",
+      "kind": "switch",
+      "objects": [
+        "musicRing",
+        "musicOpal"
+      ],
+      "pivot": [
+        -6.26,
+        2.995,
+        2.6
+      ],
+      "label": "Music lights",
+      "fixture": "music",
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "clip": "click"
+    },
+    {
+      "id": "piano",
+      "room": "nyc_music_bedroom",
+      "kind": "piano",
+      "objects": [
+        "piano fallboard",
+        "piano keybed",
+        "piano ivory 00",
+        "piano sharp 00",
+        "piano ivory 01",
+        "piano ivory 02",
+        "piano sharp 02",
+        "piano ivory 03",
+        "piano ivory 04",
+        "piano ivory 05",
+        "piano sharp 05",
+        "piano ivory 06",
+        "piano ivory 07",
+        "piano sharp 07",
+        "piano ivory 08",
+        "piano ivory 09",
+        "piano sharp 09",
+        "piano ivory 10",
+        "piano ivory 11",
+        "piano ivory 12",
+        "piano sharp 12",
+        "piano ivory 13",
+        "piano ivory 14",
+        "piano sharp 14",
+        "piano ivory 15",
+        "piano ivory 16",
+        "piano sharp 16",
+        "piano ivory 17",
+        "piano ivory 18",
+        "piano ivory 19",
+        "piano sharp 19",
+        "piano ivory 20",
+        "piano ivory 21",
+        "piano sharp 21",
+        "piano ivory 22",
+        "piano ivory 23",
+        "piano sharp 23",
+        "piano ivory 24",
+        "piano ivory 25",
+        "piano ivory 26",
+        "piano sharp 26",
+        "piano ivory 27",
+        "piano ivory 28",
+        "piano sharp 28",
+        "piano ivory 29",
+        "piano ivory 30",
+        "piano sharp 30",
+        "piano ivory 31",
+        "piano ivory 32",
+        "piano ivory 33",
+        "piano sharp 33",
+        "piano ivory 34",
+        "piano ivory 35",
+        "piano sharp 35",
+        "piano ivory 36",
+        "piano ivory 37",
+        "piano sharp 37",
+        "piano ivory 38",
+        "piano ivory 39",
+        "piano ivory 40",
+        "piano sharp 40",
+        "piano ivory 41",
+        "piano ivory 42",
+        "piano sharp 42",
+        "piano ivory 43",
+        "piano ivory 44",
+        "piano sharp 44",
+        "piano ivory 45",
+        "piano ivory 46",
+        "piano ivory 47",
+        "piano sharp 47",
+        "piano ivory 48",
+        "piano ivory 49",
+        "piano sharp 49",
+        "piano ivory 50",
+        "piano ivory 51",
+        "piano stile.001",
+        "piano stile",
+        "piano soundboard",
+        "piano side post.001",
+        "piano side post",
+        "piano shoe.001",
+        "piano shoe",
+        "piano shelf lip",
+        "piano sharp 48",
+        "piano sharp 45",
+        "piano sharp 41",
+        "piano sharp 38",
+        "piano sharp 34",
+        "piano sharp 31",
+        "piano sharp 27",
+        "piano sharp 24",
+        "piano sharp 20",
+        "piano sharp 17",
+        "piano sharp 13",
+        "piano sharp 10",
+        "piano sharp 06",
+        "piano sharp 03",
+        "piano screw.005",
+        "piano screw.004",
+        "piano screw.003",
+        "piano screw.002",
+        "piano screw.001",
+        "piano screw",
+        "piano rounded.005",
+        "piano rounded.004",
+        "piano rounded.003",
+        "piano rod.035",
+        "piano rod.034",
+        "piano rod.033",
+        "piano rod.032",
+        "piano rod.031",
+        "piano rod.030",
+        "piano rod.029",
+        "piano rod.028",
+        "piano rod.027",
+        "piano rod.026",
+        "piano rod.025",
+        "piano rod.024",
+        "piano rod.023",
+        "piano rod.022",
+        "piano rod.021",
+        "piano rod.020",
+        "piano rod.019",
+        "piano rod.018",
+        "piano rod.017",
+        "piano rod.016",
+        "piano rod.015",
+        "piano rod.014",
+        "piano rod.013",
+        "piano rod.012",
+        "piano rod.011",
+        "piano rod.010",
+        "piano rod.009",
+        "piano rod.008",
+        "piano rod.007",
+        "piano rod.006",
+        "piano rod.005",
+        "piano rod.004",
+        "piano rod.003",
+        "piano rod.002",
+        "piano rod.001",
+        "piano plinth",
+        "piano music shelf",
+        "piano music desk ledge",
+        "piano lower panel",
+        "piano lid trim",
+        "piano lid",
+        "piano ledge lip",
+        "piano knuckle.001",
+        "piano knuckle",
+        "piano key slip",
+        "piano key rail",
+        "piano key block.001",
+        "piano key block",
+        "piano hinge",
+        "piano front panel",
+        "piano cheek.001",
+        "piano cheek",
+        "piano brass plate.001",
+        "piano brass plate"
+      ],
+      "pivot": [
+        -5.06,
+        0.7,
+        2.64
+      ],
+      "label": "Play piano",
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "keyRange": [
+        2.065,
+        3.267
+      ]
+    },
+    {
+      "id": "bedroomSwitch",
+      "room": "nyc_bedroom",
+      "kind": "switch",
+      "objects": [
+        "bedroomPlate",
+        "bedroomKey"
+      ],
+      "pivot": [
+        -0.363,
+        1.24,
+        -3.226
+      ],
+      "label": "Bedroom lights",
+      "fixture": "bedroom",
+      "displacement": [
+        0,
+        -0.004,
+        0
+      ],
+      "clip": "click",
+      "mountCorrection": [
+        0,
+        0,
+        0.02
+      ]
+    },
+    {
+      "id": "bedroomLamp",
+      "room": "nyc_bedroom",
+      "kind": "switch",
+      "objects": [
+        "bedroomRing",
+        "bedroomOpal",
+        "bedroomRing.001",
+        "bedroomOpal.001"
+      ],
+      "pivot": [
+        1.35,
+        2.79,
+        -4.47
+      ],
+      "label": "Bedroom lights",
+      "fixture": "bedroom",
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "clip": "click"
+    },
+    {
+      "id": "drawer0",
+      "room": "nyc_bedroom",
+      "kind": "drawer",
+      "objects": [
+        "dresser_photo drawer",
+        "Drawer bottom",
+        "Drawer back",
+        "Drawer side",
+        "Drawer side.001"
+      ],
+      "pivot": [
+        -0.15,
+        0.172,
+        -4.83
+      ],
+      "label": "Dresser drawer",
+      "displacement": [
+        0.31,
+        0,
+        0
+      ],
+      "clip": "drawer",
+      "closeClip": "drawer_close"
+    },
+    {
+      "id": "drawer1",
+      "room": "nyc_bedroom",
+      "kind": "drawer",
+      "objects": [
+        "dresser_photo drawer.001",
+        "Drawer bottom.001",
+        "Drawer back.001",
+        "Drawer side.002",
+        "Drawer side.003"
+      ],
+      "pivot": [
+        -0.15,
+        0.372,
+        -4.83
+      ],
+      "label": "Dresser drawer",
+      "displacement": [
+        0.31,
+        0,
+        0
+      ],
+      "clip": "drawer",
+      "closeClip": "drawer_close"
+    },
+    {
+      "id": "drawer2",
+      "room": "nyc_bedroom",
+      "kind": "drawer",
+      "objects": [
+        "dresser_photo drawer.002",
+        "Drawer bottom.002",
+        "Drawer back.002",
+        "Drawer side.004",
+        "Drawer side.005"
+      ],
+      "pivot": [
+        -0.15,
+        0.572,
+        -4.83
+      ],
+      "label": "Dresser drawer",
+      "displacement": [
+        0.31,
+        0,
+        0
+      ],
+      "clip": "drawer",
+      "closeClip": "drawer_close"
+    },
+    {
+      "id": "drawer3",
+      "room": "nyc_bedroom",
+      "kind": "drawer",
+      "objects": [
+        "dresser_photo drawer.003",
+        "Drawer bottom.003",
+        "Drawer back.003",
+        "Drawer side.006",
+        "Drawer side.007"
+      ],
+      "pivot": [
+        -0.15,
+        0.772,
+        -4.83
+      ],
+      "label": "Dresser drawer",
+      "displacement": [
+        0.31,
+        0,
+        0
+      ],
+      "clip": "drawer",
+      "closeClip": "drawer_close"
+    },
+    {
+      "id": "drawer4",
+      "room": "nyc_bedroom",
+      "kind": "drawer",
+      "objects": [
+        "dresser_photo drawer.004",
+        "Drawer bottom.004",
+        "Drawer back.004",
+        "Drawer side.008",
+        "Drawer side.009"
+      ],
+      "pivot": [
+        -0.15,
+        0.972,
+        -4.83
+      ],
+      "label": "Dresser drawer",
+      "displacement": [
+        0.31,
+        0,
+        0
+      ],
+      "clip": "drawer",
+      "closeClip": "drawer_close"
+    },
+    {
+      "id": "officeSwitch",
+      "room": "nyc_office",
+      "kind": "switch",
+      "objects": [
+        "officePlate",
+        "officeKey"
+      ],
+      "pivot": [
+        -2.976,
+        1.24,
+        1.341
+      ],
+      "label": "Office lights",
+      "fixture": "office",
+      "displacement": [
+        0,
+        -0.004,
+        0
+      ],
+      "clip": "click",
+      "mountCorrection": [
+        0,
+        0,
+        -0.006
+      ]
+    },
+    {
+      "id": "officeLamp",
+      "room": "nyc_office",
+      "kind": "switch",
+      "objects": [
+        "officeRing",
+        "officeOpal",
+        "sill_lamp detail",
+        "sill_lamp rounded",
+        "sill_lamp detail.001",
+        "sill_lamp detail.002",
+        "sill_lampwire rounded",
+        "sill_lamp_right rounded",
+        "writing_lamp rounded",
+        "sill_lamp_right detail"
+      ],
+      "pivot": [
+        -2.47,
+        2.769,
+        2.81
+      ],
+      "label": "Office lights",
+      "fixture": "office",
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "clip": "click"
+    }
+  ],
+  "seats": [
+    {
+      "id": "sofa",
+      "room": "nyc_living_room",
+      "label": "Sit · Sofa",
+      "objects": [
+        "sofa_throw · Striped throw",
+        "sofa_seat_l · Welt.001",
+        "sofa_seat_l · Welt",
+        "sofa_seat_l · Loose seat",
+        "sofa_pillow_5 · Welt",
+        "sofa_pillow_5 · Patterned cushion",
+        "sofa_pillow_4 · Welt",
+        "sofa_pillow_4 · Patterned cushion",
+        "sofa_pillow_3 · Welt",
+        "sofa_pillow_3 · Patterned cushion",
+        "sofa_pillow_2 · Welt",
+        "sofa_pillow_2 · Patterned cushion",
+        "sofa_pillow_1 · Welt",
+        "sofa_pillow_1 · Patterned cushion",
+        "sofa · Welt.001",
+        "sofa · Welt",
+        "sofa · Upholstered back",
+        "sofa · Oak foot.003",
+        "sofa · Oak foot.002",
+        "sofa · Oak foot.001",
+        "sofa · Oak foot",
+        "sofa · Front rail",
+        "sofa · Covered seat",
+        "sofa · Arm.001",
+        "sofa · Arm"
+      ],
+      "eye": [
+        0.39,
+        1.1,
+        2.56
+      ],
+      "yaw": -1.5707963267948966,
+      "exitPos": [
+        1.18,
+        1.54,
+        2.56
+      ],
+      "clip": "sit",
+      "standClip": "stand"
+    },
+    {
+      "id": "walnut",
+      "room": "nyc_kitchen_dining",
+      "label": "Sit · Walnut",
+      "objects": [
+        "chair_brown_ac_parts"
+      ],
+      "eye": [
+        -11.34184,
+        1.12,
+        3.13563
+      ],
+      "yaw": -3.011,
+      "exitPos": [
+        -11.43244,
+        1.54,
+        2.44152
+      ],
+      "clip": "sit",
+      "standClip": "stand"
+    },
+    {
+      "id": "dining",
+      "room": "nyc_kitchen_dining",
+      "label": "Sit · Dining",
+      "objects": [
+        "chair_brown_plant_parts"
+      ],
+      "eye": [
+        -11.87903,
+        1.12,
+        3.11499
+      ],
+      "yaw": -3.011,
+      "exitPos": [
+        -11.96575,
+        1.54,
+        2.45063
+      ],
+      "clip": "sit",
+      "standClip": "stand"
+    },
+    {
+      "id": "aeron",
+      "room": "nyc_office",
+      "label": "Sit · Aeron",
+      "objects": [
+        "office_chair rounded",
+        "office_chair detail",
+        "office_chair Woven back",
+        "office_chair Seat rim",
+        "office_chair Arm cushions"
+      ],
+      "eye": [
+        -1.89,
+        1.15,
+        2.885
+      ],
+      "yaw": -1.5307963267948965,
+      "exitPos": [
+        -2.68,
+        1.54,
+        2.855
+      ],
+      "clip": "sit",
+      "standClip": "stand"
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "living",
+      "room": "nyc_living_room",
+      "lights": [
+        "livingArea"
+      ],
+      "emitters": [
+        "livingOpal"
+      ],
+      "position": [
+        2,
+        2.955,
+        1.99
+      ],
+      "intensity": 0.35,
+      "color": "#ffd6a0",
+      "bulbs": []
+    },
+    {
+      "id": "gallery",
+      "room": "nyc_living_room",
+      "lights": [
+        "galleryArea",
+        "galleryArea.001"
+      ],
+      "emitters": [
+        "galleryOpal"
+      ],
+      "position": [
+        -3.63,
+        2.764,
+        -0.1
+      ],
+      "intensity": 0.35,
+      "color": "#ffd6a0",
+      "bulbs": []
+    },
+    {
+      "id": "kitchen",
+      "room": "nyc_kitchen_dining",
+      "lights": [
+        "kitchenArea",
+        "kitchenArea.001",
+        "kitchenArea.002"
+      ],
+      "emitters": [
+        "kitchenOpal",
+        "finish_fff0c3",
+        "finish_fff0c5.001",
+        "finish_fff0c5.002",
+        "finish_fff4c5"
+      ],
+      "position": [
+        -10.75,
+        2.765,
+        2.45
+      ],
+      "intensity": 0.35,
+      "color": "#ffd6a0",
+      "bulbs": []
+    },
+    {
+      "id": "music",
+      "room": "nyc_music_bedroom",
+      "lights": [
+        "musicArea"
+      ],
+      "emitters": [
+        "musicOpal"
+      ],
+      "position": [
+        -6.26,
+        2.855,
+        2.6
+      ],
+      "intensity": 0.35,
+      "color": "#ffd6a0",
+      "bulbs": []
+    },
+    {
+      "id": "bedroom",
+      "room": "nyc_bedroom",
+      "lights": [
+        "bedroomArea",
+        "bedroomArea.001"
+      ],
+      "emitters": [
+        "bedroomOpal"
+      ],
+      "position": [
+        1.35,
+        2.65,
+        -4.47
+      ],
+      "intensity": 0.35,
+      "color": "#ffd6a0",
+      "bulbs": []
+    },
+    {
+      "id": "office",
+      "room": "nyc_office",
+      "lights": [
+        "officeArea"
+      ],
+      "emitters": [
+        "officeOpal"
+      ],
+      "position": [
+        -2.47,
+        2.629,
+        2.81
+      ],
+      "intensity": 0.35,
+      "color": "#ffd6a0",
+      "bulbs": []
+    }
+  ],
+  "qa": {
+    "routes": [
+      {
+        "door": "kitchenDoor",
+        "from": [
+          -4.8,
+          1.54,
+          0
+        ],
+        "to": [
+          -6.54,
+          1.54,
+          0
+        ]
+      },
+      {
+        "door": "musicDoor",
+        "from": [
+          -5.11,
+          1.54,
+          0.35
+        ],
+        "to": [
+          -5.11,
+          1.54,
+          1.46
+        ]
+      },
+      {
+        "door": "officeDoor",
+        "from": [
+          -2.35,
+          1.54,
+          0.36
+        ],
+        "to": [
+          -2.35,
+          1.54,
+          1.8
+        ]
+      },
+      {
+        "door": "bedroomDoor",
+        "from": [
+          -1.92,
+          1.54,
+          -3.74
+        ],
+        "to": [
+          -0.64,
+          1.54,
+          -3.74
+        ]
+      }
+    ],
+    "views": {
+      "living": {
+        "position": [
+          0.62,
+          1.54,
+          -0.13
+        ],
+        "yaw": -2.47,
+        "pitch": -0.18
+      },
+      "gallery": {
+        "position": [
+          -1,
+          1.54,
+          -0.13
+        ],
+        "yaw": 1.55,
+        "pitch": -0.18
+      },
+      "kitchen": {
+        "position": [
+          -10.56,
+          1.54,
+          0.12
+        ],
+        "yaw": -2.71,
+        "pitch": -0.18
+      },
+      "music": {
+        "position": [
+          -5.64,
+          1.54,
+          1.48
+        ],
+        "yaw": 2.58,
+        "pitch": -0.18
+      },
+      "bedroom": {
+        "position": [
+          0.32,
+          1.54,
+          -4.27
+        ],
+        "yaw": -1.08,
+        "pitch": -0.18
+      },
+      "office": {
+        "position": [
+          -2.44,
+          1.54,
+          1.85
+        ],
+        "yaw": -2.8,
+        "pitch": -0.18
+      }
+    },
+    "audio": {
+      "clip": "wood",
+      "door": "officeDoor",
+      "position": [
+        -2.35,
+        1,
+        -0.3
+      ],
+      "listener": [
+        -2.43,
+        1.54,
+        2.22
+      ]
+    }
+  },
+  "audio": {
+    "playlist": [
+      {
+        "title": "Stoop in Spring",
+        "url": "assets/audio/track0.mp3"
+      },
+      {
+        "title": "Late Local",
+        "url": "assets/audio/track1.mp3"
+      },
+      {
+        "title": "East River",
+        "url": "assets/audio/track2.mp3"
+      }
+    ],
+    "player": {
+      "room": "nyc_living_room",
+      "position": [
+        3.77,
+        0.88,
+        2.31
+      ],
+      "motor": "detail"
+    },
+    "musicVolume": 0.8,
+    "ambienceVolume": 0.85,
+    "ir": "assets/audio/ir.wav",
+    "stride": 0.64,
+    "clips": {
+      "wood": [
+        "assets/audio/wood0.wav",
+        "assets/audio/wood1.wav",
+        "assets/audio/wood2.wav",
+        "assets/audio/wood3.wav"
+      ],
+      "rug": [
+        "assets/audio/rug0.wav",
+        "assets/audio/rug1.wav",
+        "assets/audio/rug2.wav",
+        "assets/audio/rug3.wav"
+      ],
+      "tile": [
+        "assets/audio/tile0.wav",
+        "assets/audio/tile1.wav",
+        "assets/audio/tile2.wav",
+        "assets/audio/tile3.wav"
+      ],
+      "room_tone": [
+        "assets/audio/room_tone0.wav"
+      ],
+      "exterior_day": [
+        "assets/audio/exterior_day0.wav"
+      ],
+      "exterior_night": [
+        "assets/audio/exterior_night0.wav"
+      ],
+      "click": [
+        "assets/audio/click0.wav"
+      ],
+      "detail": [
+        "assets/audio/detail0.wav"
+      ],
+      "sit": [
+        "assets/audio/sit0.wav"
+      ],
+      "stand": [
+        "assets/audio/stand0.wav"
+      ],
+      "door": [
+        "assets/audio/door0.wav"
+      ],
+      "close": [
+        "assets/audio/close0.wav"
+      ],
+      "drawer": [
+        "assets/audio/drawer0.wav"
+      ],
+      "cabinet": [
+        "assets/audio/cabinet0.wav"
+      ],
+      "cabinet_close": [
+        "assets/audio/cabinet_close0.wav"
+      ],
+      "drawer_close": [
+        "assets/audio/drawer_close0.wav"
+      ],
+      "hammer": [
+        "assets/audio/hammer0.wav"
+      ]
+    }
+  }
+}
