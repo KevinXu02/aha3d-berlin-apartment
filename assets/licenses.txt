@@ -411,3 +411,5 @@ assets/audio/intermezzo.mp3 — Johannes Brahms, Intermezzo in A major, Op. 118 
 Piano credit | Carlos Gardels (piano), Piano Society / Musopen
 Terms | Public Domain (Musopen dedication) — https://creativecommons.org/publicdomain/mark/1.0/
 Source | https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_klavierstucke%2C_op._118_-_ii._intermezzo.ogg
+
+Courtyard v20 — original procedural material maps and botanical artwork generated with build_env/courtyard_maps.py. No external image sources.
