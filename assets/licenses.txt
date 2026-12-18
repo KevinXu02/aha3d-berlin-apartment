@@ -413,3 +413,97 @@ Terms | Public Domain (Musopen dedication) — https://creativecommons.org/publi
 Source | https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_klavierstucke%2C_op._118_-_ii._intermezzo.ogg
 
 Courtyard v20 — original procedural material maps and botanical artwork generated with build_env/courtyard_maps.py. No external image sources.
+
+Courtyard materials | Poly Haven | CC0 1.0 Universal
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+stucco | white_stucco | Amal Kumar
+https://polyhaven.com/a/white_stucco
+https://api.polyhaven.com/files/white_stucco
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco/white_stucco_diff_1k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco/white_stucco_nor_gl_1k.jpg
+
+roof | clay_roof_tiles | Amal Kumar
+https://polyhaven.com/a/clay_roof_tiles
+https://api.polyhaven.com/files/clay_roof_tiles
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles/clay_roof_tiles_diff_1k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clay_roof_tiles/clay_roof_tiles_nor_gl_1k.jpg
+
+bark | bark_platanus | Dimitrios Savva
+https://polyhaven.com/a/bark_platanus
+https://api.polyhaven.com/files/bark_platanus
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_platanus/bark_platanus_diff_1k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/bark_platanus/bark_platanus_nor_gl_1k.jpg
+
+cobble | cobblestone_03 | Charlotte Baglioni
+https://polyhaven.com/a/cobblestone_03
+https://api.polyhaven.com/files/cobblestone_03
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_03/cobblestone_03_diff_1k.jpg
+https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cobblestone_03/cobblestone_03_nor_gl_1k.jpg
+
+WebP derivatives at 1024 and 512 px. Stucco neutralized with limited tonal range. Clay tiles occupy the upper 75% of the roof maps. The chimney brick strip, foliage and planter are existing v20 artwork outside these Poly Haven credits.
+
+Berlin cabinet miniatures | living_surprises.glb
+
+NeRF Synthetic scenes provided by Ben Mildenhall, Pratul P. Srinivasan,
+Matthew Tancik, Jonathan T. Barron, Ravi Ramamoorthi and Ren Ng,
+“NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis” (2020).
+Scene archive linked by the mirror
+https://drive.google.com/file/d/1RjwxZCUoPlUgEWIUiuCmMmG0AhuV8A2Q/view?usp=sharing
+Attribution record
+https://huggingface.co/datasets/gaojz/robust-e-nerf/resolve/main/scenes/README.md
+
+LEGO tracked loader by Heinzelnisse, BlendSwap, CC BY-NC (Attribution–
+NonCommercial). The mirror does not specify a license version.
+https://www.blendswap.com/blend/11490
+https://huggingface.co/datasets/gaojz/robust-e-nerf/resolve/main/scenes/lego.blend
+Adapted from the NeRF scene. Removed the studio and terrain, simplified the
+machine, converted legacy shaders to metallic-roughness materials, retained
+a pivoting scoop and scaled the model for the cabinet.
+
+Hotdog by erickfree, BlendSwap, CC0
+https://www.blendswap.com/blend/23962
+https://creativecommons.org/publicdomain/zero/1.0/
+https://huggingface.co/datasets/gaojz/robust-e-nerf/resolve/main/scenes/hotdog.blend
+Adapted from the NeRF scene. Simplified the plated food, baked bread and
+sausage color into vertices and scaled the model for the cabinet.
+
+Berlin apartment radio recordings
+
+assets/audio/radio_tune.mp3
+Old radio switch.wav by eneibol, CC0 1.0 Universal
+https://freesound.org/people/eneibol/sounds/369964/
+https://cdn.freesound.org/previews/369/369964_3436902-hq.mp3
+Radio Static/Scrolling by dwswords, CC0 1.0 Universal
+https://freesound.org/people/dwswords/sounds/852740/
+https://cdn.freesound.org/previews/852/852740_14242668-hq.mp3
+https://creativecommons.org/publicdomain/zero/1.0/
+Edited the switch at 0.83 s and the clock radio at 2.31 s. Mixed and faded to 0.70 s.
+
+assets/audio/radio_station1.mp3
+Frédéric Chopin, Waltz in C-sharp minor, Op. 64 No. 2
+Olga Gurevich, piano. Musopen, Set Chopin Free. Public domain dedication.
+https://commons.wikimedia.org/wiki/File:Chopin_-_Waltz_No._7_in_C-sharp_minor%2C_Op._64_No._2_%28Olga_Gurevich%29.flac
+Source copy from assets/audio/waltz64.mp3.
+
+assets/audio/radio_station2.mp3
+Erik Satie, Gymnopédie No. 1, Lent et douloureux
+Robin Alciatore, piano. Musopen. Public domain dedication.
+https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg
+Source copy from assets/audio/gymnopedie.mp3.
+
+Public Domain Mark https://creativecommons.org/publicdomain/mark/1.0/
+Both station excerpts use seconds 8–106 with a two-second equal-power wrap crossfade.
+All three edits use mono, 260 Hz high-pass, 620 Hz warmth, 4.4 kHz low-pass,
+dynamic compression, level adjustment and peak limiting. Encoded at 48 kHz, 96 kb/s MP3.
+
+Berlin Apartment v22 wardrobe textiles and leather
+Poly Haven, CC0 1.0, https://polyhaven.com/license
+Rough Linen and Knitted Fleece, photography by colormass, processing by Rico Cilliers
+https://polyhaven.com/a/rough_linen
+https://polyhaven.com/a/knitted_fleece
+Brown Leather by Rob Tuytel
+https://polyhaven.com/a/brown_leather
+Diffuse, OpenGL normal and roughness maps from the 1K sets, resized to 512 px.
+The textiles use neutralized albedo with individual garment dyes.
