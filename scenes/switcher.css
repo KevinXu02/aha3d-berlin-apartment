@@ -3,11 +3,11 @@
   font-size:13px; font-weight:550; border-radius:24px; text-shadow:0 1px 3px #0005
 }
 #quick #scenesBtn svg {width:18px;height:18px}
-@media(max-width:980px) {
+@media(max-width:1020px) {
   #nowPlaying {top:calc(var(--top) + 62px)}
   #toast {top:calc(var(--top) + 124px)}
 }
-@media(max-width:480px) {
+@media(max-width:540px) {
   #quick {left:calc(var(--edge) + env(safe-area-inset-left));gap:4px}
   #time,.touch #time {flex:1;width:auto;padding:0 4px}
   #time kbd {display:none}
@@ -15,62 +15,161 @@
   #time #rail {margin:0 calc(16.66% + 3px)}
   #quick #scenesBtn {font-size:12px;padding:0 10px;gap:4px}
 }
-@media(max-width:350px) {
+@media(max-width:410px) {
   #quick #scenesBtn {width:44px;padding:0}
   #scenesBtn span {display:none}
 }
 body.choosing :is(#quick,#nowPlaying,#keys,#touch,#action,#reticle,#stream,#toast) {display:none!important}
+#quick #guideBtn {font-size:18px;font-weight:600}
+#quick :is(#guideBtn,#scenesBtn) {transition:background .18s,border-color .18s}
+#quick :is(#guideBtn,#scenesBtn):hover {border-color:#ffffff2e}
+:is(#sceneSwitcher,#guideDialog) {
+  color:#f6f6f6;font:14px/1.45 system-ui,-apple-system,sans-serif;font-variant-numeric:tabular-nums;
+  touch-action:pan-y;overscroll-behavior:contain;overflow-y:auto;outline:none
+}
+:is(#sceneSwitcher,#guideDialog) svg {
+  width:20px;height:20px;flex:none;fill:none;stroke:currentColor;
+  stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round
+}
+:is(#sceneSwitcher,#guideDialog) :is(h1,h2,h3,p) {margin:0;color:inherit;letter-spacing:-.03em;line-height:1.12}
+:is(#sceneSwitcher,#guideDialog) p {letter-spacing:normal;line-height:1.55;text-wrap:pretty;color:#b8c4c2}
+.spaceLabel {font-size:11px;font-weight:650;letter-spacing:.14em;color:#b6dccf;text-transform:uppercase}
+:is(#sceneSwitcher,#guideDialog) button {
+  display:flex;align-items:center;justify-content:center;gap:9px;
+  background:rgba(19,22,24,.82);border:1px solid #ffffff20;border-radius:28px;
+  padding:0 20px;min-height:48px;font-weight:550;
+  -webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);
+  transition:background .2s,border-color .2s,transform .2s
+}
+:is(#sceneSwitcher,#guideDialog) button:hover {background:#303638eb;border-color:#ffffff2e}
+:is(#sceneSwitcher,#guideDialog) .spaceClose {width:42px;min-height:42px;padding:0;flex:none}
+:is(#sceneSwitcher,#guideDialog) .spacePrimary {
+  background:#d1eee4;color:#132522;font-weight:650;box-shadow:0 4px 24px #b6dccf25
+}
+:is(#sceneSwitcher,#guideDialog) .spacePrimary:hover {background:#e6fff5}
+:is(#sceneSwitcher,#guideDialog,#quick) button:focus-visible {outline:2px solid #b6dccf;outline-offset:2px}
+:is(#sceneSwitcher,#guideDialog) kbd {
+  display:inline-block;padding:1px 5px;background:#ffffff0b;border:1px solid #ffffff2e;
+  border-radius:5px;color:#f6f6f6;font:600 11px/1.4 system-ui
+}
+
 #sceneSwitcher {
-  color:inherit; background:rgba(23,26,28,.92); outline:none;
-  -webkit-backdrop-filter:blur(18px); backdrop-filter:blur(18px);
-  border:1px solid #ffffff24; border-radius:12px; box-shadow:0 16px 60px #0005;
-  width:min(828px,95vw); max-width:none; max-height:94dvh; padding:20px 24px 24px;
-  font-size:13px; touch-action:pan-y; overscroll-behavior:contain
+  position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;
+  margin:0;padding:0;border:0;background:#0c0e10
 }
-#sceneSwitcher.landing::backdrop {
-  background:radial-gradient(ellipse at 50% 34%,rgba(34,42,44,.94),rgba(14,16,18,.98) 72%)
+.scenePhotos,.scenePhotos::after,.scenePhotos img {position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+.scenePhotos {overflow:hidden;contain:paint}
+.scenePhotos img {object-fit:cover;opacity:0;transition:opacity .55s}
+/* Keep one opaque photograph underneath the fading layer. */
+.scenePhotos img:first-child {opacity:1}
+.scenePhotos img.visible {opacity:1}
+.scenePhotos img {animation:spaceDrift 24s ease-out both}
+@keyframes spaceDrift {from {transform:scale(1)} to {transform:scale(1.045)}}
+.scenePhotos::after {
+  content:"";background:linear-gradient(100deg,rgba(11,13,15,.92) 0%,rgba(11,13,15,.70) 42%,rgba(11,13,15,.22) 100%),
+    linear-gradient(to top,rgba(11,13,15,.85) 0%,transparent 45%)
 }
-#sceneSwitcher.landing header button {display:none}
-#sceneSwitcher header {
-  position:static; margin:0; background:none; padding:0 0 14px
+.sceneLayout {
+  position:relative;min-height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);
+  align-items:center;gap:6vw;padding:10dvh 6vw
 }
-#sceneSwitcher header button {
-  display:grid;place-items:center; width:34px;height:34px;padding:0;border-radius:50%
+#sceneSwitcher .spaceClose {position:absolute;top:var(--top);right:var(--right-edge)}
+#sceneSwitcher.landing :is(.spaceClose,em,.sceneHints span) {display:none}
+.sceneNav {width:100%;max-width:480px}
+#sceneSwitcher h1 {margin:14px 0 36px;font-size:clamp(34px,4.6vw,72px);font-weight:650;text-wrap:balance}
+.sceneList {display:grid;gap:12px}
+#sceneSwitcher .sceneList button {
+  position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:16px;
+  text-align:left;padding:20px;border-radius:12px;min-width:0
 }
-#sceneSwitcher header svg {width:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
-#sceneSwitcher [role=status] {padding:24px 0}
-.sceneContent {display:grid;grid-template-columns:minmax(205px,30%) minmax(0,1fr);gap:24px;margin-top:20px}
-.sceneList {display:flex;flex-direction:column;gap:8px;max-height:52dvh;overflow:auto;touch-action:pan-y}
-.sceneList button {
-  display:grid;grid-template-columns:1fr auto;align-items:center;text-align:left;gap:3px 6px;
-  padding:13px; border-radius:8px
+#sceneSwitcher .sceneList button[aria-pressed=true] {border-color:#b6dccf;background:rgba(19,22,24,.91);color:#f6f6f6}
+.sceneList button[aria-pressed=true]::before {
+  content:"";position:absolute;left:0;top:20%;height:60%;width:3px;border-radius:4px;
+  background:#b6dccf;box-shadow:0 0 14px #b6dccf88
 }
-.sceneList strong {font-weight:550;font-size:14px}
-.sceneList small {grid-column:1;color:#becac8;font-size:12px}
-.sceneList span {
-  grid-column:2;grid-row:1/3;color:#d1eee4;font-size:11px;
-  border-radius:16px;background:#b6dccf1c;padding:3px 8px
+.sceneList b {color:#b6dccf;font-weight:500}
+.sceneList strong {font-size:clamp(16px,1.4vw,20px);letter-spacing:-.03em;font-weight:600}
+.sceneList small {display:block;color:#b8c4c2;margin-top:3px;font-weight:400}
+.sceneList em,.sceneList span,.sceneTags span {
+  display:inline-block;font-size:12px;border:1px solid #ffffff20;border-radius:20px;
+  padding:4px 10px;white-space:nowrap;background:#ffffff0b
 }
-#sceneSwitcher.landing .sceneList span {display:none}
-.scenePhotos {position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#111}
-.scenePhotos img {
-  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;visibility:hidden;
-  transition:opacity .2s,visibility .2s
+.sceneList em {margin-left:6px;font:550 11px system-ui;color:#d1eee4;background:#b6dccf21;box-shadow:0 0 12px #b6dccf20}
+.sceneHints {margin-top:28px;color:#b8c4c2;font-size:12px;word-spacing:3px}
+@media(hover:hover) {#sceneSwitcher .sceneList button:hover {transform:translateX(4px);border-color:#b6dccfaa}}
+@media(pointer:coarse),(hover:none) {.sceneHints {display:none}}
+.touch .sceneHints {display:none}
+#sceneSwitcher section {align-self:end;justify-self:end;width:100%;max-width:530px;text-shadow:0 2px 10px #000b}
+#sceneSwitcher h2 {font-size:clamp(28px,3.6vw,48px);margin:10px 0 18px}
+.sceneTags,.sceneActions {display:flex;flex-wrap:wrap;gap:8px}
+.sceneTags span {background:rgba(19,22,24,.82);-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px)}
+#sceneSwitcher p {margin:16px 0 24px;color:#f6f6f6;font-size:16px;max-width:48ch}
+.sceneActions {gap:12px}
+
+#guideDialog {
+  width:min(750px,94vw);max-width:none;max-height:calc(100dvh - 32px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+  background:rgba(19,22,24,.91);-webkit-backdrop-filter:blur(22px);backdrop-filter:blur(22px);
+  border:1px solid #ffffff26;border-radius:12px;padding:22px 24px;
+  box-shadow:0 16px 60px #0005;font-size:13px
 }
-.scenePhotos img.visible {opacity:1;visibility:visible}
-#sceneSwitcher h2 {font-size:19px;color:inherit;letter-spacing:-.4px;font-weight:550;margin:16px 0 4px}
-#sceneSwitcher p {margin:0;color:#c4cecc;line-height:1.55;text-wrap:pretty}
-#enterScene {margin-top:18px;padding:10px 20px;background:#d1eee4;color:#132522;font-weight:600}
-#enterScene:hover {background:#e6fff5}
-#sceneSwitcher button:focus-visible {outline:2px solid #b6dccf;outline-offset:-3px}
-@media(max-width:680px) {
-  #sceneSwitcher {width:calc(100vw - 24px);padding:14px 16px 18px}
-  #sceneSwitcher header {padding-bottom:10px}
-  #sceneSwitcher header button {width:40px;height:40px}
-  .sceneContent {grid-template-columns:1fr;gap:16px;margin-top:14px}
-  .sceneList {max-height:175px;gap:6px}
-  .sceneList button {padding:9px 12px}
-  #sceneSwitcher h2 {margin-top:12px}
-  #enterScene {width:100%;min-height:46px;margin-top:14px}
+body.guide-open #keys {
+  display:block!important;z-index:10;box-shadow:0 0 0 1px #b6dccf88,0 0 18px #b6dccf38;
+  background:rgba(19,22,24,.91);max-width:96vw;white-space:normal;text-align:center
 }
-@media(prefers-reduced-motion:reduce) {.scenePhotos img {transition:none}}
+.guide-open #guideDialog {bottom:64px;max-height:calc(100dvh - 92px)}
+.guide-open #guideDialog::backdrop {background:linear-gradient(#080a0c59 calc(100% - 90px),transparent calc(100% - 56px))}
+#guideDialog header {position:static;background:none;margin:0;padding:0 0 14px}
+#guideDialog h2 {margin-top:5px;font-size:28px}
+.guideGrid {display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 10px}
+#guideDialog section {padding:14px;background:#ffffff08;border:1px solid #ffffff20;border-radius:9px}
+#guideDialog h3,.guideHint {display:flex;align-items:center;gap:9px}
+#guideDialog h3 {margin-bottom:7px;font-size:15px;font-weight:600}
+#guideDialog svg {color:#b6dccf}
+#guideDialog b {font-weight:550;color:#f6f6f6}
+#guideDialog .guideEggs {background:#b6dccf12;border-color:#b6dccf38}
+.guideHint {margin:16px 0;color:#d1eee4;font-weight:550}
+#guideDialog footer {border-top:1px solid #ffffff20;margin:0;padding-top:14px;flex-wrap:wrap}
+#guideDialog label {display:flex;align-items:center;gap:6px;cursor:pointer;color:#b8c4c2}
+#guideDialog input {width:16px;height:16px}
+#guideDialog.touchGuide .desktopHelp,#guideDialog:not(.touchGuide) .touchHelp {display:none}
+
+@media(max-width:1050px) {
+  .sceneLayout {padding:76px 4vw 7dvh;gap:4vw}
+  #sceneSwitcher .sceneList button {padding:15px;gap:10px}
+  .sceneActions button {flex:auto}
+}
+@media(max-width:760px) {
+  .sceneLayout {
+    display:flex;flex-direction:column;gap:28px;align-items:stretch;
+    padding:calc(22px + env(safe-area-inset-top)) calc(18px + env(safe-area-inset-right))
+      calc(20px + env(safe-area-inset-bottom)) calc(18px + env(safe-area-inset-left))
+  }
+  .sceneNav,#sceneSwitcher section {max-width:none}
+  .sceneNav>.spaceLabel {padding-right:48px;font-size:10px}
+  #sceneSwitcher h1 {margin:10px 0 18px;font-size:clamp(26px,6vw,36px)}
+  #sceneSwitcher .sceneList button {padding:12px;gap:9px}
+  .sceneList {gap:8px}
+  .sceneList small {font-size:11px}
+  .sceneList span,.sceneTags span,.sceneList em {font-size:11px;padding:3px 7px}
+  .sceneHints {margin-top:12px}
+  #sceneSwitcher section {margin-top:auto}
+  #sceneSwitcher h2 {margin:6px 0 12px}
+  #sceneSwitcher p {margin:12px 0 16px;font-size:14px}
+  .sceneActions {gap:8px}
+  .sceneActions button {width:100%}
+  .guideGrid {grid-template-columns:1fr}
+  #guideDialog {padding:16px}
+  #guideDialog footer button {width:100%}
+  #guideDialog label {min-height:38px}
+}
+@media(max-height:700px) {
+  .sceneLayout {gap:16px}
+  #sceneSwitcher .sceneList button {padding:9px 12px}
+  #sceneSwitcher h1 {margin:8px 0 12px}
+  #guideDialog section {padding:10px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .scenePhotos img,#sceneSwitcher button,#guideDialog button {transition:none}
+  .scenePhotos img {animation:none}
+  #sceneSwitcher .sceneList button:hover {transform:none}
+}

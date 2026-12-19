@@ -4,13 +4,25 @@
     "rooms": 3,
     "path": "../",
     "preview": "previews/berlin.jpg",
-    "highlights": "Sunlit courtyard, interactive turntable & upright piano"
+    "highlights": "Sunlit courtyard, turntable & collectible tapes, playable Tetris, Cornell Box & secret lunar view",
+    "location": "Berlin · Altbau Courtyard",
+    "tags": [
+      "Day ↔ Night",
+      "Spatial Audio",
+      "Hidden Easter Eggs"
+    ]
   },
   {
     "title": "NYC Apartment",
     "rooms": 5,
     "path": "../nyc/",
     "preview": "previews/nyc.jpg",
-    "highlights": "Central hall & Christmas tree, interactive screens, playable piano & Manhattan views"
+    "highlights": "Central hall & Christmas tree, interactive screens, playable piano & Manhattan views",
+    "location": "New York · Manhattan Apartment",
+    "tags": [
+      "Day ↔ Night",
+      "Spatial Audio",
+      "Hidden Easter Eggs"
+    ]
   }
 ]
