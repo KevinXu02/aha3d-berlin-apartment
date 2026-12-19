@@ -4105,27 +4105,27 @@ void main() {
     }`).join(`
 `)}
    vec3 ambient=ambientTint*dayGain;
-   vec3 fill=vec3(.18,.157,.119)*ambient+vec3(.135,.067,.031)*warmth;
+   vec3 fill=vec3(.18,.157,.119)*ambientTint+vec3(.135,.067,.031)*warmth;
    vec3 indirect=gi*gi*4.*ambient+practical;
-   if(kind==9.)indirect=max(indirect,fill*.72);
-   if(kind==13.||kind==15.)indirect=fill*1.85;
-   if(kind==27.)indirect=fill*3.1;
-   if(kind==23.)indirect=fill*2.76;
-   if(kind==24.||kind==25.)indirect=max(indirect,fill*.83)+fill*.32;
-   if(kind==17.)indirect=mix(fill*1.83,indirect,.32);
+   if(kind==9.)indirect=max(indirect,fill*.6);
+   if(kind==13.||kind==15.)indirect=fill*1.25;
+   if(kind==27.)indirect=fill*1.65;
+   if(kind==23.)indirect=fill*1.55;
+   if(kind==24.||kind==25.)indirect=max(indirect,fill*.68)+fill*.12;
+   if(kind==17.)indirect=mix(fill*1.3,indirect,.42);
    vec3 hall=texture2D(hallMap,vLightMapUv).rgb;
    if(kind!=15.)indirect+=4.*hall*hall*hallPower*openings.${a?"y":"z"};
-   irradiance+=PI*lightMapIntensity*(indirect+.14*fill);
-   radiance+=getIBLRadiance(geometryViewDir,geometryNormal,material.roughness)*mix(.48,.95,smoothstep(0.,.35,indirect.g));
+   irradiance+=PI*lightMapIntensity*(indirect+.1*fill);
+   radiance+=getIBLRadiance(geometryViewDir,geometryNormal,material.roughness)*mix(.44,.88,smoothstep(0.,.35,indirect.g));
   `).replace("#include <opaque_fragment>",`
    vec3 ray=at-cameraPosition;
    float span=length(ray);
    outgoingLight+=vec3(.008,.008,.006)*torch*pow(max(0.,dot(ray/span,aim)),18.)*min(span*.48,1.);
    // Keep the warm scatter close to the glazing and out of shadowed corners.
    float facing=max(0.,dot(ray/span,toSun));
-   outgoingLight+=shaft*.17*span*facing*facing*smoothstep(0.,3.,${a?"at.z-10.":"-at.x-4."});
+   outgoingLight+=shaft*.1*span*facing*facing*smoothstep(0.,3.,${a?"at.z-10.":"-at.x-4."});
    #include <opaque_fragment>
-  `),Cf(b,i.tiles)},{id:r,model:e,env:t,u:d,plan:s,update(b,g,p){if(f){let v=d.lampGain.value[0]*.24+d.lampGain.value[1]*.12;f.color.setRGB(b.gi[0]*.58+v,b.gi[1]*.55+.5*v,b.gi[2]*.49+.22*v)}d.propGI.value=g.gi,h.lightMapIntensity=g.gi,h.envMapIntensity=b.reflect,d.crossfade.value=1-p,d.sunWeight.value=Rt.smoothstep(p,.02,.94),d.dayGain.value=a?1.75:.98;for(let v=0;v<s.lamps.length;v++)d.lampGain.value[v]=i.level(s.lamps[v],b)}}}function Df(r,e,t,n){let i=e==="living",s=i?"x":e==="study"?"y":"z",[a,o,...c]=n,l={propTint:t.ambientTint,propHall:Mn(o),propOpen:t.openings,propHallGain:t.hallPower,propDayGain:i?Mn(1):t.dayGain,propSun:i?t.homeSun:t.sunWeight,propPower:i?t.power:t.lampGain,propGI:t.propGI??Mn(1)};t.propGI=l.propGI,c.forEach((f,m)=>l["propLamp"+m]=Mn(f));let u=`
+  `),Cf(b,i.tiles)},{id:r,model:e,env:t,u:d,plan:s,update(b,g,p){if(f){let v=d.lampGain.value[0]*.24+d.lampGain.value[1]*.12;f.color.setRGB(b.gi[0]*.46+v,b.gi[1]*.44+.5*v,b.gi[2]*.39+.22*v)}d.propGI.value=g.gi,h.lightMapIntensity=g.gi,h.envMapIntensity=b.reflect,d.crossfade.value=1-p,d.sunWeight.value=Rt.smoothstep(p,.02,.94)*(a?.72:.68),d.dayGain.value=a?1.05:.72;for(let v=0;v<s.lamps.length;v++)d.lampGain.value[v]=i.level(s.lamps[v],b)}}}function Df(r,e,t,n){let i=e==="living",s=i?"x":e==="study"?"y":"z",[a,o,...c]=n,l={propTint:t.ambientTint,propHall:Mn(o),propOpen:t.openings,propHallGain:t.hallPower,propDayGain:i?Mn(1):t.dayGain,propSun:i?t.homeSun:t.sunWeight,propPower:i?t.power:t.lampGain,propGI:t.propGI??Mn(1)};t.propGI=l.propGI,c.forEach((f,m)=>l["propLamp"+m]=Mn(f));let u=`
  uniform vec3 propTint,propOpen;
  uniform float propDayGain,propHallGain,propSun,propGI;
  uniform sampler2D propHall,${c.map((f,m)=>"propLamp"+m).join(",")};
