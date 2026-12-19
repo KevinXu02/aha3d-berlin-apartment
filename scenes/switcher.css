@@ -74,13 +74,13 @@ body.choosing :is(#quick,#nowPlaying,#keys,#touch,#action,#reticle,#stream,#toas
   align-items:center;gap:6vw;padding:10dvh 6vw
 }
 #sceneSwitcher .spaceClose {position:absolute;top:var(--top);right:var(--right-edge)}
-#sceneSwitcher.landing :is(.spaceClose,em,.sceneHints span) {display:none}
+#sceneSwitcher.landing .spaceClose {display:none}
 .sceneNav {width:100%;max-width:480px}
-#sceneSwitcher h1 {margin:14px 0 36px;font-size:clamp(34px,4.6vw,72px);font-weight:650;text-wrap:balance}
+#sceneSwitcher h1 {margin:0 0 32px;font-size:clamp(34px,4.6vw,72px);font-weight:650;text-wrap:balance}
 .sceneList {display:grid;gap:12px}
 #sceneSwitcher .sceneList button {
-  position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:16px;
-  text-align:left;padding:20px;border-radius:12px;min-width:0
+  position:relative;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:16px;
+  text-align:left;padding:22px 24px;border-radius:12px;min-width:0
 }
 #sceneSwitcher .sceneList button[aria-pressed=true] {background:rgba(255,255,255,.13);border-color:rgba(255,255,255,.36);color:#ffffff}
 .sceneList button[aria-pressed=true]::before {

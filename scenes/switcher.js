@@ -1,4 +1,4 @@
-const manifest = new URL('./manifest.json', import.meta.url)
+const manifest = new URL('./manifest.json?v=25', import.meta.url)
 const rootPath = new URL('../', manifest).pathname
 const scriptEl = document.querySelector('script[src*="switcher.js"]')
 const deferredApp = scriptEl?.dataset.app ? new URL(scriptEl.dataset.app, location.href).href : null
@@ -20,17 +20,13 @@ dialog.innerHTML = `
   <div class="sceneLayout">
     <button class="spaceClose" aria-label="Close scenes">${cross}</button>
     <div class="sceneNav">
-      <div class="spaceLabel">AHA-3D · REAL-TIME INTERACTIVE SPACES</div>
       <h1 id="sceneHeading"></h1>
       <div role="status">Loading scenes…</div>
       <div class="sceneList" role="group" aria-label="Apartments"></div>
-      <div class="sceneHints"><kbd>↑</kbd> <kbd>↓</kbd> Select · <kbd>Enter</kbd> Launch<span> · <kbd>ESC</kbd> Resume</span></div>
     </div>
     <section hidden>
       <div aria-live="polite">
-        <div class="spaceLabel"></div>
         <h2></h2>
-        <div class="sceneTags"></div>
         <p></p>
       </div>
       <div class="sceneActions">
@@ -65,15 +61,8 @@ function preview(index) {
   selected = index
   list.children[index].setAttribute('aria-pressed', 'true')
   photos.children[index].classList.add('visible')
-  dialog.querySelector('section .spaceLabel').textContent = scene.location
   dialog.querySelector('h2').textContent = scene.title
   dialog.querySelector('p').textContent = scene.highlights
-  const tags = [scene.rooms + ' Connected Rooms', ...scene.tags]
-  dialog.querySelector('.sceneTags').replaceChildren(...tags.map(text => {
-    const pill = document.createElement('span')
-    pill.textContent = text
-    return pill
-  }))
   enter.firstElementChild.textContent = !landing && index === current ? 'Resume Scene' : 'Enter ' + scene.title
 }
 
@@ -109,12 +98,9 @@ async function populate() {
   current = entries.findIndex(scene => new URL(scene.path, manifest).pathname === here)
   entries.forEach((scene, i) => {
     const row = document.createElement('button')
-    row.innerHTML = '<b></b><div><strong></strong><small></small></div><span></span>'
+    row.innerHTML = '<b></b><strong></strong>'
     row.firstChild.textContent = String(i + 1).padStart(2, '0')
     row.querySelector('strong').textContent = scene.title
-    row.querySelector('small').textContent = scene.location
-    row.lastChild.textContent = scene.rooms + ' Rooms'
-    if (i === current) row.querySelector('strong').insertAdjacentHTML('afterend', '<em>Current</em>')
     row.setAttribute('aria-pressed', 'false')
     row.onpointerenter = event => {
       if (event.pointerType === 'mouse') preview(i)
@@ -233,7 +219,7 @@ const steps = [
   {
     title: 'Interact, Music & Live Hints',
     spotlight: 'guide-step-hud',
-    copy: 'Click or press F on doors, furniture, switches, and props to interact or inspect in 360°. Use J / K or the top-left player to switch tracks & tapes.',
+    copy: 'Click or press F on doors, furniture, switches, and props to interact or inspect in 360°. Use J / K or the top-left player to switch tracks & tapes — live key hints always stay at the bottom of your screen.',
     art: `
       <path d="M70 44l27-15 27 15v31L97 90 70 75Z" fill="white" fill-opacity=".08"/>
       <path d="M70 44l27 15 27-15-27-15Z" fill="white" fill-opacity=".18"/>
@@ -324,19 +310,19 @@ const dots = guide.querySelectorAll('.guideDots button')
 const back = guide.querySelector('.guideBack')
 const next = guide.querySelector('.spacePrimary')
 const spotlights = steps.slice(1).map(step => step.spotlight)
-let current = 0
+let stepIndex = 0
 let suspended = []
 const timeBar = document.getElementById('time')
 
 function showStep(index) {
-  current = index
+  stepIndex = index
   const step = steps[index]
   const touch = guide.classList.contains('touchGuide')
   const last = index === steps.length - 1
   document.body.classList.remove(...spotlights)
   if (!dialog.open) {
     if (step.spotlight) document.body.classList.add(step.spotlight)
-    timeBar.inert = step.spotlight !== 'guide-step-time'
+    if (timeBar) timeBar.inert = step.spotlight !== 'guide-step-time'
   }
   guide.querySelector('.guideTop span').textContent = `0${index + 1} / 04`
   guide.querySelector('.guidePage').innerHTML = `
@@ -344,7 +330,6 @@ function showStep(index) {
       <svg viewBox="0 0 360 160" aria-hidden="true">${touch && step.touchArt || step.art}</svg>
       <h2 id="guideHeading">${step.title}</h2>
       <p>${touch && step.touchCopy || step.copy}</p>
-      ${index === 2 && !touch ? '<div class="guideHint">↓ Live key hints always stay at the bottom of your screen while exploring.</div>' : ''}
     </div>`
   dots.forEach((dot, i) => dot.setAttribute('aria-current', i === index ? 'step' : 'false'))
   guide.querySelector('label').hidden = !last
@@ -374,11 +359,11 @@ const peek = dialog.querySelector('#peekGuide')
 peek.onclick = guideButton.onclick = openGuide
 guide.querySelector('.guideTop button').onclick = () => guide.close()
 dots.forEach((dot, i) => dot.onclick = () => showStep(i))
-back.onclick = () => showStep(Math.max(0, current - 1))
-next.onclick = () => current === steps.length - 1 ? guide.close() : showStep(current + 1)
+back.onclick = () => showStep(Math.max(0, stepIndex - 1))
+next.onclick = () => stepIndex === steps.length - 1 ? guide.close() : showStep(stepIndex + 1)
 guide.onclose = () => {
   document.body.classList.remove('guide-open', ...spotlights)
-  if (!dialog.open) timeBar.inert = false
+  if (!dialog.open && timeBar) timeBar.inert = false
   suspended.forEach(el => el.inert = false)
   suspended = []
   savePreference()
