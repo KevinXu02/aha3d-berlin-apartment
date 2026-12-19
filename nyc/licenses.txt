@@ -1,21 +1,82 @@
 NYC Apartment • Audio
 
-Three original instrumental miniatures for this apartment
-track0.mp3  Stoop in Spring • piano, guitar and brushes
-track1.mp3  Late Local • piano and found percussion
-track2.mp3  East River • piano and guitar
+Salamander Grand Piano V3 (Yamaha C5), recorded by Alexander Holm, Creative Commons Attribution 3.0 (CC BY 3.0).
+https://creativecommons.org/licenses/by/3.0/
+30 MP3 samples with live tuning, dynamics and room effects.
 
-Original arrangements, recorded one-shot instruments, processed domestic
-percussion and room convolution. Mono MP3, matched to approximately −18 LUFS.
-The playlist uses repitched extracts as instruments. The piano adds velocity-sensitive
-string synthesis to the recorded attack through Web Audio.
+Concert recordings • Shared apartment playlist
 
-Piano source for hammer0.wav and all three tracks
-Frédéric Chopin, Nocturne in E-flat major Op. 9 No. 2 • Frank Levy, piano
-Musopen, Set Chopin Free • public domain score and public domain performance
+clair.mp3 • Claude Debussy • Clair de lune, Suite bergamasque
+Laurens Goedhart (piano, 2011)
+https://commons.wikimedia.org/wiki/File:Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg
+CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+chopin.mp3 • Frédéric Chopin • Nocturne in E-flat major, Op. 9 No. 2
+Frank Levy (piano), Musopen — Set Chopin Free
 https://commons.wikimedia.org/wiki/File:Chopin_-_Nocturne_No._2_in_E-flat_major,_Op._9_No._2_%28Frank_Levy%29.flac
+Public Domain (Musopen dedication)
 https://creativecommons.org/publicdomain/mark/1.0/
-The isolated opening B-flat was trimmed to 554 ms, high-pass filtered and faded.
+
+gymnopedie.mp3 • Erik Satie • Gymnopédie No. 1, Lent et douloureux
+Robin Alciatore (piano), Musopen
+https://commons.wikimedia.org/wiki/File:Erik_Satie_-_gymnopedies_-_la_1_ere._lent_et_douloureux.ogg
+Public Domain (Robin Alciatore dedication)
+https://creativecommons.org/publicdomain/mark/1.0/
+
+liebestraum.mp3 • Franz Liszt • Liebestraum No. 3 in A-flat major, S. 541
+Martha Goldstein (piano), Al Goldstein collection, Pandora Music, Pan 109
+https://commons.wikimedia.org/wiki/File:Franz_Liszt_-_Liebestraum%2C_Ab_Major.ogg
+CC BY-SA 2.0
+https://creativecommons.org/licenses/by-sa/2.0/
+
+arabesque.mp3 • Claude Debussy • Première Arabesque
+Patrizia Prati (piano), Museo del Romanticismo, Madrid, Wikimedia España / Rodelar
+https://commons.wikimedia.org/wiki/File:Claude_Debussy_-_Premi%C3%A8re_Arabesque_-_Patrizia_Prati.ogg
+CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+traumerei.mp3 • Robert Schumann • Träumerei, Kinderszenen, Op. 15 No. 7
+Chiara Bertoglio (piano)
+https://imslp.org/wiki/Kinderszenen%2C_Op.15_%28Schumann%2C_Robert%29#IMSLP297330
+CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+raindrop.mp3 • Frédéric Chopin • Prelude in D-flat major, Op. 28 No. 15, “Raindrop”
+Ivan Ilić (piano), recorded by Judith Carpentier-Dupont, Paris 2005
+https://imslp.org/wiki/Preludes%2C_Op.28_%28Chopin%2C_Fr%C3%A9d%C3%A9ric%29#IMSLP110301
+CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+pavane.mp3 • Maurice Ravel • Pavane pour une infante défunte
+Thérèse Dussaut (piano), recorded by Glenn White, Seattle 1976, Pandora Music
+https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_Th%C3%A9r%C3%A8se_Dussaut_-_Pavane_pour_une_infante_d%C3%A9funte.ogg
+CC BY-SA 2.0
+https://creativecommons.org/licenses/by-sa/2.0/
+
+reverie.mp3 • Claude Debussy • Rêverie, L. 68
+Luis Kolodin (piano), 2020
+https://imslp.org/wiki/R%C3%AAverie_%28Debussy%2C_Claude%29#IMSLP805131
+CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+rach23no4.mp3 • Sergei Rachmaninoff • Prelude in D major, Op. 23 No. 4 (Andante cantabile)
+Luis Kolodin (piano, 2020)
+https://imslp.org/wiki/10_Preludes,_Op.23_(Rachmaninoff,_Sergei)#IMSLP848152
+CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+intermezzo.mp3 • Johannes Brahms • Intermezzo in A major, Op. 118 No. 2
+Carlos Gardels (piano), Piano Society / Musopen
+https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_klavierstucke%2C_op._118_-_ii._intermezzo.ogg
+Public Domain (Musopen dedication)
+https://creativecommons.org/publicdomain/mark/1.0/
+
+gnossienne.mp3 • Erik Satie • Gnossienne No. 1
+Luis Kolodin (piano), 2020
+https://imslp.org/wiki/Gnossiennes_%28Satie%2C_Erik%29#IMSLP849067
+CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
 
 CC0 1.0 Universal recordings from Freesound
 https://creativecommons.org/publicdomain/zero/1.0/
@@ -24,15 +85,10 @@ Point sounds were mixed to mono, level matched and resampled at 24 kHz.
 The room impulse retains its original stereo width. Loop edits use a
 rotated 250 ms equal-power crossfade.
 
-track0.mp3 and track2.mp3 • Clean G Chord • loudernoises
-https://freesound.org/people/loudernoises/sounds/452845/
-Electric guitar, repitched and shaped with a soft envelope.
-
 wood0.wav to wood3.wav and tile0.wav to tile3.wav • Walking Footsteps on Wood • sillygrizzlies
 https://freesound.org/people/sillygrizzlies/sounds/635058/
 Four isolated contacts, rumble and hiss cleanup, transient mastering.
 The tile variations use a pitch lift, brighter impact and a short reflected tap.
-One wood impact also supplies the low drum in tracks 0 and 1.
 
 rug0.wav to rug3.wav • Footsteps Carpet • LewisEmmott5
 https://freesound.org/people/LewisEmmott5/sounds/732573/
@@ -52,17 +108,16 @@ Isolated and filtered wood slides.
 
 click0.wav • Light Switch on • Philip_Berger
 https://freesound.org/people/Philip_Berger/sounds/788643/
-52 ms contact with a narrow passband. Also used in track 1 as percussion.
+52 ms contact with a narrow passband.
 
 sit0.wav and stand0.wav • couch quick rise up 3_bip.wav • iggy1345
 https://freesound.org/people/iggy1345/sounds/77254/
 Upholstery movement with a reversed, pitched edit for standing.
-Filtered transients also provide brushed percussion in tracks 0 and 1.
 
 ir.wav • Bedroom Impulse Response • Fission9
 https://freesound.org/people/Fission9/sounds/465296/
 Stereo bedroom response, filtered with a short tail fade. Used in the
-interactive mix and as a recording space on all three tracks.
+interactive mix.
 
 detail0.wav • Cassette Tape Motor • albertomarun
 https://freesound.org/people/albertomarun/sounds/423876/
@@ -77,6 +132,14 @@ https://freesound.org/people/bone666138/sounds/520183/
 exterior_night0.wav • Evening park quiet ambiance • Federico_Casazza
 https://freesound.org/people/Federico_Casazza/sounds/539824/
 Atmospheric loops offset at each window, with closed-glass filtering.
+
+../assets/audio/music_ir.wav
+Source | IR OrchestraRoom, ESMUC orchestra room, Barcelona. Balloon pop recorded with Zoom H5, 2026-05-06.
+Author | ana.conser
+License | CC0 1.0 Universal | https://creativecommons.org/publicdomain/zero/1.0/
+Page | https://freesound.org/people/ana.conser/sounds/853196/
+Direct download used | https://cdn.freesound.org/previews/853/853196_17886086-hq.ogg
+Edits | Stereo 44.1 kHz PCM16. Butterworth 65 Hz high-pass and 4200 Hz low-pass. Removed first 12 ms of direct excitation, 1 ms fade-in and 60 ms fade-out, linked peak scaling. No added reflections or time stretching.
 
 Room assets derive from the five supplied AHA-3D v1.1 Blender reconstructions. The connecting geometry and fixtures were authored for this walkthrough. The window exterior is procedural. No third-party reference photography is distributed separately.
 Geometry compression and decoding use meshoptimizer with the license below.

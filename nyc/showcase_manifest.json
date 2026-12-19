@@ -1680,12 +1680,6 @@
       "room": "nyc_kitchen_dining",
       "kind": "switch",
       "objects": [
-        "kitchenRing",
-        "kitchenOpal",
-        "kitchenRing.001",
-        "kitchenOpal.001",
-        "kitchenRing.002",
-        "kitchenOpal.002",
         "light_h1_parts",
         "light_h2_parts",
         "light_h3_parts",
@@ -2332,25 +2326,28 @@
       "id": "kitchen",
       "room": "nyc_kitchen_dining",
       "lights": [
-        "kitchenArea",
-        "kitchenArea.001",
-        "kitchenArea.002"
+        "light_h1_down",
+        "light_h2_down",
+        "light_h3_down",
+        "light_d1_down",
+        "light_d2_down",
+        "light_k1_down",
+        "light_k2_down",
+        "light_k3_down",
+        "light_k4_down"
       ],
       "emitters": [
-        "kitchenOpal",
-        "finish_fff0c3",
-        "finish_fff0c5.001",
-        "finish_fff0c5.002",
-        "finish_fff4c5"
+        "SatinDiffuser"
       ],
       "position": [
-        -10.75,
-        2.765,
-        2.45
+        -13.0491,
+        2.86,
+        1.3328
       ],
-      "intensity": 0.35,
-      "color": "#ffd6a0",
-      "bulbs": []
+      "intensity": 0.13,
+      "color": "#ffdbb1",
+      "bulbs": [],
+      "glow": 7.5
     },
     {
       "id": "music",
@@ -2561,16 +2558,52 @@
   "audio": {
     "playlist": [
       {
-        "title": "Stoop in Spring",
-        "url": "assets/audio/track0.mp3"
+        "title": "Debussy · Clair de lune",
+        "url": "../assets/audio/clair.mp3"
       },
       {
-        "title": "Late Local",
-        "url": "assets/audio/track1.mp3"
+        "title": "Chopin · Nocturne Op. 9 No. 2",
+        "url": "../assets/audio/chopin.mp3"
       },
       {
-        "title": "East River",
-        "url": "assets/audio/track2.mp3"
+        "title": "Satie · Gymnopédie No. 1",
+        "url": "../assets/audio/gymnopedie.mp3"
+      },
+      {
+        "title": "Liszt · Liebestraum No. 3",
+        "url": "../assets/audio/liebestraum.mp3"
+      },
+      {
+        "title": "Debussy · Arabesque No. 1",
+        "url": "../assets/audio/arabesque.mp3"
+      },
+      {
+        "title": "Schumann · Träumerei",
+        "url": "../assets/audio/traumerei.mp3"
+      },
+      {
+        "title": "Chopin · Raindrop Prelude",
+        "url": "../assets/audio/raindrop.mp3"
+      },
+      {
+        "title": "Ravel · Pavane pour une infante défunte",
+        "url": "../assets/audio/pavane.mp3"
+      },
+      {
+        "title": "Debussy · Rêverie",
+        "url": "../assets/audio/reverie.mp3"
+      },
+      {
+        "title": "Rachmaninoff · Prelude Op. 23 No. 4",
+        "url": "../assets/audio/rach23no4.mp3"
+      },
+      {
+        "title": "Brahms · Intermezzo Op. 118 No. 2",
+        "url": "../assets/audio/intermezzo.mp3"
+      },
+      {
+        "title": "Satie · Gnossienne No. 1",
+        "url": "../assets/audio/gnossienne.mp3"
       }
     ],
     "player": {
@@ -2643,11 +2676,131 @@
       ],
       "drawer_close": [
         "assets/audio/drawer_close0.wav"
-      ],
-      "hammer": [
-        "assets/audio/hammer0.wav"
       ]
-    }
+    },
+    "musicIR": "../assets/audio/music_ir.wav",
+    "piano": [
+      {
+        "midi": 21,
+        "url": "assets/audio/piano/A0.mp3"
+      },
+      {
+        "midi": 24,
+        "url": "assets/audio/piano/C1.mp3"
+      },
+      {
+        "midi": 27,
+        "url": "assets/audio/piano/Ds1.mp3"
+      },
+      {
+        "midi": 30,
+        "url": "assets/audio/piano/Fs1.mp3"
+      },
+      {
+        "midi": 33,
+        "url": "assets/audio/piano/A1.mp3"
+      },
+      {
+        "midi": 36,
+        "url": "assets/audio/piano/C2.mp3"
+      },
+      {
+        "midi": 39,
+        "url": "assets/audio/piano/Ds2.mp3"
+      },
+      {
+        "midi": 42,
+        "url": "assets/audio/piano/Fs2.mp3"
+      },
+      {
+        "midi": 45,
+        "url": "assets/audio/piano/A2.mp3"
+      },
+      {
+        "midi": 48,
+        "url": "assets/audio/piano/C3.mp3"
+      },
+      {
+        "midi": 51,
+        "url": "assets/audio/piano/Ds3.mp3"
+      },
+      {
+        "midi": 54,
+        "url": "assets/audio/piano/Fs3.mp3"
+      },
+      {
+        "midi": 57,
+        "url": "assets/audio/piano/A3.mp3"
+      },
+      {
+        "midi": 60,
+        "url": "assets/audio/piano/C4.mp3"
+      },
+      {
+        "midi": 63,
+        "url": "assets/audio/piano/Ds4.mp3"
+      },
+      {
+        "midi": 66,
+        "url": "assets/audio/piano/Fs4.mp3"
+      },
+      {
+        "midi": 69,
+        "url": "assets/audio/piano/A4.mp3"
+      },
+      {
+        "midi": 72,
+        "url": "assets/audio/piano/C5.mp3"
+      },
+      {
+        "midi": 75,
+        "url": "assets/audio/piano/Ds5.mp3"
+      },
+      {
+        "midi": 78,
+        "url": "assets/audio/piano/Fs5.mp3"
+      },
+      {
+        "midi": 81,
+        "url": "assets/audio/piano/A5.mp3"
+      },
+      {
+        "midi": 84,
+        "url": "assets/audio/piano/C6.mp3"
+      },
+      {
+        "midi": 87,
+        "url": "assets/audio/piano/Ds6.mp3"
+      },
+      {
+        "midi": 90,
+        "url": "assets/audio/piano/Fs6.mp3"
+      },
+      {
+        "midi": 93,
+        "url": "assets/audio/piano/A6.mp3"
+      },
+      {
+        "midi": 96,
+        "url": "assets/audio/piano/C7.mp3"
+      },
+      {
+        "midi": 99,
+        "url": "assets/audio/piano/Ds7.mp3"
+      },
+      {
+        "midi": 102,
+        "url": "assets/audio/piano/Fs7.mp3"
+      },
+      {
+        "midi": 105,
+        "url": "assets/audio/piano/A7.mp3"
+      },
+      {
+        "midi": 108,
+        "url": "assets/audio/piano/C8.mp3"
+      }
+    ]
   },
   "mirrors": [
     {
