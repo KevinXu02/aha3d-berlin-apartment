@@ -479,7 +479,7 @@
           "radius": 4.2
         }
       ],
-      "dayGain": 1.04
+      "dayGain": 0.99
     },
     {
       "id": "nyc_kitchen_dining",
@@ -737,7 +737,7 @@
           "radius": 1.65
         }
       ],
-      "dayGain": 1.16
+      "dayGain": 1.32
     },
     {
       "id": "nyc_music_bedroom",
@@ -856,7 +856,7 @@
         1.54,
         2.64
       ],
-      "dayGain": 0.138
+      "dayGain": 0.185
     },
     {
       "id": "nyc_bedroom",
@@ -1064,7 +1064,7 @@
         1.54,
         -4.55
       ],
-      "dayGain": 0.316
+      "dayGain": 0.295
     },
     {
       "id": "nyc_office",
@@ -1232,7 +1232,7 @@
           ]
         }
       ],
-      "dayGain": 0.39
+      "dayGain": 0.31
     }
   ],
   "props": [
