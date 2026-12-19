@@ -1468,13 +1468,13 @@
       "room": "nyc_living_room",
       "kind": "switch",
       "objects": [
-        "livingRing",
-        "livingOpal"
+        "sconce_sofa",
+        "sconce_tv"
       ],
       "pivot": [
-        2,
-        3.095,
-        1.99
+        2.14,
+        1.72,
+        4.07
       ],
       "label": "Living lights",
       "fixture": "living",
@@ -1518,14 +1518,12 @@
       "kind": "switch",
       "objects": [
         "galleryRing",
-        "galleryOpal",
-        "galleryRing.001",
-        "galleryOpal.001"
+        "galleryOpal"
       ],
       "pivot": [
-        -3.63,
+        -3.15,
         2.904,
-        -0.1
+        -1.15
       ],
       "label": "Gallery lights",
       "fixture": "gallery",
@@ -1968,15 +1966,15 @@
       "room": "nyc_bedroom",
       "kind": "switch",
       "objects": [
-        "bedroomRing",
-        "bedroomOpal",
-        "bedroomRing.001",
-        "bedroomOpal.001"
+        "fan opal bell",
+        "lamp_left woven",
+        "lamp_right woven",
+        "lamp_task tube.003"
       ],
       "pivot": [
-        1.35,
-        2.79,
-        -4.47
+        1.78,
+        2.45,
+        -5.284
       ],
       "label": "Bedroom lights",
       "fixture": "bedroom",
@@ -2144,8 +2142,6 @@
       "room": "nyc_office",
       "kind": "switch",
       "objects": [
-        "officeRing",
-        "officeOpal",
         "sill_lamp detail",
         "sill_lamp rounded",
         "sill_lamp detail.001",
@@ -2156,9 +2152,9 @@
         "sill_lamp_right detail"
       ],
       "pivot": [
-        -2.47,
-        2.769,
-        2.81
+        -4.114,
+        1.04,
+        2.416
       ],
       "label": "Office lights",
       "fixture": "office",
@@ -2499,36 +2495,46 @@
       "id": "living",
       "room": "nyc_living_room",
       "lights": [
-        "livingArea"
+        "livingTask0",
+        "livingTask1",
+        "livingTask2",
+        "livingTask3",
+        "uplight_entry",
+        "uplight_desk",
+        "uplight_tv",
+        "uplight_sofa"
       ],
       "emitters": [
-        "livingOpal"
+        "sconce_entry",
+        "sconce_desk",
+        "sconce_tv",
+        "sconce_sofa"
       ],
       "position": [
-        2,
-        2.955,
-        1.99
+        0.31,
+        1.8,
+        -0.81
       ],
-      "intensity": 0.35,
+      "intensity": 0.045,
       "color": "#ffd6a0",
-      "bulbs": []
+      "bulbs": [],
+      "glow": 2.9
     },
     {
       "id": "gallery",
       "room": "nyc_living_room",
       "lights": [
-        "galleryArea",
-        "galleryArea.001"
+        "galleryArea"
       ],
       "emitters": [
         "galleryOpal"
       ],
       "position": [
-        -3.63,
-        2.764,
-        -0.1
+        -3.15,
+        2.79,
+        -1.15
       ],
-      "intensity": 0.35,
+      "intensity": 0.04,
       "color": "#ffd6a0",
       "bulbs": []
     },
@@ -2555,9 +2561,9 @@
         1.3328
       ],
       "intensity": 0.13,
-      "color": "#ffdbb1",
+      "color": "#ffb678",
       "bulbs": [],
-      "glow": 7.5
+      "glow": 4.1
     },
     {
       "id": "music",
@@ -2581,38 +2587,55 @@
       "id": "bedroom",
       "room": "nyc_bedroom",
       "lights": [
-        "bedroomArea",
-        "bedroomArea.001"
+        "bedroomTask0",
+        "bedroomTask1",
+        "bedroomTask2",
+        "bedroomTask3",
+        "bedroomTask4",
+        "bedroomTask5"
       ],
       "emitters": [
-        "bedroomOpal"
+        "fan_opal",
+        "lamp_left",
+        "lamp_right",
+        "lamp_task"
       ],
       "position": [
-        1.35,
-        2.65,
-        -4.47
+        1.78,
+        2.38,
+        -5.284
       ],
-      "intensity": 0.35,
+      "intensity": 0.14,
       "color": "#ffd6a0",
-      "bulbs": []
+      "bulbs": [],
+      "glow": 1.94
     },
     {
       "id": "office",
       "room": "nyc_office",
       "lights": [
-        "officeArea"
+        "officeTask0",
+        "officeTask1",
+        "officeTask2",
+        "officeTask3",
+        "officeTask4",
+        "officeTask5"
       ],
       "emitters": [
-        "officeOpal"
+        "writing_lamp",
+        "sill_lamp",
+        "sill_lamp_right",
+        "sill_bulb"
       ],
       "position": [
-        -2.47,
-        2.629,
-        2.81
+        -4.1,
+        1.19,
+        2.41
       ],
-      "intensity": 0.35,
+      "intensity": 0.04,
       "color": "#ffd6a0",
-      "bulbs": []
+      "bulbs": [],
+      "glow": 2.1
     },
     {
       "id": "xmas",
@@ -3486,7 +3509,7 @@
         1,
         0
       ],
-      "openAngle": 1.42,
+      "openAngle": 1.206,
       "pivot": [
         -0.656,
         0.987,
@@ -4362,16 +4385,16 @@
         -0.05227554589509964
       ],
       "pivot": [
-        -11.69783,
+        -11.715,
         1.408,
-        -0.034
+        -0.095
       ],
       "axis": [
         0,
         1,
         0
       ],
-      "openAngle": 1.55,
+      "openAngle": 1.5707963267948966,
       "travel": 0,
       "inspectable": false,
       "zerog": false
@@ -5493,11 +5516,11 @@
         0,
         1
       ],
-      "openAngle": -0.18,
+      "openAngle": 0,
       "travel": [
-        -0.263,
-        0.056,
-        0.15
+        -0.246,
+        -0.224,
+        0.297
       ],
       "inspectable": false,
       "zerog": false
