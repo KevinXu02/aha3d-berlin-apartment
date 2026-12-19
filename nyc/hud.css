@@ -10,12 +10,12 @@ body:has(dialog[open]) #keysPad,.nohud #keysPad,
 .touch #keysPad {bottom:calc(var(--bottom) + 112px)}
 #keysPad header {position:static;margin:0;padding:0 0 10px;border:0;background:none}
 #keysPad strong {margin-right:auto;font-weight:550}
-#closePiano {background:#d1eee4;color:#132522;font-weight:600}
-#note {color:#b6dccf;min-width:30px;text-align:center}
+#closePiano {background:#f2f4f7;color:#121417;font-weight:600}
+#note {color:#dce1e8;min-width:30px;text-align:center}
 #octave {position:relative;display:flex;gap:2px;height:clamp(74px,13vh,115px)}
 #octave button {display:flex;flex:1;align-items:flex-end;justify-content:center;background:#f6f6f6;color:#343839;padding:0 0 8px;font-size:11px}
 #octave .sharp {position:absolute;top:0;width:7.5%;height:62%;background:#171a1c;color:#fff;transform:translateX(-50%);border-radius:0 0 5px 5px;box-shadow:0 3px 6px #1113}
-#octave button.pressed {background:#b6dccf;color:#132522}
+#octave button.pressed {background:#e6eaef;color:#121417}
 @media(orientation:landscape) and (max-height:480px) {
  .touch #keysPad {width:52vw;bottom:8px}
 }
