@@ -3901,25 +3901,6 @@
       ]
     },
     {
-      "id": "zerog_living_plush_bear",
-      "node": "zerog_living_plush_bear",
-      "room": "nyc_living_room",
-      "restCenter": [
-        0.26900001,
-        0.61700001,
-        2.34000003
-      ],
-      "radius": 0.24989202,
-      "zerog": true,
-      "inspectable": true,
-      "label": "Cinnamon bear",
-      "ceilingY": 3.09764,
-      "floatXZ": [
-        0.84,
-        2.1
-      ]
-    },
-    {
       "id": "zerog_music_piano_bowl",
       "node": "zerog_music_piano_bowl",
       "room": "nyc_music_bedroom",
