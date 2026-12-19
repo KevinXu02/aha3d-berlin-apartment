@@ -1,14 +1,14 @@
 #nyc-screen-focus {
   position:fixed;inset:0;z-index:2147483000;touch-action:none;user-select:none;
   -webkit-user-select:none;-webkit-tap-highlight-color:transparent;
-  font:12px/1.3 system-ui,sans-serif;color:#fffbf4
+  font:12px/1.3 system-ui,sans-serif;color:#f6f6f6
 }
 #nyc-screen-focus * {box-sizing:border-box}
 #nyc-screen-focus .sf-bar {
   position:absolute;left:50%;transform:translateX(-50%);display:flex;align-items:center;
   max-width:98%;width:max-content;gap:3px;padding:4px;
-  border:1px solid #ffffff24;background:rgba(20,19,17,.52);backdrop-filter:blur(14px);
-  -webkit-backdrop-filter:blur(14px);border-radius:40px
+  border:1px solid #ffffff24;background:rgba(23,26,28,.91);backdrop-filter:blur(18px) saturate(165%);
+  -webkit-backdrop-filter:blur(18px) saturate(165%);border-radius:28px;box-shadow:inset 0 1px 0 #ffffff47,0 5px 20px #0a101923,0 1px 4px #0002
 }
 #nyc-screen-focus .sf-top {top:max(env(safe-area-inset-top),10px)}
 #nyc-screen-focus .sf-bottom {bottom:max(env(safe-area-inset-bottom),12px)}
@@ -18,8 +18,10 @@
 }
 #nyc-screen-focus .sf-mute {display:grid;place-items:center;padding-inline:9px}
 #nyc-screen-focus button:hover {background:#ffffff19}
-#nyc-screen-focus button:active {background:#f3ede2;color:#2b2520}
-#nyc-screen-focus .sf-hint {padding:3px 11px;text-align:center}
+#nyc-screen-focus button:active {background:#d1eee4;color:#132522}
+#nyc-screen-focus .sf-back {background:#d1eee4;color:#132522;font-weight:600}
+#nyc-screen-focus .sf-back:hover {background:#e6fff5}
+#nyc-screen-focus .sf-hint {color:#b6dccf;padding:3px 11px;text-align:center}
 #nyc-screen-focus .sf-pad,#nyc-screen-focus .sf-bottom[hidden] {display:none}
 body:has(#nyc-screen-focus) :is(#keys,#reticle,#quick,#action,#touch,#toast,#keysPad,#interact) {visibility:hidden}
 @media (pointer:coarse),(max-width:700px) {
@@ -31,8 +33,8 @@ body:has(#nyc-screen-focus) :is(#keys,#reticle,#quick,#action,#touch,#toast,#key
   #nyc-screen-focus .sf-actions:not(:empty) {display:flex}
   #nyc-screen-focus .sf-actions button {font-size:13px;min-width:55px;padding:8px}
   #nyc-screen-focus[data-app=pinball] .sf-actions button {width:min(29vw,152px);height:64px;border-radius:24px}
-  #nyc-screen-focus[data-app=pinball] button[data-key=Space] {background:#ffdfac40}
-  #nyc-screen-focus .sf-pad button:active,#nyc-screen-focus[data-app=pinball] button[data-key=Space]:active {background:#f3ede2;color:#2b2520}
+  #nyc-screen-focus[data-app=pinball] button[data-key=Space] {background:#b6dccf40}
+  #nyc-screen-focus .sf-pad button:active,#nyc-screen-focus[data-app=pinball] button[data-key=Space]:active {background:#d1eee4;color:#132522}
 }
 @media (max-height:550px) and (orientation:landscape) {
   #nyc-screen-focus .sf-top {top:2px}

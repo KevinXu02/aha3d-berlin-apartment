@@ -74,7 +74,8 @@
     ],
     "azimuth": 1.85,
     "sweep": 1.1,
-    "intensity": 1.45
+    "intensity": 0.73,
+    "exposure": 0.78
   },
   "start": [
     0.52,
@@ -86,7 +87,7 @@
   "radius": 0.145,
   "speed": 1.72,
   "time": 0.13,
-  "pixelBudget": 2600000,
+  "pixelBudget": 5500000,
   "shadowRadius": 16,
   "rooms": [
     {
@@ -458,7 +459,7 @@
           0.248
         ]
       ],
-      "gutter": 2,
+      "gutter": 4,
       "localProbes": [
         {
           "center": [
@@ -478,7 +479,8 @@
           ],
           "radius": 4.2
         }
-      ]
+      ],
+      "dayGain": 1.04
     },
     {
       "id": "nyc_kitchen_dining",
@@ -735,7 +737,8 @@
           ],
           "radius": 1.65
         }
-      ]
+      ],
+      "dayGain": 1.16
     },
     {
       "id": "nyc_music_bedroom",
@@ -853,7 +856,8 @@
         -5.835,
         1.54,
         2.64
-      ]
+      ],
+      "dayGain": 0.138
     },
     {
       "id": "nyc_bedroom",
@@ -1060,7 +1064,8 @@
         1.79,
         1.54,
         -4.55
-      ]
+      ],
+      "dayGain": 0.316
     },
     {
       "id": "nyc_office",
@@ -1227,7 +1232,8 @@
             4.5
           ]
         }
-      ]
+      ],
+      "dayGain": 0.39
     }
   ],
   "props": [

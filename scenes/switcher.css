@@ -19,13 +19,18 @@
   #quick #scenesBtn {width:44px;padding:0}
   #scenesBtn span {display:none}
 }
+body.choosing :is(#quick,#nowPlaying,#keys,#touch,#action,#reticle,#stream,#toast) {display:none!important}
 #sceneSwitcher {
-  color:inherit; background:rgba(23,26,28,.92);
+  color:inherit; background:rgba(23,26,28,.92); outline:none;
   -webkit-backdrop-filter:blur(18px); backdrop-filter:blur(18px);
   border:1px solid #ffffff24; border-radius:12px; box-shadow:0 16px 60px #0005;
   width:min(828px,95vw); max-width:none; max-height:94dvh; padding:20px 24px 24px;
   font-size:13px; touch-action:pan-y; overscroll-behavior:contain
 }
+#sceneSwitcher.landing::backdrop {
+  background:radial-gradient(ellipse at 50% 34%,rgba(34,42,44,.94),rgba(14,16,18,.98) 72%)
+}
+#sceneSwitcher.landing header button {display:none}
 #sceneSwitcher header {
   position:static; margin:0; background:none; padding:0 0 14px
 }
@@ -46,6 +51,7 @@
   grid-column:2;grid-row:1/3;color:#d1eee4;font-size:11px;
   border-radius:16px;background:#b6dccf1c;padding:3px 8px
 }
+#sceneSwitcher.landing .sceneList span {display:none}
 .scenePhotos {position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#111}
 .scenePhotos img {
   position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;visibility:hidden;

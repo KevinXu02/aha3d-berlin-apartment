@@ -18,9 +18,9 @@
 <div id="stream" role="status" hidden></div>
 <div id="quick" role="group" aria-label="Room controls">
  <div id="time">
-  <button aria-label="Day" title="Day"><kbd>Q</kbd><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg></button>
-  <button aria-label="Sunset" title="Sunset"><svg viewBox="0 0 24 24"><path d="M2 16h20M6 20h12M6 16a6 6 0 0 1 12 0M12 3v3M3.5 7.5l2 2m13 0 2-2"/></svg></button>
-  <button aria-label="Night" title="Night"><svg viewBox="0 0 24 24"><path d="M20.9 14.3A9.3 9.3 0 0 1 9.7 3.1 9.2 9.2 0 1 0 20.9 14.3Z"/></svg><kbd>E</kbd></button>
+  <button aria-label="Afternoon" title="Afternoon"><kbd>Q</kbd><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg></button>
+  <button aria-label="Golden Hour" title="Golden Hour"><svg viewBox="0 0 24 24"><path d="M2 16h20M6 20h12M6 16a6 6 0 0 1 12 0M12 3v3M3.5 7.5l2 2m13 0 2-2"/></svg></button>
+  <button aria-label="Evening" title="Evening"><svg viewBox="0 0 24 24"><path d="M20.9 14.3A9.3 9.3 0 0 1 9.7 3.1 9.2 9.2 0 1 0 20.9 14.3Z"/></svg><kbd>E</kbd></button>
   <div id="scrub" role="slider" tabindex="0" aria-label="Time of day" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><div id="rail"><span id="thumb"></span></div></div>
  </div>
  <button id="quickMute" aria-label="Mute" title="Mute"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path class="waves" d="M16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/><path class="cross" d="m16 9 6 6m0-6-6 6"/></svg></button>
@@ -62,21 +62,8 @@
    <h2>Viewpoints</h2>
    <div id="views"></div>
    <h2>Lighting Mood<span class="shortcut"> · Q / E</span></h2>
-   <div id="moods"><button>Day</button><button>Sunset</button><button>Night</button></div>
+   <div id="moods"></div>
    <button id="flash">Flashlight<span class="shortcut"> (R)</span></button>
-   <details id="floorplan"><summary>Floor plan &amp; guided walks</summary>
- <svg class="map" viewBox="-15 -8 20.5 13.5" aria-hidden="true" fill="#ffffff1a" stroke="#ffedcb" stroke-width=".09">
- <path d="M-.3-.95H4.55V4.17H-.3Z"/>
- <path d="M-6.02-.9H-10L-10.26-1.78L-14-1.35L-13.84 2.1L-14.06 2.14L-13.72 4.63L-9.39 4L-9.65.86H-6.02Z"/>
- <path d="M-7.83 1H-4.55V3.47H-5.22V4.66H-7.83Z"/>
- <path d="M-.68-7.29H4.12V-3.2H-1.17V-4.28H-.68Z"/>
- <path d="M-4.27 1.08H-1.54V2.24H-.76V4.37H-4.27Z"/>
- <path d="M-5.87.81V-2.86H-2.66V-4.3H-1.4V-2.86H-.45V.81Z"/>
- <g id="pin" fill="#ffd699" stroke="#31241b" stroke-width=".06"><circle r=".21"/><path d="M0-.76L.28-.3H-.28Z"/></g>
- </svg>
- <p>Choose a room to walk there.</p>
- <div id="destinations"></div>
-   </details>
   </section>
   <section>
    <h2><label for="musicTrack">Music Track</label><span class="shortcut"> · J / K Prev / Next · N Next</span></h2>
@@ -87,10 +74,8 @@
    </div>
    <h2>Atmosphere &amp; Controls</h2>
    <div id="adjust"></div>
-   <button id="auto">Restore automatic lights</button>
    <label class="row">Quality<select id="quality"><option selected>Auto</option><option>Low</option><option>Medium</option><option>High</option><option>Ultra</option></select></label>
    <small id="qualityStatus" style="text-align:right;opacity:.72"></small>
-   <h2>Movement &amp; Audio</h2>
    <div id="input" role="group" aria-label="Movement and audio"></div>
   </section>
  </div>
