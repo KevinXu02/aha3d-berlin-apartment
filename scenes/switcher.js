@@ -187,50 +187,104 @@ trigger.after(guideButton)
 const guide = document.createElement('dialog')
 guide.id = 'guideDialog'
 guide.setAttribute('aria-labelledby', 'guideHeading')
-const tile = (path, title, desktop, touch) => `
-  <section>
-    <h3>${icon(path)}${title}</h3>
-    <p class="desktopHelp">${desktop}</p>
-    <p class="touchHelp">${touch}</p>
-  </section>`
-const timeBar = '<b>top-right Daylight ↔ Sunset ↔ Night bar</b> to shift the sun and lamps'
-const interact = 'to open doors, cabinets, drawers &amp; wardrobes, sit on furniture, flip switches, play mini-games or piano, or <b>pick up props to inspect in 360°</b>.'
-const playlist = 'the <b>top-left Now Playing bar</b> for the full playlist &amp; collectible tapes.'
+const cap = (letter, x, y, size = 24) => `
+  <g transform="translate(${x} ${y})">
+    <rect y="4" width="${size}" height="${size}" rx="6" opacity=".45"/>
+    <rect width="${size}" height="${size}" rx="6" fill="#333335"/>
+    <text x="${size/2}" y="${size/2+5}">${letter}</text>
+  </g>`
+
+const steps = [
+  {
+    title: 'Move & Look',
+    copy: 'Walk freely with WASD, click anywhere to look around, and press ESC to release the cursor.',
+    touchCopy: 'Use your left thumb to walk, drag on the right to look around, and tap objects to interact.',
+    art: `
+      <g transform="translate(15 7) skewX(-7)">
+        ${cap('W',78,24,38)}${cap('A',32,69,38)}${cap('S',78,69,38)}${cap('D',124,69,38)}
+      </g>
+      <rect x="239" y="34" width="54" height="92" rx="27" fill="#ffffff" fill-opacity=".06"/>
+      <path d="M266 34v37m-27 0h54M201 80h26m-18-8-8 8 8 8m96-8h26m-8-8 8 8-8 8"/>
+      <rect x="263" y="48" width="6" height="13" rx="3" fill="currentColor"/>`,
+    touchArt: `
+      <rect x="43" y="14" width="274" height="132" rx="15"/>
+      <path d="M180 25v110" stroke-dasharray="3 6" opacity=".4"/>
+      <circle cx="110" cy="87" r="37" fill="white" fill-opacity=".07"/>
+      <circle cx="110" cy="87" r="26" opacity=".35"/>
+      <circle cx="122" cy="75" r="13" fill="currentColor"/>
+      <path d="M210 106Q216 48 284 55l-10-10m10 10-12 9"/>
+      <circle cx="210" cy="106" r="10" fill="currentColor"/>`
+  },
+  {
+    title: 'Time of Day & Lighting',
+    spotlight: 'guide-step-time',
+    copy: 'Drag the top-right time bar or press Q / E to watch sunlight and indoor lamps shift from afternoon to night. Press R for a flashlight.',
+    art: `
+      <path d="M98 50Q123 32 151 31M209 31Q237 32 262 50" opacity=".55" stroke-dasharray="2 5"/>
+      <circle cx="70" cy="63" r="12" fill="white" fill-opacity=".18"/>
+      <path d="M70 40v5m0 36v5M47 63h5m36 0h5M54 47l4 4m24 24 4 4M54 79l4-4m24-24 4-4"/>
+      <path d="M158 41h44m-36 6h28m-29-6a15 15 0 0 1 30 0M180 13v5m-20 3 4 4m32 0 4-4"/>
+      <path d="M286 44a20 20 0 1 0 22 25 17 17 0 0 1-22-25Z" fill="white" fill-opacity=".16"/>
+      ${cap('Q',39,101)}${cap('E',297,101)}
+      <rect x="77" y="105" width="206" height="18" rx="9" opacity=".4"/>
+      <path d="M87 114h93"/><circle cx="180" cy="114" r="6" fill="currentColor"/>
+      ${cap('R',149,65,22)}<path d="M181 74h13l6-4v14l-6-4h-13zM205 74l14-5m-14 11 14 5m-14-8h10"/>`
+  },
+  {
+    title: 'Interact, Music & Live Hints',
+    spotlight: 'guide-step-hud',
+    copy: 'Click or press F on doors, furniture, switches, and props to interact or inspect in 360°. Use J / K or the top-left player to switch tracks & tapes.',
+    art: `
+      <path d="M70 44l27-15 27 15v31L97 90 70 75Z" fill="white" fill-opacity=".08"/>
+      <path d="M70 44l27 15 27-15-27-15Z" fill="white" fill-opacity=".18"/>
+      <path d="M97 59v31M61 60C-19 95 146 116 157 79q1-10-23-19l5 10m-5-10 12-2"/>
+      <circle cx="97" cy="59" r="10"/><path d="M97 45v7m0 14v7M83 59h7m14 0h7"/>
+      ${cap('F',52,115)}<text x="110" y="132">/ Click</text>
+      <circle cx="248" cy="61" r="39"/><circle cx="248" cy="61" r="31" opacity=".35"/>
+      <circle cx="248" cy="61" r="25" opacity=".35"/><circle cx="248" cy="61" r="13" fill="white" fill-opacity=".2"/>
+      <circle cx="248" cy="61" r="3" fill="currentColor"/>
+      <path d="M298 55v12m6-20v28m6-35v42m6-30v18m6-24v30m6-20v10"/>
+      ${cap('J',227,115)}${cap('K',277,115)}<path d="M218 128h-15l6-6m-6 6 6 6m101-6h15l-6-6m6 6-6 6"/>`
+  },
+  {
+    title: 'Hidden Easter Eggs',
+    spotlight: 'guide-step-help',
+    copy: 'Look closely inside cabinets, drawers, desks, and windowsills — we hid collectible music tapes, graphics classics, playable mini-games, and a secret way to transform the view outside.',
+    art: `
+      <defs>
+        <linearGradient id="guideLight" x2="1" y2=".6"><stop stop-color="white" stop-opacity=".6"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+        <radialGradient id="guideGlow"><stop stop-color="white" stop-opacity=".36"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+      </defs>
+      <path d="M94 31h40v84l102 38H101L68 122Z" stroke="none" fill="url(#guideLight)"/>
+      <path d="M47 117V24h95v94H47m47-94v94m8-85h32v77h-32m0-39h32M84 66v10"/>
+      <path d="M95 25 65 43v92l30-17Z" fill="#262628"/><path d="M73 80v9"/>
+      <g transform="translate(149 103) rotate(-9)">
+        <rect width="75" height="45" rx="5" fill="#242426"/>
+        <rect x="8" y="7" width="59" height="22" rx="4" fill="white" fill-opacity=".12"/>
+        <circle cx="21" cy="18" r="6"/><circle cx="54" cy="18" r="6"/>
+        <path d="M31 18h13M14 45l5-10h37l5 10"/>
+      </g>
+      <circle cx="270" cy="78" r="77" fill="url(#guideGlow)" stroke="none"/>
+      <circle cx="270" cy="78" r="35"/>
+      <path d="M240 61l15-5 12 5-6 9-10 3 1 9 13 4 4 7-12 14-5-18-10-8Zm40-15-4 10 8 5-9 12 4 9 10 1 3 18 8-17-6-14 8-5" fill="white" fill-opacity=".35" stroke="none"/>
+      <path d="M190 21a15 15 0 1 0 16 20 14 14 0 0 1-16-20ZM222 21v10m-5-5h10m86 80v8m-4-4h8M169 66v6m-3-3h6"/>
+      <path d="M21 54h.1M244 126h.1M306 27h.1M214 64h.1M331 71h.1" stroke-width="3"/>`
+  }
+]
+
 guide.innerHTML = `
-  <header>
-    <div><div class="spaceLabel"></div><h2 id="guideHeading">How to Explore</h2></div>
-    <button class="spaceClose" aria-label="Close guide">${cross}</button>
-  </header>
-  <div class="guideGrid">
-    ${tile('M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM16 8l-2.5 5.5L8 16l2.5-5.5Z', 'Move &amp; Look',
-      '<kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> to walk · <b>Click room &amp; move mouse</b> to look around · <kbd>ESC</kbd> to free cursor',
-      '<b>Left thumb</b> on the floating joystick to walk · <b>Right thumb</b> drag to look · <b>Tap</b> to interact')}
-    ${tile('M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0ZM12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5', 'Time of Day &amp; Light',
-      '<kbd>Q</kbd> <kbd>E</kbd> or drag the ' + timeBar + ' · <kbd>R</kbd> Flashlight',
-      'Drag the ' + timeBar + '. Tap the flashlight button for extra light.')}
-    ${tile('M9 13V5a1.5 1.5 0 0 1 3 0v6-3a1.5 1.5 0 0 1 3 0v3-2a1.5 1.5 0 0 1 3 0v3-1a1.5 1.5 0 0 1 3 0v4a7 7 0 0 1-12 5l-6-7q1-3 4 0l2 2Z', 'Interact &amp; 360° Inspect',
-      '<b>Click</b> or <kbd>F</kbd> ' + interact, '<b>Tap</b> ' + interact)}
-    ${tile('M9 17V6l11-3v12M9 17a3 3 0 1 1-6 0 3 3 0 1 1 6 0Zm11-2a3 3 0 1 1-6 0 3 3 0 1 1 6 0Z', 'Music, Tapes &amp; Audio',
-      '<kbd>J</kbd> <kbd>K</kbd> Previous / next track · Click ' + playlist + ' <kbd>M</kbd> Mute',
-      'Tap ' + playlist + ' Tap the speaker to mute.')}
-  </div>
-  <section class="guideEggs">
-    <h3>${icon('M10 3q0 9 8 10-8 1-8 9-1-8-8-9 7-1 8-10ZM19 2v6m-3-3h6')}Hidden Easter Eggs</h3>
-    <p>Look closely as you explore — cabinets, drawers, desks, shelves, and windowsills hide collectible music tapes, graphics classics, playable mini-games, and a secret way to change what's outside the windows.</p>
-  </section>
-  <div class="guideHint">
-    ${icon('M12 3v17m-7-7 7 7 7-7')}
-    <span class="desktopHelp">Live key hints stay right below at the bottom of your screen while you explore. Press <kbd>?</kbd> anytime to reopen this guide.</span>
-    <span class="touchHelp">Tap the <kbd>?</kbd> button in the top-right bar anytime to reopen this guide.</span>
-  </div>
-  <footer>
-    <label><input type="checkbox"> Don't show automatically next time</label>
-    <button class="spacePrimary" autofocus>Start Exploring</button>
-  </footer>`
+  <div class="guideTop"><span></span><button>Skip</button></div>
+  <div class="guidePage" aria-live="polite" aria-atomic="true"></div>
+  <label hidden><input type="checkbox"> Don't show again</label>
+  <div class="guideNav">
+    <div class="guideDots">${steps.map(step => `<button aria-label="${step.title}"></button>`).join('')}</div>
+    <button class="guideBack">Back</button>
+    <button class="spacePrimary" autofocus></button>
+  </div>`
 document.body.append(guide)
 const optOut = guide.querySelector('input')
 try { optOut.checked = localStorage.getItem(guideKey) === '1' } catch {}
-optOut.onchange = () => {
+function savePreference() {
   try {
     if (optOut.checked) localStorage.setItem(guideKey, '1')
     else localStorage.removeItem(guideKey)
@@ -266,26 +320,68 @@ function watchEntry() {
   check()
 }
 
+const dots = guide.querySelectorAll('.guideDots button')
+const back = guide.querySelector('.guideBack')
+const next = guide.querySelector('.spacePrimary')
+const spotlights = steps.slice(1).map(step => step.spotlight)
+let current = 0
+let suspended = []
+const timeBar = document.getElementById('time')
+
+function showStep(index) {
+  current = index
+  const step = steps[index]
+  const touch = guide.classList.contains('touchGuide')
+  const last = index === steps.length - 1
+  document.body.classList.remove(...spotlights)
+  if (!dialog.open) {
+    if (step.spotlight) document.body.classList.add(step.spotlight)
+    timeBar.inert = step.spotlight !== 'guide-step-time'
+  }
+  guide.querySelector('.guideTop span').textContent = `0${index + 1} / 04`
+  guide.querySelector('.guidePage').innerHTML = `
+    <div class="guideContent">
+      <svg viewBox="0 0 360 160" aria-hidden="true">${touch && step.touchArt || step.art}</svg>
+      <h2 id="guideHeading">${step.title}</h2>
+      <p>${touch && step.touchCopy || step.copy}</p>
+      ${index === 2 && !touch ? '<div class="guideHint">↓ Live key hints always stay at the bottom of your screen while exploring.</div>' : ''}
+    </div>`
+  dots.forEach((dot, i) => dot.setAttribute('aria-current', i === index ? 'step' : 'false'))
+  guide.querySelector('label').hidden = !last
+  back.hidden = index === 0
+  next.textContent = last ? 'Start Exploring' : 'Next →'
+  if (!guide.contains(document.activeElement) || document.activeElement.closest('[hidden]')) next.focus({preventScroll:true})
+  guide.scrollTop = 0
+}
+
 function openGuide() {
   if (guide.open || (!dialog.open && (busy() || !ready()))) return
-  const touch = document.body.classList.contains('touch') || matchMedia('(pointer: coarse)').matches
-  const title = dialog.open ? scenes[selected].title : room.getAttribute('aria-label')
-  guide.querySelector('.spaceLabel').textContent = 'Welcome to ' + title
-  guide.classList.toggle('touchGuide', touch)
-  if (!dialog.open) {
-    pauseRoom()
-    if (!touch && document.getElementById('keys')) document.body.classList.add('guide-open')
-  }
+  guide.classList.toggle('touchGuide', document.body.classList.contains('touch') || matchMedia('(pointer: coarse)').matches)
+  if (!dialog.open) pauseRoom()
+  document.body.classList.add('guide-open')
   guideButton.setAttribute('aria-expanded', 'true')
-  guide.showModal()
-  guide.scrollTop = 0
+  showStep(0)
+  if (dialog.open) guide.showModal()
+  else {
+    // A native modal would make the real time slider inert.
+    suspended = [...document.querySelectorAll('body > :not(#guideDialog, #quick, script, [inert]), #quick > :not(#time, [inert])')]
+    suspended.forEach(el => el.inert = true)
+    guide.show()
+  }
 }
 
 const peek = dialog.querySelector('#peekGuide')
 peek.onclick = guideButton.onclick = openGuide
-guide.querySelectorAll('button').forEach(button => button.onclick = () => guide.close())
+guide.querySelector('.guideTop button').onclick = () => guide.close()
+dots.forEach((dot, i) => dot.onclick = () => showStep(i))
+back.onclick = () => showStep(Math.max(0, current - 1))
+next.onclick = () => current === steps.length - 1 ? guide.close() : showStep(current + 1)
 guide.onclose = () => {
-  document.body.classList.remove('guide-open')
+  document.body.classList.remove('guide-open', ...spotlights)
+  if (!dialog.open) timeBar.inert = false
+  suspended.forEach(el => el.inert = false)
+  suspended = []
+  savePreference()
   guideButton.setAttribute('aria-expanded', 'false')
   const target = dialog.open ? peek : room
   target.focus({preventScroll:true})
@@ -304,9 +400,12 @@ window.addEventListener('keydown', event => {
   }
   event.stopImmediatePropagation()
   if (guide.open) {
-    if (key === 'Escape' || key === 'Enter') {
+    if (['Escape', 'Enter', 'ArrowRight', 'ArrowLeft'].includes(key)) {
       event.preventDefault()
-      if (!event.repeat) guide.close()
+      if (event.repeat) return
+      if (key === 'Escape') guide.close()
+      else if (key === 'ArrowLeft') back.click()
+      else next.click()
     }
   } else if (key === 'Escape') {
     event.preventDefault()
