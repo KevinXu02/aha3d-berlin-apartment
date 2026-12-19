@@ -2168,6 +2168,216 @@
         0
       ],
       "clip": "click"
+    },
+    {
+      "id": "sconce_entry",
+      "room": "nyc_living_room",
+      "node": "sconce_entry",
+      "kind": "switch",
+      "label": "Entry sconce",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 0,
+      "pivot": [
+        0.31000033,
+        1.72070003,
+        -0.85939991
+      ],
+      "bounds": {
+        "min": [
+          0.14500123,
+          1.65120006,
+          -0.94217324
+        ],
+        "max": [
+          0.47499943,
+          1.7902,
+          -0.77662659
+        ],
+        "center": [
+          0.31000033,
+          1.72070003,
+          -0.85939991
+        ]
+      },
+      "fixture": "living",
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "clip": "click"
+    },
+    {
+      "id": "sconce_desk",
+      "room": "nyc_living_room",
+      "node": "sconce_desk",
+      "kind": "switch",
+      "label": "Desk sconce",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 0,
+      "pivot": [
+        3.7820003,
+        1.70070004,
+        -0.87092197
+      ],
+      "bounds": {
+        "min": [
+          3.6170013,
+          1.63120008,
+          -0.95369536
+        ],
+        "max": [
+          3.94699931,
+          1.77020001,
+          -0.78814864
+        ],
+        "center": [
+          3.7820003,
+          1.70070004,
+          -0.870922
+        ]
+      },
+      "fixture": "living",
+      "displacement": [
+        0,
+        0,
+        0
+      ],
+      "clip": "click"
+    },
+    {
+      "id": "officeDrawer0",
+      "room": "nyc_office",
+      "node": "officeDrawer0",
+      "kind": "drawer",
+      "label": "Flat file 1",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 0.26,
+      "pivot": [
+        -2.94099998,
+        0.5475235,
+        1.31474996
+      ],
+      "bounds": {
+        "min": [
+          -3.06599998,
+          0.52054697,
+          1.16149998
+        ],
+        "max": [
+          -2.81599998,
+          0.57450002,
+          1.46800005
+        ],
+        "center": [
+          -2.94099998,
+          0.5475235,
+          1.31475002
+        ]
+      },
+      "displacement": [
+        0,
+        0,
+        0.26
+      ],
+      "clip": "drawer",
+      "closeClip": "drawer_close"
+    },
+    {
+      "id": "officeDrawer1",
+      "room": "nyc_office",
+      "node": "officeDrawer1",
+      "kind": "drawer",
+      "label": "Flat file 2",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 0.26,
+      "pivot": [
+        -2.94099998,
+        0.4915705,
+        1.31474996
+      ],
+      "bounds": {
+        "min": [
+          -3.06599998,
+          0.46459401,
+          1.16149998
+        ],
+        "max": [
+          -2.81599998,
+          0.518547,
+          1.46800005
+        ],
+        "center": [
+          -2.94099998,
+          0.4915705,
+          1.31475002
+        ]
+      },
+      "displacement": [
+        0,
+        0,
+        0.26
+      ],
+      "clip": "drawer",
+      "closeClip": "drawer_close"
+    },
+    {
+      "id": "officeDrawer2",
+      "room": "nyc_office",
+      "node": "officeDrawer2",
+      "kind": "drawer",
+      "label": "Flat file 3",
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "travel": 0.26,
+      "pivot": [
+        -2.94099998,
+        0.43561751,
+        1.31474996
+      ],
+      "bounds": {
+        "min": [
+          -3.06599998,
+          0.40864101,
+          1.16149998
+        ],
+        "max": [
+          -2.81599998,
+          0.462594,
+          1.46800005
+        ],
+        "center": [
+          -2.94099998,
+          0.43561751,
+          1.31475002
+        ]
+      },
+      "displacement": [
+        0,
+        0,
+        0.26
+      ],
+      "clip": "drawer",
+      "closeClip": "drawer_close"
     }
   ],
   "seats": [
@@ -2981,5 +3191,3822 @@
       "sourceMaterial": "LR screen.001"
     }
   ],
-  "aoStrength": 0.08
+  "aoStrength": 0.08,
+  "eggProps": [
+    {
+      "id": "turntableArm",
+      "room": "nyc_living_room",
+      "node": "turntableArm",
+      "kind": "hinge",
+      "label": "Cue record",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": -0.32,
+      "pivot": [
+        2.565,
+        0.8885,
+        -0.8
+      ],
+      "bounds": {
+        "min": [
+          2.55100012,
+          0.8732,
+          -0.81400001
+        ],
+        "max": [
+          2.579,
+          0.91000003,
+          -0.54299997
+        ],
+        "center": [
+          2.56500006,
+          0.89160001,
+          -0.67849999
+        ]
+      }
+    },
+    {
+      "id": "turntableLed",
+      "room": "nyc_living_room",
+      "node": "turntableLed",
+      "kind": "light",
+      "label": "Strobe",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 0,
+      "pivot": [
+        2.61100006,
+        0.8545,
+        -0.523
+      ],
+      "bounds": {
+        "min": [
+          2.60700011,
+          0.85299999,
+          -0.52700001
+        ],
+        "max": [
+          2.61500001,
+          0.85600001,
+          -0.51899999
+        ],
+        "center": [
+          2.61100006,
+          0.8545,
+          -0.523
+        ]
+      }
+    },
+    {
+      "id": "tardisGlow",
+      "room": "nyc_music_bedroom",
+      "node": "tardisGlow",
+      "kind": "aura",
+      "label": "Time warp",
+      "axis": [
+        1,
+        0,
+        -0.006024
+      ],
+      "travel": 0,
+      "pivot": [
+        -7.75862026,
+        2.01200008,
+        3.55290103
+      ],
+      "bounds": {
+        "min": [
+          -7.76071358,
+          1.60224998,
+          3.28014827
+        ],
+        "max": [
+          -7.75652742,
+          2.42175007,
+          3.82565379
+        ],
+        "center": [
+          -7.7586205,
+          2.01200002,
+          3.55290103
+        ]
+      },
+      "hiddenAtRest": true
+    },
+    {
+      "id": "studioMidi",
+      "room": "nyc_music_bedroom",
+      "node": "studioMidi",
+      "kind": "trigger",
+      "label": "Studio MIDI",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 0,
+      "pivot": [
+        -6.09800005,
+        0.75109994,
+        4.0010004
+      ],
+      "bounds": {
+        "min": [
+          -6.24499989,
+          0.73619998,
+          3.95900011
+        ],
+        "max": [
+          -5.95100021,
+          0.76599997,
+          4.04300022
+        ],
+        "center": [
+          -6.09800005,
+          0.75109997,
+          4.00100017
+        ]
+      }
+    },
+    {
+      "id": "studioMonitor",
+      "room": "nyc_music_bedroom",
+      "node": "studioMonitor",
+      "kind": "trigger",
+      "label": "Studio monitor",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 0,
+      "pivot": [
+        -6.01935625,
+        1.08300006,
+        4.529356
+      ],
+      "bounds": {
+        "min": [
+          -6.33589363,
+          0.89985597,
+          4.48955774
+        ],
+        "max": [
+          -5.70281887,
+          1.26614416,
+          4.56915379
+        ],
+        "center": [
+          -6.01935625,
+          1.08300006,
+          4.52935576
+        ]
+      }
+    },
+    {
+      "id": "pianoKeyGlow",
+      "room": "nyc_music_bedroom",
+      "node": "pianoKeyGlow",
+      "kind": "keys",
+      "label": "Piano key highlight",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 0,
+      "pivot": [
+        -5.08078957,
+        0.69177997,
+        2.07563496
+      ],
+      "bounds": {
+        "min": [
+          -5.09998512,
+          0.69128001,
+          2.0657382
+        ],
+        "max": [
+          -5.06159449,
+          0.69227999,
+          2.08553195
+        ],
+        "center": [
+          -5.0807898,
+          0.69178,
+          2.07563508
+        ]
+      },
+      "hiddenAtRest": true
+    },
+    {
+      "id": "bedroomFanBlades",
+      "room": "nyc_bedroom",
+      "node": "bedroomFanBlades",
+      "kind": "spin",
+      "label": "Ceiling fan",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 6.28318531,
+      "pivot": [
+        1.7795,
+        2.545,
+        -5.284
+      ],
+      "bounds": {
+        "min": [
+          1.18689405,
+          2.49832272,
+          -5.91109802
+        ],
+        "max": [
+          2.39729022,
+          2.6526351,
+          -4.72763827
+        ],
+        "center": [
+          1.79209214,
+          2.57547891,
+          -5.31936814
+        ]
+      }
+    },
+    {
+      "id": "closetDoorL",
+      "room": "nyc_bedroom",
+      "node": "closetDoorL",
+      "kind": "hinge",
+      "label": "Open closet L",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": -1.42,
+      "pivot": [
+        -0.656,
+        0.987,
+        -5.7075
+      ],
+      "bounds": {
+        "min": [
+          -0.76899999,
+          0.00900001,
+          -6.26650002
+        ],
+        "max": [
+          -0.57899999,
+          1.95299996,
+          -5.70349979
+        ],
+        "center": [
+          -0.67399999,
+          0.98099999,
+          -5.9849999
+        ]
+      }
+    },
+    {
+      "id": "closetDoorR",
+      "room": "nyc_bedroom",
+      "node": "closetDoorR",
+      "kind": "hinge",
+      "label": "Open closet R",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 1.42,
+      "pivot": [
+        -0.656,
+        0.987,
+        -7.1425
+      ],
+      "bounds": {
+        "min": [
+          -0.76900005,
+          0.00900001,
+          -7.14650011
+        ],
+        "max": [
+          -0.57900005,
+          1.95299996,
+          -6.58349993
+        ],
+        "center": [
+          -0.67400005,
+          0.98099999,
+          -6.86500002
+        ]
+      }
+    },
+    {
+      "id": "bedroomShadeL",
+      "room": "nyc_bedroom",
+      "node": "bedroomShadeL",
+      "kind": "roll",
+      "label": "Roll shade L",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 0.74,
+      "pivot": [
+        4.188,
+        2.517,
+        -4.4955
+      ],
+      "bounds": {
+        "min": [
+          4.17700005,
+          1.7099999,
+          -4.71500015
+        ],
+        "max": [
+          4.19899988,
+          2.51699996,
+          -4.27600002
+        ],
+        "center": [
+          4.18799996,
+          2.11349993,
+          -4.49550009
+        ]
+      },
+      "scaleY": 0.07035176
+    },
+    {
+      "id": "bedroomShadeR",
+      "room": "nyc_bedroom",
+      "node": "bedroomShadeR",
+      "kind": "roll",
+      "label": "Roll shade R",
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": 0.768,
+      "pivot": [
+        4.188,
+        2.517,
+        -3.6675
+      ],
+      "bounds": {
+        "min": [
+          4.17700005,
+          1.6819999,
+          -4.0040002
+        ],
+        "max": [
+          4.19899988,
+          2.51699996,
+          -3.33099986
+        ],
+        "center": [
+          4.18799996,
+          2.09949993,
+          -3.66750003
+        ]
+      },
+      "scaleY": 0.06796117
+    },
+    {
+      "id": "printerPostcard",
+      "room": "nyc_bedroom",
+      "node": "printerPostcard",
+      "kind": "feed",
+      "label": "Greetings from AHA-3D · New York Apartment",
+      "axis": [
+        -0.99955003,
+        0,
+        -0.0299955
+      ],
+      "travel": 0.137,
+      "pivot": [
+        3.7249999,
+        0.83050752,
+        -4.01200008
+      ],
+      "bounds": {
+        "min": [
+          3.6468842,
+          0.83022499,
+          -4.11920261
+        ],
+        "max": [
+          3.80311584,
+          0.83078998,
+          -3.90479755
+        ],
+        "center": [
+          3.72500002,
+          0.83050749,
+          -4.01200008
+        ]
+      },
+      "inspectable": true,
+      "radius": 0.13264443,
+      "texture": "nyc_postcard.png",
+      "rotation": [
+        1.57079633,
+        0,
+        1.54079633,
+        "ZXY"
+      ]
+    },
+    {
+      "id": "officeGlobeSpin",
+      "room": "nyc_office",
+      "node": "officeGlobeSpin",
+      "kind": "spin",
+      "label": "Vintage world globe",
+      "axis": [
+        0.39874907,
+        0.91706007,
+        0
+      ],
+      "openAngle": 6.28318531,
+      "pivot": [
+        -1.2119999,
+        0.90949975,
+        2.3790002
+      ],
+      "bounds": {
+        "min": [
+          -1.30638912,
+          0.81511065,
+          2.28400016
+        ],
+        "max": [
+          -1.11761046,
+          1.00388931,
+          2.47400021
+        ],
+        "center": [
+          -1.21199979,
+          0.90949998,
+          2.37900019
+        ]
+      },
+      "inspectable": true,
+      "radius": 0.16384046
+    },
+    {
+      "id": "officeFanBlades",
+      "room": "nyc_office",
+      "node": "officeFanBlades",
+      "kind": "spin",
+      "label": "Desk fan",
+      "axis": [
+        0.775227,
+        -0.36002802,
+        -0.51904039
+      ],
+      "openAngle": 6.28318531,
+      "pivot": [
+        -2.051,
+        0.7875,
+        4.361
+      ],
+      "bounds": {
+        "min": [
+          -2.13334465,
+          0.6587565,
+          4.24457598
+        ],
+        "max": [
+          -1.97382808,
+          0.91624344,
+          4.47566318
+        ],
+        "center": [
+          -2.05358636,
+          0.78749997,
+          4.36011958
+        ]
+      }
+    },
+    {
+      "id": "shredderPaper",
+      "room": "nyc_office",
+      "node": "shredderPaper",
+      "kind": "feed",
+      "label": "Shred memo",
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "travel": 0.203,
+      "pivot": [
+        -2.25726986,
+        0.59299999,
+        3.95496988
+      ],
+      "bounds": {
+        "min": [
+          -2.35471845,
+          0.493,
+          3.95113587
+        ],
+        "max": [
+          -2.15982151,
+          0.69300002,
+          3.95880413
+        ],
+        "center": [
+          -2.25726998,
+          0.59300001,
+          3.95497
+        ]
+      }
+    },
+    {
+      "id": "zerog_living_pillow_geo",
+      "node": "zerog_living_pillow_geo",
+      "room": "nyc_living_room",
+      "restCenter": [
+        0.14254404,
+        0.52784233,
+        0.90316209
+      ],
+      "radius": 0.32190739,
+      "zerog": true,
+      "inspectable": true,
+      "label": "Geometric pillow",
+      "ceilingY": 3.09764,
+      "floatXZ": [
+        0.92,
+        0.82
+      ]
+    },
+    {
+      "id": "zerog_living_chair_pillow_dark",
+      "node": "zerog_living_chair_pillow_dark",
+      "room": "nyc_living_room",
+      "restCenter": [
+        0.0325688,
+        0.7312642,
+        0.82970068
+      ],
+      "radius": 0.31997033,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Chair pillow dark",
+      "ceilingY": 3.09764,
+      "floatXZ": [
+        0.18,
+        0.65
+      ]
+    },
+    {
+      "id": "zerog_living_side_mug_or_remote",
+      "node": "zerog_living_side_mug_or_remote",
+      "room": "nyc_living_room",
+      "restCenter": [
+        0.06631284,
+        0.48520221,
+        1.35800004
+      ],
+      "radius": 0.11108574,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Side mug or remote",
+      "ceilingY": 3.09764,
+      "floatXZ": [
+        0.42,
+        1.47
+      ]
+    },
+    {
+      "id": "zerog_living_books",
+      "node": "zerog_living_books",
+      "room": "nyc_living_room",
+      "restCenter": [
+        3.4849999,
+        1.05920112,
+        -0.68310493
+      ],
+      "radius": 0.10385489,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Books",
+      "ceilingY": 3.09764
+    },
+    {
+      "id": "zerog_living_pillow_1",
+      "node": "zerog_living_pillow_1",
+      "room": "nyc_living_room",
+      "restCenter": [
+        0.23458122,
+        0.5863339,
+        3.77562177
+      ],
+      "radius": 0.31413028,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Pillow 1",
+      "ceilingY": 3.09764,
+      "floatXZ": [
+        0.24,
+        3.82
+      ]
+    },
+    {
+      "id": "zerog_living_pillow_2",
+      "node": "zerog_living_pillow_2",
+      "room": "nyc_living_room",
+      "restCenter": [
+        0.29246516,
+        0.64331776,
+        3.67527163
+      ],
+      "radius": 0.35472203,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Pillow 2",
+      "ceilingY": 3.09764,
+      "floatXZ": [
+        1.04,
+        3.81
+      ]
+    },
+    {
+      "id": "zerog_living_pillow_3",
+      "node": "zerog_living_pillow_3",
+      "room": "nyc_living_room",
+      "restCenter": [
+        0.30510158,
+        0.62883016,
+        3.52620173
+      ],
+      "radius": 0.34448041,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Pillow 3",
+      "ceilingY": 3.09764,
+      "floatXZ": [
+        1.81,
+        3.67
+      ]
+    },
+    {
+      "id": "zerog_living_pillow_4",
+      "node": "zerog_living_pillow_4",
+      "room": "nyc_living_room",
+      "restCenter": [
+        0.34685409,
+        0.6326814,
+        3.39215553
+      ],
+      "radius": 0.3551515,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Pillow 4",
+      "ceilingY": 3.09764,
+      "floatXZ": [
+        0.29,
+        3.04
+      ]
+    },
+    {
+      "id": "zerog_living_pillow_5",
+      "node": "zerog_living_pillow_5",
+      "room": "nyc_living_room",
+      "restCenter": [
+        0.29807712,
+        0.60326481,
+        3.19902444
+      ],
+      "radius": 0.37269028,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Pillow 5",
+      "ceilingY": 3.09764,
+      "floatXZ": [
+        1.26,
+        2.86
+      ]
+    },
+    {
+      "id": "zerog_living_plush_bear",
+      "node": "zerog_living_plush_bear",
+      "room": "nyc_living_room",
+      "restCenter": [
+        0.26900001,
+        0.61700001,
+        2.34000003
+      ],
+      "radius": 0.24989202,
+      "zerog": true,
+      "inspectable": true,
+      "label": "Cinnamon bear",
+      "ceilingY": 3.09764,
+      "floatXZ": [
+        0.84,
+        2.1
+      ]
+    },
+    {
+      "id": "zerog_music_piano_bowl",
+      "node": "zerog_music_piano_bowl",
+      "room": "nyc_music_bedroom",
+      "restCenter": [
+        -4.66899991,
+        1.11949998,
+        2.25500011
+      ],
+      "radius": 0.16072409,
+      "zerog": true,
+      "inspectable": true,
+      "label": "Turned piano bowl",
+      "ceilingY": 2.99453
+    },
+    {
+      "id": "zerog_music_plush",
+      "node": "zerog_music_plush",
+      "room": "nyc_music_bedroom",
+      "restCenter": [
+        -4.64250016,
+        1.14693958,
+        3.24937022
+      ],
+      "radius": 0.16725316,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Plush",
+      "ceilingY": 2.99453
+    },
+    {
+      "id": "zerog_music_plate",
+      "node": "zerog_music_plate",
+      "room": "nyc_music_bedroom",
+      "restCenter": [
+        -5.79300046,
+        0.77697754,
+        4.36999989
+      ],
+      "radius": 0.15566615,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Plate",
+      "ceilingY": 2.99453,
+      "floatXZ": [
+        -5.66,
+        3.88
+      ]
+    },
+    {
+      "id": "zerog_music_saucer",
+      "node": "zerog_music_saucer",
+      "room": "nyc_music_bedroom",
+      "restCenter": [
+        -6.3610003,
+        0.74852002,
+        4.07299972
+      ],
+      "radius": 0.10818398,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Saucer",
+      "ceilingY": 2.99453,
+      "floatXZ": [
+        -6.52,
+        3.87
+      ]
+    },
+    {
+      "id": "zerog_music_glass",
+      "node": "zerog_music_glass",
+      "room": "nyc_music_bedroom",
+      "restCenter": [
+        -6.36100054,
+        0.81215,
+        4.28799963
+      ],
+      "radius": 0.09555302,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Glass",
+      "ceilingY": 2.99453,
+      "floatXZ": [
+        -6.23,
+        4.06
+      ]
+    },
+    {
+      "id": "zerog_music_backpack",
+      "node": "zerog_music_backpack",
+      "room": "nyc_music_bedroom",
+      "restCenter": [
+        -5.60875845,
+        0.2431759,
+        3.84140861
+      ],
+      "radius": 0.32712943,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Backpack",
+      "ceilingY": 2.99453,
+      "floatXZ": [
+        -5.87,
+        3.1
+      ]
+    },
+    {
+      "id": "zerog_bedroom_throw",
+      "node": "zerog_bedroom_throw",
+      "room": "nyc_bedroom",
+      "restCenter": [
+        1.28917426,
+        0.80407834,
+        -5.7660439
+      ],
+      "radius": 0.38397536,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Throw",
+      "ceilingY": 2.78964,
+      "floatXZ": [
+        0.58,
+        -5.54
+      ]
+    },
+    {
+      "id": "zerog_bedroom_pillow_left",
+      "node": "zerog_bedroom_pillow_left",
+      "room": "nyc_bedroom",
+      "restCenter": [
+        1.3030535,
+        0.75167972,
+        -6.93359709
+      ],
+      "radius": 0.43183415,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Pillow left",
+      "ceilingY": 2.78964,
+      "floatXZ": [
+        1.03,
+        -6.73
+      ]
+    },
+    {
+      "id": "zerog_bedroom_pillow_right",
+      "node": "zerog_bedroom_pillow_right",
+      "room": "nyc_bedroom",
+      "restCenter": [
+        2.01514113,
+        0.79491457,
+        -6.94185805
+      ],
+      "radius": 0.44032152,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Pillow right",
+      "ceilingY": 2.78964,
+      "floatXZ": [
+        2.28,
+        -6.7
+      ]
+    },
+    {
+      "id": "zerog_bedroom_box1",
+      "node": "zerog_bedroom_box1",
+      "room": "nyc_bedroom",
+      "restCenter": [
+        0.57499999,
+        0.73624051,
+        -3.43799996
+      ],
+      "radius": 0.195135,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Box1",
+      "ceilingY": 2.78964,
+      "floatXZ": [
+        1.02,
+        -3.66
+      ]
+    },
+    {
+      "id": "zerog_bedroom_box2",
+      "node": "zerog_bedroom_box2",
+      "room": "nyc_bedroom",
+      "restCenter": [
+        0.30099999,
+        0.76250002,
+        -3.49672079
+      ],
+      "radius": 0.28890729,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Box2",
+      "ceilingY": 2.78964,
+      "floatXZ": [
+        0.28,
+        -3.69
+      ]
+    },
+    {
+      "id": "zerog_bedroom_towel",
+      "node": "zerog_bedroom_towel",
+      "room": "nyc_bedroom",
+      "restCenter": [
+        2.97929275,
+        0.54723078,
+        -2.72132683
+      ],
+      "radius": 0.51071727,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Towel",
+      "ceilingY": 2.613
+    },
+    {
+      "id": "zerog_office_binoculars",
+      "node": "zerog_office_binoculars",
+      "room": "nyc_office",
+      "restCenter": [
+        -3.39078355,
+        0.91725001,
+        1.30953074
+      ],
+      "radius": 0.09037719,
+      "zerog": true,
+      "inspectable": true,
+      "label": "Vintage binoculars",
+      "ceilingY": 2.7685,
+      "floatXZ": [
+        -3.06,
+        1.85
+      ]
+    },
+    {
+      "id": "zerog_office_clock",
+      "node": "zerog_office_clock",
+      "room": "nyc_office",
+      "restCenter": [
+        -1.26499999,
+        0.74049997,
+        4.45700026
+      ],
+      "radius": 0.21263967,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Clock",
+      "ceilingY": 2.5485,
+      "floatXZ": [
+        -1.41,
+        3.77
+      ]
+    },
+    {
+      "id": "zerog_office_book",
+      "node": "zerog_office_book",
+      "room": "nyc_office",
+      "restCenter": [
+        -3.90299976,
+        0.70911968,
+        3.13599992
+      ],
+      "radius": 0.21845635,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Book",
+      "ceilingY": 2.7685,
+      "floatXZ": [
+        -3.54,
+        2.87
+      ]
+    },
+    {
+      "id": "zerog_office_bull",
+      "node": "zerog_office_bull",
+      "room": "nyc_office",
+      "restCenter": [
+        -1.82102925,
+        0.63600284,
+        4.3510735
+      ],
+      "radius": 0.07774654,
+      "zerog": true,
+      "inspectable": true,
+      "label": "Desk bull",
+      "ceilingY": 2.7118,
+      "floatXZ": [
+        -2.09,
+        3.38
+      ]
+    },
+    {
+      "id": "zerog_office_tissues",
+      "node": "zerog_office_tissues",
+      "room": "nyc_office",
+      "restCenter": [
+        -1.63319695,
+        0.16535996,
+        2.08027899
+      ],
+      "radius": 0.1989639,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Tissues",
+      "ceilingY": 2.7685
+    },
+    {
+      "id": "zerog_office_pillow",
+      "node": "zerog_office_pillow",
+      "room": "nyc_office",
+      "restCenter": [
+        -2.84599984,
+        0.61898337,
+        3.87874711
+      ],
+      "radius": 0.33915977,
+      "zerog": true,
+      "inspectable": false,
+      "label": "Pillow",
+      "ceilingY": 2.7685,
+      "floatXZ": [
+        -2.93,
+        3.54
+      ]
+    },
+    {
+      "id": "faucetHandle",
+      "node": "faucetHandle",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.123689651489258,
+          0.9838309288024902,
+          1.7971361875534058
+        ],
+        "max": [
+          -13.077736854553223,
+          1.0431020259857178,
+          1.817476749420166
+        ]
+      },
+      "restCenter": [
+        -13.10071325302124,
+        1.013466477394104,
+        1.8073064684867859
+      ],
+      "pivot": [
+        -13.086,
+        0.987,
+        1.811
+      ],
+      "axis": [
+        0.91,
+        0,
+        0.415
+      ],
+      "openAngle": 0.45,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "faucetRipple",
+      "node": "faucetRipple",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.913199424743652,
+          0.6953346133232117,
+          1.656849980354309
+        ],
+        "max": [
+          -12.82919979095459,
+          0.6978073716163635,
+          1.7408500909805298
+        ]
+      },
+      "restCenter": [
+        -12.871199607849121,
+        0.6965709924697876,
+        1.6988500356674194
+      ],
+      "pivot": [
+        -12.871199607849121,
+        0.6965709924697876,
+        1.6988500356674194
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false,
+      "visibleByDefault": false
+    },
+    {
+      "id": "faucetWater",
+      "node": "faucetWater",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.879199981689453,
+          0.6925709843635559,
+          1.690850019454956
+        ],
+        "max": [
+          -12.863199234008789,
+          1.065999984741211,
+          1.7068500518798828
+        ]
+      },
+      "restCenter": [
+        -12.871199607849121,
+        0.8792854845523834,
+        1.6988500356674194
+      ],
+      "pivot": [
+        -12.871199607849121,
+        0.8792854845523834,
+        1.6988500356674194
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false,
+      "visibleByDefault": false,
+      "flowUV": {
+        "aeratorV": 0,
+        "impactV": 1
+      }
+    },
+    {
+      "id": "fridgeDoor",
+      "node": "fridgeDoor",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.450840950012207,
+          1.1399999856948853,
+          -0.1445000022649765
+        ],
+        "max": [
+          -11.700834274291992,
+          1.6790000200271606,
+          0.03994891047477722
+        ]
+      },
+      "restCenter": [
+        -12.0758376121521,
+        1.409500002861023,
+        -0.05227554589509964
+      ],
+      "pivot": [
+        -11.69783,
+        1.408,
+        -0.034
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 1.55,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "fridgeInterior",
+      "node": "fridgeInterior",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.448830604553223,
+          0.046999990940093994,
+          -0.7580000162124634
+        ],
+        "max": [
+          -11.70283031463623,
+          1.6740000247955322,
+          -0.0430000014603138
+        ]
+      },
+      "restCenter": [
+        -12.075830459594727,
+        0.8605000078678131,
+        -0.4005000088363886
+      ],
+      "pivot": [
+        -12.075830459594727,
+        0.8605000078678131,
+        -0.4005000088363886
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "fridgeLight",
+      "node": "fridgeLight",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.390830039978027,
+          1.2554999589920044,
+          -0.1850000023841858
+        ],
+        "max": [
+          -11.760830879211426,
+          1.6379998922348022,
+          -0.14100000262260437
+        ]
+      },
+      "restCenter": [
+        -12.075830459594727,
+        1.4467499256134033,
+        -0.16300000250339508
+      ],
+      "pivot": [
+        -12.075830459594727,
+        1.4467499256134033,
+        -0.16300000250339508
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "kitchenHinges",
+      "node": "kitchenHinges",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.516499519348145,
+          1.1779999732971191,
+          -0.13350000977516174
+        ],
+        "max": [
+          -11.694830894470215,
+          1.750999927520752,
+          0.9254999756813049
+        ]
+      },
+      "restCenter": [
+        -12.60566520690918,
+        1.4644999504089355,
+        0.3959999829530716
+      ],
+      "pivot": [
+        -12.60566520690918,
+        1.4644999504089355,
+        0.3959999829530716
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "microwaveDoor",
+      "node": "microwaveDoor",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.502799987792969,
+          1.4105000495910645,
+          0.31849998235702515
+        ],
+        "max": [
+          -13.41341781616211,
+          1.7894999980926514,
+          0.9194999933242798
+        ]
+      },
+      "restCenter": [
+        -13.458108901977539,
+        1.600000023841858,
+        0.6189999878406525
+      ],
+      "pivot": [
+        -13.472,
+        1.6,
+        0.9225
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": -1.45,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "microwaveInterior",
+      "node": "microwaveInterior",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.819499969482422,
+          1.402999997138977,
+          0.17049995064735413
+        ],
+        "max": [
+          -13.470499992370605,
+          1.7960000038146973,
+          0.9214999675750732
+        ]
+      },
+      "restCenter": [
+        -13.644999980926514,
+        1.5995000004768372,
+        0.5459999591112137
+      ],
+      "pivot": [
+        -13.644999980926514,
+        1.5995000004768372,
+        0.5459999591112137
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "microwaveLight",
+      "node": "microwaveLight",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.651999473571777,
+          1.6174999475479126,
+          0.3414999842643738
+        ],
+        "max": [
+          -13.557999610900879,
+          1.688499927520752,
+          0.3464999794960022
+        ]
+      },
+      "restCenter": [
+        -13.604999542236328,
+        1.6529999375343323,
+        0.343999981880188
+      ],
+      "pivot": [
+        -13.604999542236328,
+        1.6529999375343323,
+        0.343999981880188
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "microwavePlate",
+      "node": "microwavePlate",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.776999473571777,
+          1.440999984741211,
+          0.48499995470046997
+        ],
+        "max": [
+          -13.512999534606934,
+          1.5427320003509521,
+          0.7489999532699585
+        ]
+      },
+      "restCenter": [
+        -13.644999504089355,
+        1.4918659925460815,
+        0.6169999539852142
+      ],
+      "pivot": [
+        -13.645,
+        1.441,
+        0.617
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "spinRate": 0.628319,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "potLid",
+      "node": "potLid",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.454925537109375,
+          1.0529999732971191,
+          0.24276000261306763
+        ],
+        "max": [
+          -13.204925537109375,
+          1.1030000448226929,
+          0.4927600026130676
+        ]
+      },
+      "restCenter": [
+        -13.329925537109375,
+        1.078000009059906,
+        0.3677600026130676
+      ],
+      "pivot": [
+        -13.329925,
+        1.061,
+        0.36776
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "openAngle": -0.29,
+      "travel": [
+        0,
+        0.091,
+        0
+      ],
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "potSimmer",
+      "node": "potSimmer",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.454924583435059,
+          0.9449999928474426,
+          0.24276000261306763
+        ],
+        "max": [
+          -13.204924583435059,
+          1.052799940109253,
+          0.4927600026130676
+        ]
+      },
+      "restCenter": [
+        -13.329924583435059,
+        0.9988999664783478,
+        0.3677600026130676
+      ],
+      "pivot": [
+        -13.329924583435059,
+        0.9988999664783478,
+        0.3677600026130676
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "stoveBurner",
+      "node": "stoveBurner",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.459724426269531,
+          0.9084411263465881,
+          0.23795999586582184
+        ],
+        "max": [
+          -13.200124740600586,
+          0.9115588665008545,
+          0.4975600242614746
+        ]
+      },
+      "restCenter": [
+        -13.329924583435059,
+        0.9099999964237213,
+        0.3677600100636482
+      ],
+      "pivot": [
+        -13.329925,
+        0.91,
+        0.36776
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "steamOrigin": [
+        -13.329925,
+        1.066,
+        0.36776
+      ],
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "toasterCoils",
+      "node": "toasterCoils",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.817937850952148,
+          0.8196915984153748,
+          4.409372329711914
+        ],
+        "max": [
+          -12.62540054321289,
+          0.8263084292411804,
+          4.534387588500977
+        ]
+      },
+      "restCenter": [
+        -12.72166919708252,
+        0.8230000138282776,
+        4.471879959106445
+      ],
+      "pivot": [
+        -12.72166919708252,
+        0.8230000138282776,
+        4.471879959106445
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "toasterLever",
+      "node": "toasterLever",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.804235458374023,
+          0.7889999747276306,
+          4.323367118835449
+        ],
+        "max": [
+          -12.63923168182373,
+          0.8009999990463257,
+          4.361397743225098
+        ]
+      },
+      "restCenter": [
+        -12.721733570098877,
+        0.7949999868869781,
+        4.342382431030273
+      ],
+      "pivot": [
+        -12.72175,
+        0.797,
+        4.36
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": -0.036,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "toasterToast",
+      "node": "toasterToast",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.815450668334961,
+          0.7789999842643738,
+          4.41487979888916
+        ],
+        "max": [
+          -12.628049850463867,
+          0.8869999647140503,
+          4.5288801193237305
+        ]
+      },
+      "restCenter": [
+        -12.721750259399414,
+        0.832999974489212,
+        4.471879959106445
+      ],
+      "pivot": [
+        -12.72175,
+        0.833,
+        4.47188
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0.055,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "zerog_kitchen_apples",
+      "node": "zerog_kitchen_apples",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.354228973388672,
+          0.902999997138977,
+          1.772256851196289
+        ],
+        "max": [
+          -12.188228607177734,
+          1.0306752920150757,
+          1.9389753341674805
+        ]
+      },
+      "restCenter": [
+        -12.271228790283203,
+        0.9668376445770264,
+        1.8556160926818848
+      ],
+      "pivot": [
+        -12.271228790283203,
+        0.9668376445770264,
+        1.8556160926818848
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.90461,
+      "radius": 0.13383960089233637,
+      "floatXZ": [
+        -12.13,
+        2.19
+      ]
+    },
+    {
+      "id": "zerog_kitchen_carafe",
+      "node": "zerog_kitchen_carafe",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.457233428955078,
+          0.902999997138977,
+          1.788741111755371
+        ],
+        "max": [
+          -12.367218017578125,
+          1.1449999809265137,
+          1.8951520919799805
+        ]
+      },
+      "restCenter": [
+        -12.412225723266602,
+        1.0239999890327454,
+        1.8419466018676758
+      ],
+      "pivot": [
+        -12.412225723266602,
+        1.0239999890327454,
+        1.8419466018676758
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.90461,
+      "radius": 0.1396335052475697,
+      "floatXZ": [
+        -12.53,
+        1.93
+      ]
+    },
+    {
+      "id": "zerog_kitchen_enamel_pot",
+      "node": "zerog_kitchen_enamel_pot",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.7941312789917,
+          1.390558123588562,
+          2.2360644340515137
+        ],
+        "max": [
+          -13.530547142028809,
+          1.549558162689209,
+          2.5633201599121094
+        ]
+      },
+      "restCenter": [
+        -13.662339210510254,
+        1.4700581431388855,
+        2.3996922969818115
+      ],
+      "pivot": [
+        -13.662339210510254,
+        1.4700581431388855,
+        2.3996922969818115
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": {
+        "title": "Blue Dutch Oven",
+        "subtitle": "Cobalt enamel and satin steel · Kitchen",
+        "scale": 1
+      },
+      "zerog": true,
+      "ceilingY": 2.90461,
+      "radius": 0.22464077980245734,
+      "floatXZ": [
+        -13.14,
+        2.55
+      ]
+    },
+    {
+      "id": "zerog_kitchen_grain_bin",
+      "node": "zerog_kitchen_grain_bin",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.80226993560791,
+          0.902999997138977,
+          -0.3693825304508209
+        ],
+        "max": [
+          -13.621321678161621,
+          1.1749999523162842,
+          -0.17325326800346375
+        ]
+      },
+      "restCenter": [
+        -13.711795806884766,
+        1.0389999747276306,
+        -0.27131789922714233
+      ],
+      "pivot": [
+        -13.711795806884766,
+        1.0389999747276306,
+        -0.27131789922714233
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.90461,
+      "radius": 0.1905209536228561,
+      "floatXZ": [
+        -12.84,
+        0.43
+      ]
+    },
+    {
+      "id": "zerog_kitchen_grapes",
+      "node": "zerog_kitchen_grapes",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.184229850769043,
+          0.902999997138977,
+          1.7870081663131714
+        ],
+        "max": [
+          -12.036229133605957,
+          0.9828855395317078,
+          1.93500816822052
+        ]
+      },
+      "restCenter": [
+        -12.1102294921875,
+        0.9429427683353424,
+        1.8610081672668457
+      ],
+      "pivot": [
+        -12.1102294921875,
+        0.9429427683353424,
+        1.8610081672668457
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.90461,
+      "radius": 0.112015526522826,
+      "floatXZ": [
+        -11.97,
+        1.7
+      ]
+    },
+    {
+      "id": "zerog_kitchen_mug1",
+      "node": "zerog_kitchen_mug1",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.827608108520508,
+          0.5385581254959106,
+          3.8056392669677734
+        ],
+        "max": [
+          -13.745664596557617,
+          0.6305581331253052,
+          3.9016385078430176
+        ]
+      },
+      "restCenter": [
+        -13.786636352539062,
+        0.5845581293106079,
+        3.8536388874053955
+      ],
+      "pivot": [
+        -13.786636352539062,
+        0.5845581293106079,
+        3.8536388874053955
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.90461,
+      "radius": 0.07809384547652298,
+      "floatXZ": [
+        -13.26,
+        3.72
+      ]
+    },
+    {
+      "id": "zerog_kitchen_mug2",
+      "node": "zerog_kitchen_mug2",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.828588485717773,
+          0.5385581254959106,
+          3.7086386680603027
+        ],
+        "max": [
+          -13.746644973754883,
+          0.6305581331253052,
+          3.804637908935547
+        ]
+      },
+      "restCenter": [
+        -13.787616729736328,
+        0.5845581293106079,
+        3.756638288497925
+      ],
+      "pivot": [
+        -13.787616729736328,
+        0.5845581293106079,
+        3.756638288497925
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.90461,
+      "radius": 0.07809384547652298,
+      "floatXZ": [
+        -13.13,
+        3.3
+      ]
+    },
+    {
+      "id": "zerog_kitchen_orange_cup",
+      "node": "zerog_kitchen_orange_cup",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -13.46911907196045,
+          0.902999997138977,
+          1.2677417993545532
+        ],
+        "max": [
+          -13.367119789123535,
+          0.99858558177948,
+          1.3697417974472046
+        ]
+      },
+      "restCenter": [
+        -13.418119430541992,
+        0.9507927894592285,
+        1.318741798400879
+      ],
+      "pivot": [
+        -13.418119430541992,
+        0.9507927894592285,
+        1.318741798400879
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.90461,
+      "radius": 0.08652233425713332,
+      "floatXZ": [
+        -12.93,
+        1.27
+      ]
+    },
+    {
+      "id": "zerog_kitchen_toaster_body",
+      "node": "zerog_kitchen_toaster_body",
+      "room": "nyc_kitchen_dining",
+      "restBounds": {
+        "min": [
+          -12.849278450012207,
+          0.6679999828338623,
+          4.348862171173096
+        ],
+        "max": [
+          -12.594244956970215,
+          0.8460000157356262,
+          4.580405235290527
+        ]
+      },
+      "restCenter": [
+        -12.721761703491211,
+        0.7569999992847443,
+        4.4646337032318115
+      ],
+      "pivot": [
+        -12.721761703491211,
+        0.7569999992847443,
+        4.4646337032318115
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.90461,
+      "radius": 0.19386740625174592,
+      "carry": [
+        "toasterLever",
+        "toasterToast",
+        "toasterCoils"
+      ],
+      "floatXZ": [
+        -12.43,
+        3.86
+      ]
+    },
+    {
+      "id": "hallCredenzaFrame",
+      "node": "hallCredenzaFrame",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -4.361000061035156,
+          0,
+          -2.8337948322296143
+        ],
+        "max": [
+          -3.238999843597412,
+          0.8135000467300415,
+          -2.421999931335449
+        ]
+      },
+      "restCenter": [
+        -3.799999952316284,
+        0.40675002336502075,
+        -2.6278973817825317
+      ],
+      "pivot": [
+        -3.799999952316284,
+        0.40675002336502075,
+        -2.6278973817825317
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "hallCredenzaInterior",
+      "node": "hallCredenzaInterior",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -4.338500022888184,
+          0.21850000321865082,
+          -2.825000047683716
+        ],
+        "max": [
+          -3.2614998817443848,
+          0.784500002861023,
+          -2.4570000171661377
+        ]
+      },
+      "restCenter": [
+        -3.799999952316284,
+        0.5015000030398369,
+        -2.6410000324249268
+      ],
+      "pivot": [
+        -3.799999952316284,
+        0.5015000030398369,
+        -2.6410000324249268
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "hallCredenzaL",
+      "node": "hallCredenzaL",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -4.329999923706055,
+          0.22500000894069672,
+          -2.4855000972747803
+        ],
+        "max": [
+          -3.803999900817871,
+          0.6349999904632568,
+          -2.4189999103546143
+        ]
+      },
+      "restCenter": [
+        -4.066999912261963,
+        0.4299999997019768,
+        -2.4522500038146973
+      ],
+      "pivot": [
+        -4.333,
+        0.43,
+        -2.46
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": -1.37,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "hallCredenzaR",
+      "node": "hallCredenzaR",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -3.7960000038146973,
+          0.22500000894069672,
+          -2.4855000972747803
+        ],
+        "max": [
+          -3.2699999809265137,
+          0.6349999904632568,
+          -2.4189999103546143
+        ]
+      },
+      "restCenter": [
+        -3.5329999923706055,
+        0.4299999997019768,
+        -2.4522500038146973
+      ],
+      "pivot": [
+        -3.267,
+        0.43,
+        -2.46
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 1.37,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "hallEasterBunny",
+      "node": "hallEasterBunny",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -5.457895278930664,
+          0.040254876017570496,
+          -1.6192065477371216
+        ],
+        "max": [
+          -5.343507766723633,
+          0.2032710611820221,
+          -1.4934266805648804
+        ]
+      },
+      "restCenter": [
+        -5.400701522827148,
+        0.1217629685997963,
+        -1.556316614151001
+      ],
+      "pivot": [
+        -5.400701522827148,
+        0.1217629685997963,
+        -1.556316614151001
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": {
+        "title": "The Golden Rabbit",
+        "subtitle": "Brushed brass, rose-gold ears and onyx eyes · Central Hall",
+        "scale": 1
+      },
+      "zerog": false,
+      "visibleByDefault": false
+    },
+    {
+      "id": "hallGiftBase",
+      "node": "hallGiftBase",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -5.547736167907715,
+          0,
+          -1.6787340641021729
+        ],
+        "max": [
+          -5.252264022827148,
+          0.2239999920129776,
+          -1.4212658405303955
+        ]
+      },
+      "restCenter": [
+        -5.400000095367432,
+        0.1119999960064888,
+        -1.5499999523162842
+      ],
+      "pivot": [
+        -5.400000095367432,
+        0.1119999960064888,
+        -1.5499999523162842
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "hallGiftLid",
+      "node": "hallGiftLid",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -5.550487041473389,
+          0.2239999920129776,
+          -1.6814848184585571
+        ],
+        "max": [
+          -5.249513149261475,
+          0.2765262722969055,
+          -1.4185150861740112
+        ]
+      },
+      "restCenter": [
+        -5.400000095367432,
+        0.25026313215494156,
+        -1.5499999523162842
+      ],
+      "pivot": [
+        -5.4,
+        0.24,
+        -1.55
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "openAngle": -0.18,
+      "travel": [
+        -0.263,
+        0.056,
+        0.15
+      ],
+      "inspectable": false,
+      "zerog": false
+    },
+    {
+      "id": "zerog_hall_folio_and_bowl",
+      "node": "zerog_hall_folio_and_bowl",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -3.9733998775482178,
+          0.8134999871253967,
+          -2.761202812194824
+        ],
+        "max": [
+          -3.334153890609741,
+          0.9326973557472229,
+          -2.47160005569458
+        ]
+      },
+      "restCenter": [
+        -3.6537768840789795,
+        0.8730986714363098,
+        -2.616401433944702
+      ],
+      "pivot": [
+        -3.6537768840789795,
+        0.8730986714363098,
+        -2.616401433944702
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.904,
+      "radius": 0.3559189518260632,
+      "floatXZ": [
+        -3.45,
+        -2.26
+      ]
+    },
+    {
+      "id": "zerog_hall_olive_and_celadon",
+      "node": "zerog_hall_olive_and_celadon",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -4.5468525886535645,
+          0.8134999871253967,
+          -2.8297505378723145
+        ],
+        "max": [
+          -3.8465893268585205,
+          1.7376670837402344,
+          -2.3685455322265625
+        ]
+      },
+      "restCenter": [
+        -4.1967209577560425,
+        1.2755835354328156,
+        -2.5991480350494385
+      ],
+      "pivot": [
+        -4.1967209577560425,
+        1.2755835354328156,
+        -2.5991480350494385
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.904,
+      "radius": 0.6239317902459433,
+      "floatXZ": [
+        -4.15,
+        -1.32
+      ]
+    },
+    {
+      "id": "zerog_hall_present_2",
+      "node": "zerog_hall_present_2",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -5.213141441345215,
+          0.012000001966953278,
+          -1.8215304613113403
+        ],
+        "max": [
+          -4.98085880279541,
+          0.193151593208313,
+          -1.6164692640304565
+        ]
+      },
+      "restCenter": [
+        -5.0970001220703125,
+        0.10257579758763313,
+        -1.7189998626708984
+      ],
+      "pivot": [
+        -5.0970001220703125,
+        0.10257579758763313,
+        -1.7189998626708984
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.904,
+      "radius": 0.17945836412048716,
+      "floatXZ": [
+        -5.45,
+        -1.12
+      ]
+    },
+    {
+      "id": "zerog_hall_present_3",
+      "node": "zerog_hall_present_3",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -4.966576099395752,
+          0.012000001966953278,
+          -1.9342381954193115
+        ],
+        "max": [
+          -4.709133148193359,
+          0.2411516010761261,
+          -1.6977617740631104
+        ]
+      },
+      "restCenter": [
+        -4.837854623794556,
+        0.1265758015215397,
+        -1.815999984741211
+      ],
+      "pivot": [
+        -4.837854623794556,
+        0.1265758015215397,
+        -1.815999984741211
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.904,
+      "radius": 0.2089906854117691,
+      "floatXZ": [
+        -4.85,
+        -0.91
+      ]
+    },
+    {
+      "id": "zerog_hall_present_4",
+      "node": "zerog_hall_present_4",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -4.793296813964844,
+          0.011999998241662979,
+          -2.202930450439453
+        ],
+        "max": [
+          -4.596702575683594,
+          0.1761516034603119,
+          -1.9850692749023438
+        ]
+      },
+      "restCenter": [
+        -4.694999694824219,
+        0.09407580085098743,
+        -2.0939998626708984
+      ],
+      "pivot": [
+        -4.694999694824219,
+        0.09407580085098743,
+        -2.0939998626708984
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.904,
+      "radius": 0.16812089089971483,
+      "floatXZ": [
+        -5.35,
+        -1.76
+      ]
+    },
+    {
+      "id": "zerog_hall_present_5",
+      "node": "zerog_hall_present_5",
+      "room": "nyc_living_room",
+      "restBounds": {
+        "min": [
+          -4.870285987854004,
+          0.012000001966953278,
+          -2.4663336277008057
+        ],
+        "max": [
+          -4.6317138671875,
+          0.24815160036087036,
+          -2.2256662845611572
+        ]
+      },
+      "restCenter": [
+        -4.750999927520752,
+        0.13007580116391182,
+        -2.3459999561309814
+      ],
+      "pivot": [
+        -4.750999927520752,
+        0.13007580116391182,
+        -2.3459999561309814
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "openAngle": 0,
+      "travel": 0,
+      "inspectable": false,
+      "zerog": true,
+      "ceilingY": 2.904,
+      "radius": 0.20652179318247027,
+      "floatXZ": [
+        -4.91,
+        -2.18
+      ]
+    }
+  ],
+  "eggKeys": [
+    {
+      "midi": 21,
+      "sharp": false,
+      "center": [
+        -5.08079,
+        0.69178,
+        2.075635
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 22,
+      "sharp": true,
+      "center": [
+        -5.00579,
+        0.70978,
+        2.09094
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 23,
+      "sharp": false,
+      "center": [
+        -5.0803,
+        0.69178,
+        2.09873
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 24,
+      "sharp": false,
+      "center": [
+        -5.07981,
+        0.69178,
+        2.121825
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 25,
+      "sharp": true,
+      "center": [
+        -5.00494,
+        0.70978,
+        2.13163
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 26,
+      "sharp": false,
+      "center": [
+        -5.07933,
+        0.69178,
+        2.14492
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 27,
+      "sharp": true,
+      "center": [
+        -5.00436,
+        0.70978,
+        2.15923
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 28,
+      "sharp": false,
+      "center": [
+        -5.07884,
+        0.69178,
+        2.168015
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 29,
+      "sharp": false,
+      "center": [
+        -5.07836,
+        0.69178,
+        2.19111
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 30,
+      "sharp": true,
+      "center": [
+        -5.00349,
+        0.70978,
+        2.20042
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 31,
+      "sharp": false,
+      "center": [
+        -5.07787,
+        0.69178,
+        2.214205
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 32,
+      "sharp": true,
+      "center": [
+        -5.002945,
+        0.70978,
+        2.22651
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 33,
+      "sharp": false,
+      "center": [
+        -5.07739,
+        0.69178,
+        2.2373
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 34,
+      "sharp": true,
+      "center": [
+        -5.002395,
+        0.70978,
+        2.25261
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 35,
+      "sharp": false,
+      "center": [
+        -5.0769,
+        0.69178,
+        2.260395
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 36,
+      "sharp": false,
+      "center": [
+        -5.07642,
+        0.69178,
+        2.28349
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 37,
+      "sharp": true,
+      "center": [
+        -5.00154,
+        0.70978,
+        2.2933
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 38,
+      "sharp": false,
+      "center": [
+        -5.07593,
+        0.69178,
+        2.306585
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 39,
+      "sharp": true,
+      "center": [
+        -5.00096,
+        0.70978,
+        2.32089
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 40,
+      "sharp": false,
+      "center": [
+        -5.07545,
+        0.69178,
+        2.32968
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 41,
+      "sharp": false,
+      "center": [
+        -5.07496,
+        0.69178,
+        2.352775
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 42,
+      "sharp": true,
+      "center": [
+        -5.000095,
+        0.70978,
+        2.36208
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 43,
+      "sharp": false,
+      "center": [
+        -5.07448,
+        0.69178,
+        2.37587
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 44,
+      "sharp": true,
+      "center": [
+        -4.99955,
+        0.70978,
+        2.38818
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 45,
+      "sharp": false,
+      "center": [
+        -5.07399,
+        0.69178,
+        2.398965
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 46,
+      "sharp": true,
+      "center": [
+        -4.999,
+        0.70978,
+        2.41427
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 47,
+      "sharp": false,
+      "center": [
+        -5.07351,
+        0.69178,
+        2.42206
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 48,
+      "sharp": false,
+      "center": [
+        -5.07302,
+        0.69178,
+        2.445155
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 49,
+      "sharp": true,
+      "center": [
+        -4.998145,
+        0.70978,
+        2.45496
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 50,
+      "sharp": false,
+      "center": [
+        -5.07254,
+        0.69178,
+        2.468245
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 51,
+      "sharp": true,
+      "center": [
+        -4.997565,
+        0.70978,
+        2.48256
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 52,
+      "sharp": false,
+      "center": [
+        -5.07205,
+        0.69178,
+        2.491345
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 53,
+      "sharp": false,
+      "center": [
+        -5.07157,
+        0.69178,
+        2.514435
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 54,
+      "sharp": true,
+      "center": [
+        -4.9967,
+        0.70978,
+        2.52375
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 55,
+      "sharp": false,
+      "center": [
+        -5.07108,
+        0.69178,
+        2.537535
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 56,
+      "sharp": true,
+      "center": [
+        -4.99615,
+        0.70978,
+        2.54984
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 57,
+      "sharp": false,
+      "center": [
+        -5.0706,
+        0.69178,
+        2.560625
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 58,
+      "sharp": true,
+      "center": [
+        -4.995605,
+        0.70978,
+        2.57594
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 59,
+      "sharp": false,
+      "center": [
+        -5.07011,
+        0.69178,
+        2.583725
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 60,
+      "sharp": false,
+      "center": [
+        -5.06963,
+        0.69178,
+        2.606815
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 61,
+      "sharp": true,
+      "center": [
+        -4.99475,
+        0.70978,
+        2.61663
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 62,
+      "sharp": false,
+      "center": [
+        -5.06914,
+        0.69178,
+        2.629915
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 63,
+      "sharp": true,
+      "center": [
+        -4.99417,
+        0.70978,
+        2.64422
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 64,
+      "sharp": false,
+      "center": [
+        -5.06866,
+        0.69178,
+        2.653005
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 65,
+      "sharp": false,
+      "center": [
+        -5.06817,
+        0.69178,
+        2.676105
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 66,
+      "sharp": true,
+      "center": [
+        -4.993305,
+        0.70978,
+        2.68541
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 67,
+      "sharp": false,
+      "center": [
+        -5.06769,
+        0.69178,
+        2.699195
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 68,
+      "sharp": true,
+      "center": [
+        -4.99276,
+        0.70978,
+        2.71151
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 69,
+      "sharp": false,
+      "center": [
+        -5.0672,
+        0.69178,
+        2.722295
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 70,
+      "sharp": true,
+      "center": [
+        -4.99221,
+        0.70978,
+        2.7376
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 71,
+      "sharp": false,
+      "center": [
+        -5.06672,
+        0.69178,
+        2.745385
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 72,
+      "sharp": false,
+      "center": [
+        -5.06623,
+        0.69178,
+        2.768485
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 73,
+      "sharp": true,
+      "center": [
+        -4.991355,
+        0.70978,
+        2.77829
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 74,
+      "sharp": false,
+      "center": [
+        -5.06575,
+        0.69178,
+        2.791575
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 75,
+      "sharp": true,
+      "center": [
+        -4.990775,
+        0.70978,
+        2.805885
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 76,
+      "sharp": false,
+      "center": [
+        -5.06526,
+        0.69178,
+        2.814675
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 77,
+      "sharp": false,
+      "center": [
+        -5.06478,
+        0.69178,
+        2.837765
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 78,
+      "sharp": true,
+      "center": [
+        -4.98991,
+        0.70978,
+        2.84708
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 79,
+      "sharp": false,
+      "center": [
+        -5.06429,
+        0.69178,
+        2.860865
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 80,
+      "sharp": true,
+      "center": [
+        -4.98936,
+        0.70978,
+        2.87317
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 81,
+      "sharp": false,
+      "center": [
+        -5.06381,
+        0.69178,
+        2.883955
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 82,
+      "sharp": true,
+      "center": [
+        -4.988815,
+        0.70978,
+        2.899265
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 83,
+      "sharp": false,
+      "center": [
+        -5.06332,
+        0.69178,
+        2.907055
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 84,
+      "sharp": false,
+      "center": [
+        -5.06284,
+        0.69178,
+        2.930145
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 85,
+      "sharp": true,
+      "center": [
+        -4.98796,
+        0.70978,
+        2.93996
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 86,
+      "sharp": false,
+      "center": [
+        -5.06235,
+        0.69178,
+        2.953245
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 87,
+      "sharp": true,
+      "center": [
+        -4.98738,
+        0.70978,
+        2.96755
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 88,
+      "sharp": false,
+      "center": [
+        -5.06187,
+        0.69178,
+        2.976335
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 89,
+      "sharp": false,
+      "center": [
+        -5.06138,
+        0.69178,
+        2.999435
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 90,
+      "sharp": true,
+      "center": [
+        -4.986515,
+        0.70978,
+        3.00874
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 91,
+      "sharp": false,
+      "center": [
+        -5.0609,
+        0.69178,
+        3.022525
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 92,
+      "sharp": true,
+      "center": [
+        -4.98597,
+        0.70978,
+        3.034835
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 93,
+      "sharp": false,
+      "center": [
+        -5.06041,
+        0.69178,
+        3.04562
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 94,
+      "sharp": true,
+      "center": [
+        -4.98542,
+        0.70978,
+        3.06093
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 95,
+      "sharp": false,
+      "center": [
+        -5.05993,
+        0.69178,
+        3.068715
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 96,
+      "sharp": false,
+      "center": [
+        -5.05944,
+        0.69178,
+        3.09181
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 97,
+      "sharp": true,
+      "center": [
+        -4.984565,
+        0.70978,
+        3.10162
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 98,
+      "sharp": false,
+      "center": [
+        -5.05896,
+        0.69178,
+        3.114905
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 99,
+      "sharp": true,
+      "center": [
+        -4.983985,
+        0.70978,
+        3.12921
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 100,
+      "sharp": false,
+      "center": [
+        -5.05847,
+        0.69178,
+        3.138
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 101,
+      "sharp": false,
+      "center": [
+        -5.05799,
+        0.69178,
+        3.161095
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 102,
+      "sharp": true,
+      "center": [
+        -4.98312,
+        0.70978,
+        3.170405
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 103,
+      "sharp": false,
+      "center": [
+        -5.0575,
+        0.69178,
+        3.18419
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 104,
+      "sharp": true,
+      "center": [
+        -4.98257,
+        0.70978,
+        3.1965
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 105,
+      "sharp": false,
+      "center": [
+        -5.05702,
+        0.69178,
+        3.207285
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 106,
+      "sharp": true,
+      "center": [
+        -4.98202,
+        0.70978,
+        3.22259
+      ],
+      "size": [
+        0.094,
+        0.001,
+        0.011
+      ]
+    },
+    {
+      "midi": 107,
+      "sharp": false,
+      "center": [
+        -5.05653,
+        0.69178,
+        3.23038
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    },
+    {
+      "midi": 108,
+      "sharp": false,
+      "center": [
+        -5.05605,
+        0.69178,
+        3.253475
+      ],
+      "size": [
+        0.038,
+        0.001,
+        0.019
+      ]
+    }
+  ],
+  "hallEggs": "hall_eggs.glb"
 }
