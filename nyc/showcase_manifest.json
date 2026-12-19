@@ -86,7 +86,7 @@
   "eye": 1.54,
   "radius": 0.145,
   "speed": 1.72,
-  "time": 0.13,
+  "time": 0,
   "pixelBudget": 5500000,
   "shadowRadius": 16,
   "rooms": [
