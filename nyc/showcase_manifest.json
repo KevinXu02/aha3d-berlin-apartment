@@ -1441,27 +1441,22 @@
       "room": "nyc_living_room",
       "kind": "switch",
       "objects": [
-        "livingPlate",
-        "livingKey"
+        "switch_entry · Panel",
+        "switch_entry · Panel.001"
       ],
       "pivot": [
-        0.91,
-        1.24,
-        -0.931
+        -0.26,
+        1.1872,
+        0.692
       ],
       "label": "Living lights",
       "fixture": "living",
       "displacement": [
         0,
-        -0.004,
+        0,
         0
       ],
-      "clip": "click",
-      "mountCorrection": [
-        0,
-        0,
-        -0.012
-      ]
+      "clip": "click"
     },
     {
       "id": "livingLamp",
@@ -1494,7 +1489,7 @@
         "galleryKey"
       ],
       "pivot": [
-        -0.461,
+        -0.456,
         1.24,
         -1.11
       ],
@@ -1502,15 +1497,10 @@
       "fixture": "gallery",
       "displacement": [
         0,
-        -0.004,
-        0
-      ],
-      "clip": "click",
-      "mountCorrection": [
-        0.015,
         0,
         0
-      ]
+      ],
+      "clip": "click"
     },
     {
       "id": "galleryLamp",
@@ -1651,27 +1641,22 @@
       "room": "nyc_kitchen_dining",
       "kind": "switch",
       "objects": [
-        "kitchenPlate",
-        "kitchenKey"
+        "switch_hall_parts",
+        "switch_chest_parts"
       ],
       "pivot": [
-        -6.221,
-        1.24,
-        -0.929
+        -7.4137,
+        1.245,
+        -0.911
       ],
       "label": "Kitchen lights",
       "fixture": "kitchen",
       "displacement": [
         0,
-        -0.004,
+        0,
         0
       ],
-      "clip": "click",
-      "mountCorrection": [
-        0.089,
-        0,
-        -0.355
-      ]
+      "clip": "click"
     },
     {
       "id": "kitchenLamp",
@@ -1707,27 +1692,24 @@
       "room": "nyc_music_bedroom",
       "kind": "switch",
       "objects": [
-        "musicPlate",
-        "musicKey"
+        "switch_entry panel",
+        "switch_entry panel.001",
+        "switch_piano panel",
+        "switch_piano panel.001"
       ],
       "pivot": [
-        -5.776,
-        1.24,
-        1.093
+        -5.754,
+        1.228,
+        1.1025
       ],
       "label": "Music lights",
       "fixture": "music",
       "displacement": [
         0,
-        -0.004,
+        0,
         0
       ],
-      "clip": "click",
-      "mountCorrection": [
-        0,
-        0,
-        -0.004
-      ]
+      "clip": "click"
     },
     {
       "id": "musicLamp",
@@ -1939,27 +1921,23 @@
       "room": "nyc_bedroom",
       "kind": "switch",
       "objects": [
-        "bedroomPlate",
-        "bedroomKey"
+        "switch_closet panel",
+        "switch_closet panel.001",
+        "switch_closet panel.002"
       ],
       "pivot": [
-        -0.363,
-        1.24,
-        -3.226
+        -0.624,
+        1.153,
+        -6.447
       ],
       "label": "Bedroom lights",
       "fixture": "bedroom",
       "displacement": [
         0,
-        -0.004,
+        0,
         0
       ],
-      "clip": "click",
-      "mountCorrection": [
-        0,
-        0,
-        0.02
-      ]
+      "clip": "click"
     },
     {
       "id": "bedroomLamp",
@@ -2115,27 +2093,22 @@
       "room": "nyc_office",
       "kind": "switch",
       "objects": [
-        "officePlate",
-        "officeKey"
+        "switch_entry detail",
+        "switch_entry detail.001"
       ],
       "pivot": [
-        -2.976,
-        1.24,
-        1.341
+        -2.922,
+        1.1725,
+        1.106
       ],
       "label": "Office lights",
       "fixture": "office",
       "displacement": [
         0,
-        -0.004,
+        0,
         0
       ],
-      "clip": "click",
-      "mountCorrection": [
-        0,
-        0,
-        -0.006
-      ]
+      "clip": "click"
     },
     {
       "id": "officeLamp",
